@@ -22,13 +22,15 @@ The program learners use seeded exploration. The exact proof checker is determin
 
 ## Build releases
 
-- `make portable` produces a standalone HTML file with embedded fonts, images, data and script integrity hashes.
+- `make portable` produces a standalone HTML file with embedded fonts, images, data and script integrity hashes. It also puts the identical page in a one-file ZIP for download.
 - `make mac` uses Swift, AppKit, WebKit and local ad hoc signing on macOS. Build on the intended architecture. The unsigned-by-a-publisher status must remain clear when sharing this build.
 - `make formal` checks the [Lean statements](formal/README.md) with Lean 4.36.0 and its standard library. The rest of the project does not depend on Lean.
 - `make paper` requires ReportLab. It typesets the fourteen-page note from the results, source artwork and embedded numerical tables.
 - `python3 -m pip wheel --no-deps . -w dist` builds the optional command-line package. The supplied scripts need no wheel.
 - `python3 -B -m tools.wheel` uses Python 3.11+ to make a dependency-free wheel without installing a build backend.
 - `make source` builds a local redistributable source archive. Nothing is published automatically. The archive includes only [listed files](tools/source-files.txt). Add new distributable sources explicitly and keep the list sorted. Never include private workloads or processor job details.
+
+The [1.0.0 downloads](https://github.com/nazeeh111/Blackout/tree/files-1.0.0) live on a separate files tag in this repository. The source tag is [v1.0.0](https://github.com/nazeeh111/Blackout/tree/v1.0.0). The files tag contains only the final user downloads and checksums. The source archive should have the same files and contents as the source tag. After building the portable game, Apple silicon app, wheel, paper and source archive, run `python3 -B -m tools.check_release` to compare them and generate `dist/SHA256SUMS`. To check a downloaded file independently, compute its SHA-256 digest and compare it with the [published list](https://github.com/nazeeh111/Blackout/blob/files-1.0.0/SHA256SUMS).
 
 ## Add a world
 

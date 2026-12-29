@@ -5,6 +5,7 @@ import re
 from hashlib import sha256
 from html import escape
 from pathlib import Path
+from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 ROOT = Path(__file__).resolve().parents[1]
 WEB = ROOT / "web"
@@ -72,6 +73,15 @@ def main():
     target = ROOT / "dist/Blackout.html"
     target.parent.mkdir(exist_ok=True)
     target.write_text(bundle(), encoding="utf-8")
+    # Raw HTML can be shown as plain text by a hosting provider. A single
+    # ZIP member also preserves the extension on systems that add ".txt".
+    archive = target.with_name("Blackout-offline.zip")
+    member = ZipInfo(target.name, (2026, 12, 29, 0, 0, 0))
+    member.create_system = 3
+    member.compress_type = ZIP_DEFLATED
+    member.external_attr = 0o100644 << 16
+    with ZipFile(archive, "w") as stream:
+        stream.writestr(member, target.read_bytes(), compresslevel=9)
     print(target.name, target.stat().st_size, sha256(target.read_bytes()).hexdigest())
 
 

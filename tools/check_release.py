@@ -78,13 +78,17 @@ def main():
     wheel = root / "blackout_coordination-1.0.0-py3-none-any.whl"
     paper = root / "Blackout-Research.pdf"
     mac = root / "Blackout-macOS-arm64.zip"
-    files = sorted([page, source, wheel, paper, mac])
+    portable = root / "Blackout-offline.zip"
+    files = sorted([page, source, wheel, paper, mac, portable])
     require(all(p.is_file() and not p.is_symlink() for p in files), "missing or linked release file")
     require(page.read_text() == bundle(), "standalone app mismatch")
     require(
         paper.read_bytes().startswith(b"%PDF-") and paper.read_bytes().rstrip().endswith(b"%%EOF"),
         "PDF",
     )
+    with ZipFile(portable) as z:
+        check_files(z, {page.name})
+        require(z.read(page.name) == page.read_bytes(), "offline download does not match game")
     with ZipFile(source) as z:
         check_files(z, {"Blackout/" + p.as_posix() for p in members()})
         for p in members():

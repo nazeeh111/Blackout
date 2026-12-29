@@ -2,7 +2,7 @@
 
 **Two stranded pilots. One entangled pair. Draw the bridge that gets them home.**
 
-[Download the offline game](https://github.com/nazeeh111/Blackout/releases/download/v1.0.0/Blackout.html) · [Get the Mac app](https://github.com/nazeeh111/Blackout/releases/download/v1.0.0/Blackout-macOS-arm64.zip) · [Read the illustrated field guide](https://github.com/nazeeh111/Blackout/releases/download/v1.0.0/Blackout-Research.pdf) · [Check the evidence](docs/verification.md)
+[Download the offline game](https://github.com/nazeeh111/Blackout/raw/refs/tags/files-1.0.0/Blackout-offline.zip) · [Get the Mac app](https://github.com/nazeeh111/Blackout/raw/refs/tags/files-1.0.0/Blackout-macOS-arm64.zip) · [Read the illustrated field guide](https://github.com/nazeeh111/Blackout/raw/refs/tags/files-1.0.0/Blackout-Research.pdf) · [Check the evidence](docs/verification.md)
 
 ![Nova and Sol stand on opposite cliffs under an annular eclipse. The crossing is missing.](docs/crossing.png)
 
@@ -12,7 +12,7 @@ Blackout is an offline game and a research toolkit for **deciding when entanglem
 
 ## Make the first crossing
 
-Save **Blackout.html** and open it in a modern browser. No account, service or package installation is required. From a checkout open [web/index.html](web/index.html) locally. The optional Apple silicon app requires macOS 13 or later. It is signed locally without Apple Developer ID notarization. If macOS blocks the download, the HTML version has the same missions.
+Unzip **Blackout-offline.zip** and open **Blackout.html** in a modern browser. No account, service or package installation is required. From a checkout open [web/index.html](web/index.html) locally. The optional Apple silicon app requires macOS 13 or later. It is signed locally without Apple Developer ID notarization. If macOS blocks the download, the HTML version has the same missions.
 
 1. In **First light**, drag the blue beacon to the orange one or press **Connect**. Arc upward for a straight crossing. Change just the moon–moon route to require opposite burns.
 2. Give each pilot an up or down burn for each possible signal. Find the route you lose. Fix it and watch where the failure goes.
