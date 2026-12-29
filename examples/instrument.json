@@ -1,0 +1,16 @@
+{
+  "format": "blackout.instrument/1",
+  "total": [
+    6144,
+    6144,
+    6144,
+    6144
+  ],
+  "same": [
+    1166,
+    1164,
+    1093,
+    5050
+  ],
+  "invert": true
+}

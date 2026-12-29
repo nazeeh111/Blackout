@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "blackout-coordination"
+version = "1.0.0"
+description = "A playable laboratory for deciding when entanglement helps isolated teams."
+requires-python = ">=3.10"
+readme = "README.md"
+license = {text = "MIT"}
+dependencies = []
+
+[project.scripts]
+blackout = "blackout.__main__:main"
+blackout-verify = "verify:main"
+
+[tool.setuptools]
+packages = ["blackout"]
+py-modules = ["verify"]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 104
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]

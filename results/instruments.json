@@ -1,0 +1,667 @@
+{
+  "total": 98304,
+  "series": {
+    "fez_roundrobin": {
+      "data": {
+        "format": "blackout.instrument/1",
+        "total": [
+          6144,
+          6144,
+          6144,
+          6144
+        ],
+        "same": [
+          1166,
+          1164,
+          1093,
+          5050
+        ],
+        "invert": true
+      },
+      "frame": {
+        "correlations": [
+          "953/1536",
+          "159/256",
+          "1979/3072",
+          "-989/1536"
+        ],
+        "local": false,
+        "coordinates": [
+          "3815/12288",
+          "1271/4096",
+          "3955/12288",
+          "-3959/12288"
+        ],
+        "l1": "7771/6144",
+        "mixture": [],
+        "parity": [
+          1,
+          1,
+          1,
+          -1
+        ],
+        "maximum_chsh": "7771/3072",
+        "best_score": "20059/24576",
+        "orthogonal_frame": true
+      },
+      "interval": {
+        "radius": 0.011465553043037969,
+        "lower": 0.8047372464361287,
+        "upper": 0.8276683525222046,
+        "directions": 32,
+        "alpha": 0.05
+      },
+      "physical_forecast_test": false,
+      "forecast_projection": "56923/61440",
+      "implied_bonus_ratio": 0.6393107854786825,
+      "clock_crossover": 2
+    },
+    "fez_blocked_static": {
+      "data": {
+        "format": "blackout.instrument/1",
+        "total": [
+          6144,
+          6144,
+          6144,
+          6144
+        ],
+        "same": [
+          1162,
+          1223,
+          1096,
+          5004
+        ],
+        "invert": true
+      },
+      "frame": {
+        "correlations": [
+          "955/1536",
+          "1849/3072",
+          "247/384",
+          "-161/256"
+        ],
+        "local": false,
+        "coordinates": [
+          "3803/12288",
+          "3715/12288",
+          "1323/4096",
+          "-3847/12288"
+        ],
+        "l1": "7667/6144",
+        "mixture": [],
+        "parity": [
+          1,
+          1,
+          1,
+          -1
+        ],
+        "maximum_chsh": "7667/3072",
+        "best_score": "19955/24576",
+        "orthogonal_frame": true
+      },
+      "interval": {
+        "radius": 0.011465553043037969,
+        "lower": 0.8005054756027954,
+        "upper": 0.8234365816888713,
+        "directions": 32,
+        "alpha": 0.05
+      },
+      "physical_forecast_test": false,
+      "forecast_projection": "56819/61440",
+      "implied_bonus_ratio": 0.5984451913239295,
+      "clock_crossover": 2
+    },
+    "torino_roundrobin": {
+      "data": {
+        "format": "blackout.instrument/1",
+        "total": [
+          6144,
+          6144,
+          6144,
+          6144
+        ],
+        "same": [
+          1926,
+          1386,
+          1520,
+          4223
+        ],
+        "invert": true
+      },
+      "frame": {
+        "correlations": [
+          "191/512",
+          "281/512",
+          "97/192",
+          "-1151/3072"
+        ],
+        "local": true,
+        "coordinates": [
+          "3233/12288",
+          "2431/12288",
+          "721/4096",
+          "-1081/4096"
+        ],
+        "l1": "1845/2048",
+        "mixture": [
+          {
+            "left": [
+              1,
+              1
+            ],
+            "right": [
+              1,
+              1
+            ],
+            "probability": "3233/12288"
+          },
+          {
+            "left": [
+              1,
+              -1
+            ],
+            "right": [
+              1,
+              1
+            ],
+            "probability": "2431/12288"
+          },
+          {
+            "left": [
+              1,
+              1
+            ],
+            "right": [
+              1,
+              -1
+            ],
+            "probability": "721/4096"
+          },
+          {
+            "left": [
+              -1,
+              1
+            ],
+            "right": [
+              1,
+              -1
+            ],
+            "probability": "1081/4096"
+          },
+          {
+            "left": [
+              1,
+              1
+            ],
+            "right": [
+              1,
+              1
+            ],
+            "probability": "203/4096"
+          },
+          {
+            "left": [
+              1,
+              1
+            ],
+            "right": [
+              -1,
+              -1
+            ],
+            "probability": "203/4096"
+          }
+        ],
+        "parity": [
+          1,
+          1,
+          1,
+          -1
+        ],
+        "maximum_chsh": "1845/1024",
+        "best_score": "5941/8192",
+        "orthogonal_frame": true
+      },
+      "interval": {
+        "radius": 0.011465553043037969,
+        "lower": 0.713754173519462,
+        "upper": 0.736685279605538,
+        "directions": 32,
+        "alpha": 0.05
+      },
+      "physical_forecast_test": false,
+      "forecast_projection": "18229/20480",
+      "implied_bonus_ratio": -0.23929948884850497,
+      "clock_crossover": null
+    },
+    "torino_blocked_static": {
+      "data": {
+        "format": "blackout.instrument/1",
+        "total": [
+          6144,
+          6144,
+          6144,
+          6144
+        ],
+        "same": [
+          1926,
+          1428,
+          1462,
+          4287
+        ],
+        "invert": true
+      },
+      "frame": {
+        "correlations": [
+          "191/512",
+          "137/256",
+          "805/1536",
+          "-405/1024"
+        ],
+        "local": true,
+        "coordinates": [
+          "3185/12288",
+          "2395/12288",
+          "2327/12288",
+          "-3323/12288"
+        ],
+        "l1": "5615/6144",
+        "mixture": [
+          {
+            "left": [
+              1,
+              1
+            ],
+            "right": [
+              1,
+              1
+            ],
+            "probability": "3185/12288"
+          },
+          {
+            "left": [
+              1,
+              -1
+            ],
+            "right": [
+              1,
+              1
+            ],
+            "probability": "2395/12288"
+          },
+          {
+            "left": [
+              1,
+              1
+            ],
+            "right": [
+              1,
+              -1
+            ],
+            "probability": "2327/12288"
+          },
+          {
+            "left": [
+              -1,
+              1
+            ],
+            "right": [
+              1,
+              -1
+            ],
+            "probability": "3323/12288"
+          },
+          {
+            "left": [
+              1,
+              1
+            ],
+            "right": [
+              1,
+              1
+            ],
+            "probability": "529/12288"
+          },
+          {
+            "left": [
+              1,
+              1
+            ],
+            "right": [
+              -1,
+              -1
+            ],
+            "probability": "529/12288"
+          }
+        ],
+        "parity": [
+          1,
+          1,
+          1,
+          -1
+        ],
+        "maximum_chsh": "5615/3072",
+        "best_score": "17903/24576",
+        "orthogonal_frame": true
+      },
+      "interval": {
+        "radius": 0.011465553043037969,
+        "lower": 0.7170093818527954,
+        "upper": 0.7399404879388713,
+        "directions": 32,
+        "alpha": 0.05
+      },
+      "physical_forecast_test": false,
+      "forecast_projection": "54767/61440",
+      "implied_bonus_ratio": -0.20786441642177197,
+      "clock_crossover": null
+    }
+  },
+  "transfer": {
+    "fez": {
+      "program": {
+        "format": "blackout.instrument-program/1",
+        "matrix": [
+          [
+            4,
+            4,
+            1
+          ],
+          [
+            4,
+            -4,
+            0
+          ],
+          [
+            0,
+            0,
+            60
+          ]
+        ],
+        "table": {
+          "format": "blackout.instrument/1",
+          "total": [
+            6144,
+            6144,
+            6144,
+            6144
+          ],
+          "same": [
+            1166,
+            1164,
+            1093,
+            5050
+          ],
+          "invert": true
+        },
+        "frame": {
+          "correlations": [
+            "953/1536",
+            "159/256",
+            "1979/3072",
+            "-989/1536"
+          ],
+          "local": false,
+          "coordinates": [
+            "3815/12288",
+            "1271/4096",
+            "3955/12288",
+            "-3959/12288"
+          ],
+          "l1": "7771/6144",
+          "mixture": [],
+          "parity": [
+            1,
+            1,
+            1,
+            -1
+          ],
+          "maximum_chsh": "7771/3072",
+          "best_score": "20059/24576",
+          "orthogonal_frame": true
+        },
+        "controllers": [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              -1,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              -1,
+              1
+            ]
+          ]
+        ],
+        "local": "73/77",
+        "projected": "16141/16896",
+        "instructions_per_side": [
+          216,
+          216
+        ],
+        "physical_run": false,
+        "decision": "candidate"
+      },
+      "evaluation": {
+        "format": "blackout.instrument/1",
+        "total": [
+          6144,
+          6144,
+          6144,
+          6144
+        ],
+        "same": [
+          1162,
+          1223,
+          1096,
+          5004
+        ],
+        "invert": true
+      },
+      "fixed_plan_projection": "112883/118272"
+    },
+    "torino": {
+      "program": {
+        "format": "blackout.instrument-program/1",
+        "matrix": [
+          [
+            4,
+            4,
+            1
+          ],
+          [
+            4,
+            -4,
+            0
+          ],
+          [
+            0,
+            0,
+            60
+          ]
+        ],
+        "table": {
+          "format": "blackout.instrument/1",
+          "total": [
+            6144,
+            6144,
+            6144,
+            6144
+          ],
+          "same": [
+            1926,
+            1386,
+            1520,
+            4223
+          ],
+          "invert": true
+        },
+        "frame": {
+          "correlations": [
+            "191/512",
+            "281/512",
+            "97/192",
+            "-1151/3072"
+          ],
+          "local": true,
+          "coordinates": [
+            "3233/12288",
+            "2431/12288",
+            "721/4096",
+            "-1081/4096"
+          ],
+          "l1": "1845/2048",
+          "mixture": [
+            {
+              "left": [
+                1,
+                1
+              ],
+              "right": [
+                1,
+                1
+              ],
+              "probability": "3233/12288"
+            },
+            {
+              "left": [
+                1,
+                -1
+              ],
+              "right": [
+                1,
+                1
+              ],
+              "probability": "2431/12288"
+            },
+            {
+              "left": [
+                1,
+                1
+              ],
+              "right": [
+                1,
+                -1
+              ],
+              "probability": "721/4096"
+            },
+            {
+              "left": [
+                -1,
+                1
+              ],
+              "right": [
+                1,
+                -1
+              ],
+              "probability": "1081/4096"
+            },
+            {
+              "left": [
+                1,
+                1
+              ],
+              "right": [
+                1,
+                1
+              ],
+              "probability": "203/4096"
+            },
+            {
+              "left": [
+                1,
+                1
+              ],
+              "right": [
+                -1,
+                -1
+              ],
+              "probability": "203/4096"
+            }
+          ],
+          "parity": [
+            1,
+            1,
+            1,
+            -1
+          ],
+          "maximum_chsh": "1845/1024",
+          "best_score": "5941/8192",
+          "orthogonal_frame": true
+        },
+        "controllers": [
+          [
+            [
+              -1,
+              1
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              -1,
+              1
+            ]
+          ],
+          [
+            [
+              -1,
+              1
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              -1,
+              1
+            ]
+          ]
+        ],
+        "local": "73/77",
+        "projected": "73/77",
+        "instructions_per_side": [
+          216,
+          216
+        ],
+        "physical_run": false,
+        "decision": "local"
+      },
+      "evaluation": {
+        "format": "blackout.instrument/1",
+        "total": [
+          6144,
+          6144,
+          6144,
+          6144
+        ],
+        "same": [
+          1926,
+          1428,
+          1462,
+          4287
+        ],
+        "invert": true
+      },
+      "fixed_plan_projection": "73/77"
+    }
+  },
+  "source": "public QPU shot aggregates. No new run. Timing only projected."
+}

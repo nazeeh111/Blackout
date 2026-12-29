@@ -1,0 +1,334 @@
+{
+  "llm_fixed": {
+    "protocol": "delayed exponential weights",
+    "test_from": 25095,
+    "lag": 3,
+    "late_update": false,
+    "patch": "as built",
+    "policy": "history + prior",
+    "validation_misses": 109,
+    "paired": 237,
+    "eta": 0.5,
+    "pairs_used": 0,
+    "unsettled_pairs": 88,
+    "frozen": 60,
+    "misses": 62.93150801486031,
+    "saved": -2.931508014860313,
+    "guarantee": 85.71378510517545,
+    "arms": {
+      "frozen": {
+        "best": 60,
+        "loss": 60,
+        "bits": 0,
+        "contexts": 1,
+        "guarantee": 87.1987943611199
+      },
+      "class": {
+        "best": 48,
+        "loss": 60.3057379739268,
+        "bits": 5,
+        "contexts": 1,
+        "guarantee": 85.71378510517545
+      },
+      "private": {
+        "best": 48,
+        "loss": 70.27187205978284,
+        "bits": 11,
+        "contexts": 1,
+        "guarantee": 94.0315512718948
+      },
+      "delayed": {
+        "best": 26,
+        "loss": 110.7521374852322,
+        "bits": 176,
+        "contexts": 16,
+        "guarantee": 237
+      },
+      "last_pair": {
+        "best": 22,
+        "loss": 107.3517763630915,
+        "bits": 110,
+        "contexts": 10,
+        "guarantee": 205.27469302276396
+      },
+      "second_phase": {
+        "best": 29,
+        "loss": 107.9164449629372,
+        "bits": 110,
+        "contexts": 10,
+        "guarantee": 212.27469302276396
+      },
+      "epoch": {
+        "best": 48,
+        "loss": 70.27187205978284,
+        "bits": 11,
+        "contexts": 1,
+        "guarantee": 94.0315512718948
+      }
+    },
+    "final_weights": {
+      "frozen": 0.21931939166977638,
+      "class": 0.7542577936319823,
+      "private": 0.013211405287648905,
+      "delayed": 4.285850104416923e-10,
+      "last_pair": 2.1187239676561775e-09,
+      "second_phase": 1.5756345180970265e-09,
+      "epoch": 0.013211405287648905
+    },
+    "blocks": {
+      "10": 36.18510656830345,
+      "11": 1.0026181785349164,
+      "12": 14.617590622553378,
+      "13": 11.126192645468587
+    }
+  },
+  "llm_swapped": {
+    "protocol": "delayed exponential weights",
+    "test_from": 25095,
+    "lag": 3,
+    "late_update": false,
+    "patch": "2,3",
+    "policy": "class only",
+    "validation_misses": 31,
+    "paired": 237,
+    "eta": 0.5,
+    "pairs_used": 0,
+    "unsettled_pairs": 88,
+    "frozen": 24,
+    "misses": 25.830505112071034,
+    "saved": -1.8305051120710338,
+    "guarantee": 43.25955844816175,
+    "arms": {
+      "frozen": {
+        "best": 24,
+        "loss": 24,
+        "bits": 0,
+        "contexts": 1,
+        "guarantee": 43.25955844816175
+      },
+      "class": {
+        "best": 24,
+        "loss": 32.68015132227772,
+        "bits": 5,
+        "contexts": 1,
+        "guarantee": 56.621451825134955
+      },
+      "private": {
+        "best": 24,
+        "loss": 43.14396579549666,
+        "bits": 11,
+        "contexts": 1,
+        "guarantee": 67.19122857145595
+      },
+      "delayed": {
+        "best": 15,
+        "loss": 107.56135186071324,
+        "bits": 176,
+        "contexts": 16,
+        "guarantee": 237
+      },
+      "last_pair": {
+        "best": 15,
+        "loss": 106.44698478605854,
+        "bits": 110,
+        "contexts": 10,
+        "guarantee": 198.27469302276396
+      },
+      "second_phase": {
+        "best": 17,
+        "loss": 106.84271049835687,
+        "bits": 110,
+        "contexts": 10,
+        "guarantee": 200.27469302276396
+      },
+      "epoch": {
+        "best": 24,
+        "loss": 43.14396579549666,
+        "bits": 11,
+        "contexts": 1,
+        "guarantee": 67.19122857145595
+      }
+    },
+    "final_weights": {
+      "frozen": 0.9946553107437126,
+      "class": 0.0051805037269680625,
+      "private": 8.209276465938446e-05,
+      "delayed": 1.253417950301806e-16,
+      "last_pair": 2.3129825015919095e-16,
+      "second_phase": 1.8178201249071673e-16,
+      "epoch": 8.209276465938446e-05
+    },
+    "blocks": {
+      "10": 15.83032881169743,
+      "11": 1.9999894461435745,
+      "12": 6.000150033328968,
+      "13": 2.0000368209010553
+    }
+  },
+  "azure_fixed": {
+    "protocol": "delayed exponential weights",
+    "test_from": 8640000,
+    "lag": 3,
+    "late_update": false,
+    "patch": "as built",
+    "policy": "history + prior",
+    "validation_misses": 172,
+    "paired": 12351,
+    "eta": 0.5,
+    "pairs_used": 0,
+    "unsettled_pairs": 1997,
+    "frozen": 845,
+    "misses": 422.58746487704263,
+    "saved": 422.41253512295737,
+    "guarantee": 811.8825226568046,
+    "arms": {
+      "frozen": {
+        "best": 845,
+        "loss": 845,
+        "bits": 0,
+        "contexts": 1,
+        "guarantee": 1325.1678793295175
+      },
+      "class": {
+        "best": 1087,
+        "loss": 1097.9149529445458,
+        "bits": 5,
+        "contexts": 1,
+        "guarantee": 1646.0505566934432
+      },
+      "private": {
+        "best": 1087,
+        "loss": 1112.051788209632,
+        "bits": 11,
+        "contexts": 1,
+        "guarantee": 1656.6203334397644
+      },
+      "delayed": {
+        "best": 678,
+        "loss": 894.2091079120285,
+        "bits": 176,
+        "contexts": 16,
+        "guarantee": 1427.5536540848166
+      },
+      "last_pair": {
+        "best": 285,
+        "loss": 448.5714249229781,
+        "bits": 110,
+        "contexts": 10,
+        "guarantee": 811.8825226568046
+      },
+      "second_phase": {
+        "best": 1069,
+        "loss": 1281.101298705187,
+        "bits": 110,
+        "contexts": 10,
+        "guarantee": 1808.1482030112297
+      },
+      "epoch": {
+        "best": 119,
+        "loss": 971.2020192046677,
+        "bits": 1056,
+        "contexts": 96,
+        "guarantee": 2267.4399808095277
+      }
+    },
+    "final_weights": {
+      "frozen": 9.384438076832116e-95,
+      "class": 1.37871574084036e-149,
+      "private": 2.1542433450630384e-151,
+      "delayed": 5.844344778915899e-96,
+      "last_pair": 1.0,
+      "second_phase": 3.4066558802443265e-177,
+      "epoch": 1.6240015822383187e-92
+    },
+    "blocks": {
+      "10": 84.28693111969724,
+      "11": 52.08459678673927,
+      "12": 225.76995357285273,
+      "13": 60.44598339775478
+    }
+  },
+  "azure_swapped": {
+    "protocol": "delayed exponential weights",
+    "test_from": 8640000,
+    "lag": 3,
+    "late_update": false,
+    "patch": "2,3",
+    "policy": "class only",
+    "validation_misses": 23,
+    "paired": 12351,
+    "eta": 0.5,
+    "pairs_used": 0,
+    "unsettled_pairs": 1997,
+    "frozen": 100,
+    "misses": 101.72146318147047,
+    "saved": -1.7214631814704688,
+    "guarantee": 378.46133358456007,
+    "arms": {
+      "frozen": {
+        "best": 100,
+        "loss": 100,
+        "bits": 0,
+        "contexts": 1,
+        "guarantee": 378.46133358456007
+      },
+      "class": {
+        "best": 100,
+        "loss": 108.32604139991486,
+        "bits": 5,
+        "contexts": 1,
+        "guarantee": 391.8232269615333
+      },
+      "private": {
+        "best": 100,
+        "loss": 118.38238693172855,
+        "bits": 11,
+        "contexts": 1,
+        "guarantee": 402.3930037078543
+      },
+      "delayed": {
+        "best": 85,
+        "loss": 291.19568753980934,
+        "bits": 176,
+        "contexts": 16,
+        "guarantee": 674.0006586126558
+      },
+      "last_pair": {
+        "best": 94,
+        "loss": 251.32966093962898,
+        "bits": 110,
+        "contexts": 10,
+        "guarantee": 569.1698377745404
+      },
+      "second_phase": {
+        "best": 100,
+        "loss": 283.9529457657383,
+        "bits": 110,
+        "contexts": 10,
+        "guarantee": 576.7943200221507
+      },
+      "epoch": {
+        "best": 39,
+        "loss": 915.4531533603586,
+        "bits": 1056,
+        "contexts": 96,
+        "guarantee": 2165.780217508056
+      }
+    },
+    "final_weights": {
+      "frozen": 0.9947381202946652,
+      "class": 0.005180927709868076,
+      "private": 8.09519954666895e-05,
+      "delayed": 8.577696424700302e-36,
+      "last_pair": 7.599672604868011e-28,
+      "second_phase": 1.2771973032596904e-34,
+      "epoch": 3.284704193621535e-149
+    },
+    "blocks": {
+      "10": 13.72146318135771,
+      "11": 15.000000000111614,
+      "12": 63.000000000001165,
+      "13": 10.0
+    }
+  }
+}

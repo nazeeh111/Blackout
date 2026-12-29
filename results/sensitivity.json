@@ -1,0 +1,482 @@
+{
+  "default": {
+    "format": "blackout.replay/1",
+    "device": {
+      "visibility": 0.97,
+      "readout": 0.01,
+      "hold_us": 10,
+      "coherence_us": 1000,
+      "supply_hz": 2,
+      "launch_us": 500,
+      "measure_us": 40,
+      "price": 0,
+      "offer_price": 0
+    },
+    "contrast": 0.9223185445227199,
+    "split": [
+      7,
+      3,
+      4
+    ],
+    "fit_guard_blocks": 0,
+    "fit_guard_frames": 0,
+    "selection": "offline, no settlement gap",
+    "candidate_information": "snapshot, no current message",
+    "test": {
+      "windows": 3456000,
+      "paired": 12351,
+      "bundles": 371254
+    },
+    "available_fraction": 0.2,
+    "can_wait": false,
+    "late_update": false,
+    "patch_allowed": true,
+    "classical": {
+      "patch": "2,3",
+      "policy": "class only",
+      "misses": 100,
+      "empirical_floor": 85
+    },
+    "hybrid": {
+      "patch": "2,3",
+      "misses": 100.0,
+      "pairs": 0.0,
+      "paired_uses": 0.0,
+      "offers": 0.0,
+      "delta": 0.0,
+      "net": 0.0,
+      "cost": 0.0
+    },
+    "saved": 0.0,
+    "net": 0.0,
+    "net_vs_floor": -15.0,
+    "block_net": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "verdict": "validation kept pairs off",
+    "unrestricted_rewire_misses": 0
+  },
+  "fixed": {
+    "format": "blackout.replay/1",
+    "device": {
+      "visibility": 0.97,
+      "readout": 0.01,
+      "hold_us": 10,
+      "coherence_us": 1000,
+      "supply_hz": 2,
+      "launch_us": 500,
+      "measure_us": 40,
+      "price": 0,
+      "offer_price": 0
+    },
+    "contrast": 0.9223185445227199,
+    "split": [
+      7,
+      3,
+      4
+    ],
+    "fit_guard_blocks": 0,
+    "fit_guard_frames": 0,
+    "selection": "offline, no settlement gap",
+    "candidate_information": "snapshot, no current message",
+    "test": {
+      "windows": 3456000,
+      "paired": 12351,
+      "bundles": 371254
+    },
+    "available_fraction": 0.2,
+    "can_wait": false,
+    "late_update": false,
+    "patch_allowed": false,
+    "classical": {
+      "patch": "as built",
+      "policy": "history + prior",
+      "misses": 987,
+      "empirical_floor": 678
+    },
+    "hybrid": {
+      "patch": "as built",
+      "misses": 978.4813082841514,
+      "pairs": 9526.6,
+      "paired_uses": 170.60000000000002,
+      "offers": 691200.0,
+      "delta": 8.518691715848622,
+      "net": 8.518691715848622,
+      "cost": 0.0
+    },
+    "saved": 8.518691715848604,
+    "net": 8.518691715848604,
+    "net_vs_floor": -300.4813082841514,
+    "block_net": [
+      6.309600281190768,
+      2.493100424582508,
+      -8.832122534776317,
+      8.54811354485166
+    ],
+    "verdict": "gain does not clear the empirical local envelope",
+    "unrestricted_rewire_misses": 0
+  },
+  "ideal": {
+    "format": "blackout.replay/1",
+    "device": {
+      "visibility": 1,
+      "readout": 0,
+      "hold_us": 0,
+      "coherence_us": 1000,
+      "supply_hz": 10,
+      "launch_us": 500,
+      "measure_us": 0,
+      "price": 0,
+      "offer_price": 0
+    },
+    "contrast": 1.0,
+    "split": [
+      7,
+      3,
+      4
+    ],
+    "fit_guard_blocks": 0,
+    "fit_guard_frames": 0,
+    "selection": "offline, no settlement gap",
+    "candidate_information": "snapshot, no current message",
+    "test": {
+      "windows": 3456000,
+      "paired": 12351,
+      "bundles": 371254
+    },
+    "available_fraction": 1,
+    "can_wait": false,
+    "late_update": false,
+    "patch_allowed": true,
+    "classical": {
+      "patch": "2,3",
+      "policy": "class only",
+      "misses": 100,
+      "empirical_floor": 85
+    },
+    "hybrid": {
+      "patch": "2,3",
+      "misses": 100.0,
+      "pairs": 0.0,
+      "paired_uses": 0.0,
+      "offers": 0.0,
+      "delta": 0.0,
+      "net": 0.0,
+      "cost": 0.0
+    },
+    "saved": 0.0,
+    "net": 0.0,
+    "net_vs_floor": -15.0,
+    "block_net": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "verdict": "validation kept pairs off",
+    "unrestricted_rewire_misses": 0
+  },
+  "fixed_ideal": {
+    "format": "blackout.replay/1",
+    "device": {
+      "visibility": 1,
+      "readout": 0,
+      "hold_us": 0,
+      "coherence_us": 1000,
+      "supply_hz": 10,
+      "launch_us": 500,
+      "measure_us": 0,
+      "price": 0,
+      "offer_price": 0
+    },
+    "contrast": 1.0,
+    "split": [
+      7,
+      3,
+      4
+    ],
+    "fit_guard_blocks": 0,
+    "fit_guard_frames": 0,
+    "selection": "offline, no settlement gap",
+    "candidate_information": "snapshot, no current message",
+    "test": {
+      "windows": 3456000,
+      "paired": 12351,
+      "bundles": 371254
+    },
+    "available_fraction": 1,
+    "can_wait": false,
+    "late_update": false,
+    "patch_allowed": false,
+    "classical": {
+      "patch": "as built",
+      "policy": "history + prior",
+      "misses": 987,
+      "empirical_floor": 678
+    },
+    "hybrid": {
+      "patch": "as built",
+      "misses": 987.0,
+      "pairs": 0.0,
+      "paired_uses": 0.0,
+      "offers": 0.0,
+      "delta": 0.0,
+      "net": 0.0,
+      "cost": 0.0
+    },
+    "saved": 0.0,
+    "net": 0.0,
+    "net_vs_floor": -309.0,
+    "block_net": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "verdict": "validation kept pairs off",
+    "unrestricted_rewire_misses": 0
+  },
+  "priced": {
+    "format": "blackout.replay/1",
+    "device": {
+      "visibility": 0.97,
+      "readout": 0.01,
+      "hold_us": 10,
+      "coherence_us": 1000,
+      "supply_hz": 2,
+      "launch_us": 500,
+      "measure_us": 40,
+      "price": 0.0002,
+      "offer_price": 0
+    },
+    "contrast": 0.9223185445227199,
+    "split": [
+      7,
+      3,
+      4
+    ],
+    "fit_guard_blocks": 0,
+    "fit_guard_frames": 0,
+    "selection": "offline, no settlement gap",
+    "candidate_information": "snapshot, no current message",
+    "test": {
+      "windows": 3456000,
+      "paired": 12351,
+      "bundles": 371254
+    },
+    "available_fraction": 0.2,
+    "can_wait": false,
+    "late_update": false,
+    "patch_allowed": true,
+    "classical": {
+      "patch": "2,3",
+      "policy": "class only",
+      "misses": 100,
+      "empirical_floor": 85
+    },
+    "hybrid": {
+      "patch": "2,3",
+      "misses": 100.0,
+      "pairs": 0.0,
+      "paired_uses": 0.0,
+      "offers": 0.0,
+      "delta": 0.0,
+      "net": 0.0,
+      "cost": 0.0
+    },
+    "saved": 0.0,
+    "net": 0.0,
+    "net_vs_floor": -15.0,
+    "block_net": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "verdict": "validation kept pairs off",
+    "unrestricted_rewire_misses": 0
+  },
+  "weak": {
+    "format": "blackout.replay/1",
+    "device": {
+      "visibility": 0.75,
+      "readout": 0.01,
+      "hold_us": 10,
+      "coherence_us": 1000,
+      "supply_hz": 2,
+      "launch_us": 500,
+      "measure_us": 40,
+      "price": 0,
+      "offer_price": 0
+    },
+    "contrast": 0.7131328952495257,
+    "split": [
+      7,
+      3,
+      4
+    ],
+    "fit_guard_blocks": 0,
+    "fit_guard_frames": 0,
+    "selection": "offline, no settlement gap",
+    "candidate_information": "snapshot, no current message",
+    "test": {
+      "windows": 3456000,
+      "paired": 12351,
+      "bundles": 371254
+    },
+    "available_fraction": 0.2,
+    "can_wait": false,
+    "late_update": false,
+    "patch_allowed": true,
+    "classical": {
+      "patch": "2,3",
+      "policy": "class only",
+      "misses": 100,
+      "empirical_floor": 85
+    },
+    "hybrid": {
+      "patch": "2,3",
+      "misses": 100.0,
+      "pairs": 0.0,
+      "paired_uses": 0.0,
+      "offers": 0.0,
+      "delta": 0.0,
+      "net": 0.0,
+      "cost": 0.0
+    },
+    "saved": 0.0,
+    "net": 0.0,
+    "net_vs_floor": -15.0,
+    "block_net": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "verdict": "validation kept pairs off",
+    "unrestricted_rewire_misses": 0
+  },
+  "slow": {
+    "format": "blackout.replay/1",
+    "device": {
+      "visibility": 0.97,
+      "readout": 0.01,
+      "hold_us": 10,
+      "coherence_us": 1000,
+      "supply_hz": 2,
+      "launch_us": 500,
+      "measure_us": 3501,
+      "price": 0,
+      "offer_price": 0
+    },
+    "contrast": 0.9223185445227199,
+    "split": [
+      7,
+      3,
+      4
+    ],
+    "fit_guard_blocks": 0,
+    "fit_guard_frames": 0,
+    "selection": "offline, no settlement gap",
+    "candidate_information": "snapshot, no current message",
+    "test": {
+      "windows": 3456000,
+      "paired": 12351,
+      "bundles": 371254
+    },
+    "available_fraction": 0,
+    "can_wait": false,
+    "late_update": false,
+    "patch_allowed": true,
+    "classical": {
+      "patch": "2,3",
+      "policy": "class only",
+      "misses": 100,
+      "empirical_floor": 85
+    },
+    "hybrid": {
+      "patch": "2,3",
+      "misses": 100.0,
+      "pairs": 0.0,
+      "paired_uses": 0.0,
+      "offers": 0.0,
+      "delta": 0.0,
+      "net": 0.0,
+      "cost": 0.0
+    },
+    "saved": 0.0,
+    "net": 0.0,
+    "net_vs_floor": -15.0,
+    "block_net": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "verdict": "measurement too slow",
+    "unrestricted_rewire_misses": 0
+  },
+  "zero": {
+    "format": "blackout.replay/1",
+    "device": {
+      "visibility": 0.97,
+      "readout": 0.01,
+      "hold_us": 10,
+      "coherence_us": 1000,
+      "supply_hz": 0,
+      "launch_us": 500,
+      "measure_us": 40,
+      "price": 0,
+      "offer_price": 0
+    },
+    "contrast": 0.9223185445227199,
+    "split": [
+      7,
+      3,
+      4
+    ],
+    "fit_guard_blocks": 0,
+    "fit_guard_frames": 0,
+    "selection": "offline, no settlement gap",
+    "candidate_information": "snapshot, no current message",
+    "test": {
+      "windows": 3456000,
+      "paired": 12351,
+      "bundles": 371254
+    },
+    "available_fraction": 0.0,
+    "can_wait": false,
+    "late_update": false,
+    "patch_allowed": true,
+    "classical": {
+      "patch": "2,3",
+      "policy": "class only",
+      "misses": 100,
+      "empirical_floor": 85
+    },
+    "hybrid": {
+      "patch": "2,3",
+      "misses": 100.0,
+      "pairs": 0.0,
+      "paired_uses": 0.0,
+      "offers": 0.0,
+      "delta": 0.0,
+      "net": 0.0,
+      "cost": 0.0
+    },
+    "saved": 0.0,
+    "net": 0.0,
+    "net_vs_floor": -15.0,
+    "block_net": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "verdict": "no supply",
+    "unrestricted_rewire_misses": 0
+  }
+}

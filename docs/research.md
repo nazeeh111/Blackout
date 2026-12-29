@@ -1,0 +1,42 @@
+# Research map and falsification targets
+
+The distinction to keep is between a **correlation advantage** under a specified information boundary, and a **computational speedup**. Blackout concerns the former. All learning and most tests here run on an ordinary CPU. Hardware input comes from archival Bell counts and two published processor schedules per device. The current timing trials are simulated.
+
+## Where the work starts
+
+| Prior work | What Blackout inherits or tests |
+|---|---|
+| [Cirel’son on quantum correlations](https://doi.org/10.1007/BF00417500), [Cleve, Høyer, Toner and Watrous on nonlocal games](https://arxiv.org/abs/quant-ph/0404076) | Correlation geometry and two-party games. The verifier scores explicit axes and checks the upper certificate independently. |
+| [Ramanathan et al. on XOR games](https://arxiv.org/abs/1406.0995), [Escolà et al. on tight correlation inequalities](https://arxiv.org/abs/1908.06669), [Zelazo and Bürger on signed Laplacians](https://arxiv.org/abs/1408.2187) | The no-gain criterion and electrical threshold build on existing theory. We turn a deleted-edge test into paired predictions under a fixed joint input distribution. |
+| [Braunstein and Caves on chained Bell inequalities](https://www-users.york.ac.uk/~sb54/papers/90/bcB90.pdf) | The heavy cycle in our all-settings family is familiar. The full-support filler proof and dense paired example test a particular restriction-screening procedure. |
+| [Reinforcement learning for Bell games](https://arxiv.org/abs/1912.10783), [eQMARL, ICLR 2025](https://proceedings.iclr.cc/paper_files/paper/2025/hash/1501cf6224bffd1ae2ade9243bd94f3b-Abstract-Conference.html) | Learning quantum strategies and using quantum components in multiagent systems are established topics. A quantum critic by itself would not change what the pilots can do after the radios go out. |
+| [Learning to Coordinate via Quantum Entanglement in Multi-Agent Reinforcement Learning](https://arxiv.org/html/2602.08965v1), especially §6 | The authors explicitly discuss asynchronous coordination. Our agents use local stopping rules on a stored pair and train restricted binary local policies. They do not implement the paper's full PPO or general positive-operator-valued measurements. |
+| [Quantum Advantage in Multi Agent Reinforcement Learning](https://arxiv.org/abs/2605.14235) | A learned score is compared to an information-theoretic classical optimum here. Beating a training algorithm alone is insufficient. |
+| [da Silva and Wehner, entanglement and distributed systems](https://arxiv.org/abs/2602.04588) | Real queueing work motivates the dispatch problem. Blackout studies a different one-deadline reservation model, where a wiring change sometimes dominates ideal entanglement. |
+| [Quantum Nonlocality under Latency Constraints](https://arxiv.org/abs/2510.26349) and [Li et al. on operational criteria](https://arxiv.org/abs/2604.07451) | The clock model has hard deadlines. We separately expose rate, lifetime, price, delay and monitoring limits. A finite trace comparison is not evidence of a stationary advantage. |
+| [Quantum Nonlocal Games on Graph Ensembles](https://arxiv.org/abs/2606.16784) | Graph uncertainty and remote experiments have precedents. Our numerical perturbation study and the relabelling study are different kinds of transfer. |
+| [Storz et al., superconducting Bell test](https://www.nature.com/articles/s41586-023-05885-0) and [the count table](https://www.research-collection.ethz.ch/server/api/core/bitstreams/006af2cc-e045-4e0d-9e40-ec134158de21/content#page=136) | Independent source of the four aggregate frequency vectors. The [forecast projection](forecast.md) uses them as a model input only. |
+| [NIST on prediction-based ratios](https://www.nist.gov/publications/asymptotically-optimal-confidences-rejecting-local-realism) | Time-ordered trials with independently chosen settings are needed for memory-robust evidence. Blackout's optional independent-trial intervals do not offer that guarantee. |
+
+Preprints are working papers. These references establish background and motivation. They are not an exhaustive priority search or evidence of a world-first result.
+
+## What could overturn these conclusions?
+
+- **Switch.** Exhibit a feasible physical strategy above the exactly closed classical value, or a shared-randomness plan not in the finite response-table convex hull under precisely these inputs. An alternative test that lets players know a remote clue changes the experiment.
+- **Dense example.** Find a proper, nonempty restriction that retains a gain with the declared weights. Reweighting the surviving edges would test a different property. The example makes no claim that its physical correlations evade all smaller Bell inequalities.
+- **Timing.** The link count assumes boxes conditionally independent given a classical seed and no adaptive quantum memory in the comparison. A persistent device or an answer that can wait beyond the call changes the model. At 16 beats the last strict margin is small. A separate [construction](wiring.md) attains that ceiling with hypothetical boxes. Check storage before using it to design an experiment.
+- **Learning.** The forecast schedule has a hand solution. Test a model on different hidden rule classes, detector latencies and time-varying inputs before arguing for general adaptation. The current methods use structural knowledge of XOR rewards, post-episode detector labels and a simulator. Only the policies are decentralized.
+- **Routing.** The model isolates launch contention. More public history, local backlog, transmission before the frame starts, added capacity or a more flexible route menu can invalidate the numerical floor. The inference workload already shows how a stronger comparator changes the story.
+
+## Repeating the literature check
+
+Before changing a scientific claim, compare the latest versions of the papers above to the precise information pattern, admissible resources, objective and evidence here. Search for instantaneous nonlocal coordination, entanglement-assisted decentralized control, signed-Laplacian equality in XOR games, causal wirings of no-signalling resources and deadline-aware scheduling. Record a counterexample with the matrix, normalization, local observations and allowed preparation. This project installs no background monitor or remote service.
+
+## Additional questions from the implementation
+
+- [Memory-channel tests](https://arxiv.org/abs/1710.04710), [two-point certification](https://arxiv.org/abs/2601.14191) and [multi-time memory](https://arxiv.org/abs/2611.17268) concern related notions of retention. Our [fresh-supply comparison](memory.md) assumes a conditional product of prescheduled arrivals. [False dawn](false-dawn.md) has both an exactly attained clock family and an optimization over a possibly loose relaxation.
+- [Entanglement scheduling using reinforcement learning](https://arxiv.org/abs/2612.12435) addresses resource supply to a distributed quantum computer. Here a pilot can keep a qubit when waiting for an unknown local call. The calibration policy selects the sampling distribution of a test.
+- [Pal et al.](https://arxiv.org/abs/2601.08290) study drift. Swapping the order of measurement batches can change a readout table for reasons unrelated to memory. The [two-instrument replay](instruments.md) treats them as frozen observed frequencies. [The full correlation polytope](https://arxiv.org/abs/quant-ph/0102024) explains why one table is simulable using shared randomness.
+- A new [preprint on Werner states](https://arxiv.org/abs/2612.41286) investigates arbitrary measurements and the locality threshold. Our smaller [selective-action calculation](noise.md) is an explicit game-dependent comparison with exact certificates, restricted to two outputs and one noisy Bell pair.
+- [Learning with delayed observations](https://arxiv.org/abs/1902.10433) motivates a stronger classical comparison. The [online result](online.md) demonstrates how much a falsely short classical memory can inflate the apparent practical relevance of an ideal resource.
+- [Brown and Colbeck on sequential observers](https://arxiv.org/abs/2003.12105) allow successive observers to act on a persistent quantum system. Such a system crosses the classical cuts in our [response-window model](windows.md). The independent-arrival upper bound is therefore compatible with violations by many sequential observers.

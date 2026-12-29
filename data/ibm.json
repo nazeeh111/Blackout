@@ -1,0 +1,185 @@
+{
+  "source": "ramkrip/qubitbellchsh",
+  "revision": "9a9f0f62118006b32767882374d22331c58180e8",
+  "settings": [
+    "a0b0",
+    "a0b1",
+    "a1b0",
+    "a1b1"
+  ],
+  "shots_per_setting_repeat": 1024,
+  "series": {
+    "fez_roundrobin": {
+      "file": "chsh_counts_ibm_fez_q01_roundrobin_qpu.csv",
+      "git_blob": "66f08ffc73db656b1f66dfa415b7dace6c8f19a2",
+      "sha256": "ce9c88f84afe65ce0f26bb2bad01e8f9818215530bf05739a239f2d6bc611b62",
+      "equal_by_repeat_and_setting": [
+        [
+          189,
+          178,
+          173,
+          847
+        ],
+        [
+          198,
+          187,
+          185,
+          838
+        ],
+        [
+          193,
+          200,
+          167,
+          834
+        ],
+        [
+          189,
+          197,
+          207,
+          830
+        ],
+        [
+          204,
+          206,
+          179,
+          835
+        ],
+        [
+          193,
+          196,
+          182,
+          866
+        ]
+      ]
+    },
+    "fez_blocked_static": {
+      "file": "chsh_counts_ibm_fez_q01_blocked_static_qpu.csv",
+      "git_blob": "f8261218bf3cb80288e155eed4a547ad24a231ef",
+      "sha256": "8bb59b2f775116376416af022e914743579e5894c3df7c1946a1037bd96b80c2",
+      "equal_by_repeat_and_setting": [
+        [
+          199,
+          199,
+          189,
+          825
+        ],
+        [
+          198,
+          184,
+          187,
+          838
+        ],
+        [
+          181,
+          196,
+          182,
+          835
+        ],
+        [
+          187,
+          193,
+          180,
+          837
+        ],
+        [
+          192,
+          237,
+          164,
+          833
+        ],
+        [
+          205,
+          214,
+          194,
+          836
+        ]
+      ]
+    },
+    "torino_roundrobin": {
+      "file": "chsh_counts_ibm_torino_q4041_roundrobin_qpu.csv",
+      "git_blob": "febc4fbcd34e4a16983eafa4a5ccfb72dbc35058",
+      "sha256": "7ab9006dd1604488e0cec40b33c254455c47d9432b66623cfd60b22fb27fc47c",
+      "equal_by_repeat_and_setting": [
+        [
+          344,
+          232,
+          269,
+          713
+        ],
+        [
+          336,
+          232,
+          248,
+          705
+        ],
+        [
+          353,
+          231,
+          273,
+          705
+        ],
+        [
+          275,
+          202,
+          257,
+          716
+        ],
+        [
+          309,
+          249,
+          234,
+          698
+        ],
+        [
+          309,
+          240,
+          239,
+          686
+        ]
+      ]
+    },
+    "torino_blocked_static": {
+      "file": "chsh_counts_ibm_torino_q4041_blocked_static_qpu.csv",
+      "git_blob": "9af80c6ac54469d439d502d129ece1a0b1af8ef1",
+      "sha256": "39c318a42a95743410a185064b5594c16283c98e4b73adf5c719e3242dd89bb2",
+      "equal_by_repeat_and_setting": [
+        [
+          319,
+          255,
+          249,
+          714
+        ],
+        [
+          330,
+          233,
+          246,
+          713
+        ],
+        [
+          335,
+          234,
+          252,
+          717
+        ],
+        [
+          321,
+          253,
+          224,
+          713
+        ],
+        [
+          313,
+          221,
+          249,
+          726
+        ],
+        [
+          308,
+          232,
+          242,
+          704
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,4143 @@
+{
+  "seed": 481,
+  "count": 63,
+  "switches": 34,
+  "boundary": 5,
+  "mismatches": 0,
+  "cases": [
+    {
+      "matrix": [
+        [
+          19,
+          9,
+          0,
+          81,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          9,
+          0,
+          0,
+          0
+        ],
+        [
+          -9,
+          0,
+          9,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          126,
+          99,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          126,
+          90
+        ],
+        [
+          9,
+          0,
+          0,
+          0,
+          0,
+          72
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          630,
+          630
+        ],
+        "closing_weights": [
+          "infinite",
+          "1140093/59615"
+        ],
+        "gaps": [
+          true,
+          true
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 4096,
+          "classical": "658/667",
+          "quantum_lower": 0.9939589139146132,
+          "quantum_upper": 0.9939589157571589,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 4096,
+          "classical": "658/667",
+          "quantum_lower": 0.9865068187753094,
+          "quantum_upper": 0.9865105917626312,
+          "advantage": true
+        }
+      ]
+    },
+    {
+      "matrix": [
+        [
+          20,
+          9,
+          0,
+          81,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          9,
+          0,
+          0,
+          0
+        ],
+        [
+          -9,
+          0,
+          9,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          126,
+          99,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          126,
+          90
+        ],
+        [
+          9,
+          0,
+          0,
+          0,
+          0,
+          72
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          630,
+          630
+        ],
+        "closing_weights": [
+          "infinite",
+          "1140093/59615"
+        ],
+        "gaps": [
+          true,
+          false
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 4096,
+          "classical": "659/668",
+          "quantum_lower": 0.9939531672071084,
+          "quantum_upper": 0.9939531690468563,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 4096,
+          "classical": "659/668",
+          "quantum_lower": 0.9865269461077845,
+          "quantum_upper": 0.9865269461077845,
+          "advantage": false
+        }
+      ]
+    },
+    {
+      "matrix": [
+        [
+          15,
+          7,
+          0,
+          28
+        ],
+        [
+          0,
+          7,
+          7,
+          0
+        ],
+        [
+          -7,
+          0,
+          7,
+          0
+        ],
+        [
+          7,
+          0,
+          0,
+          21
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          77,
+          77
+        ],
+        "closing_weights": [
+          "infinite",
+          "77/5"
+        ],
+        "gaps": [
+          true,
+          true
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 256,
+          "classical": "99/106",
+          "quantum_lower": 0.9704164770908476,
+          "quantum_upper": 0.9704164790238208,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 256,
+          "classical": "99/106",
+          "quantum_lower": 0.9339679697388172,
+          "quantum_upper": 0.9339679736037736,
+          "advantage": true
+        }
+      ]
+    },
+    {
+      "matrix": [
+        [
+          16,
+          7,
+          0,
+          28
+        ],
+        [
+          0,
+          7,
+          7,
+          0
+        ],
+        [
+          -7,
+          0,
+          7,
+          0
+        ],
+        [
+          7,
+          0,
+          0,
+          21
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          77,
+          77
+        ],
+        "closing_weights": [
+          "infinite",
+          "77/5"
+        ],
+        "gaps": [
+          true,
+          false
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 256,
+          "classical": "100/107",
+          "quantum_lower": 0.9706031849219827,
+          "quantum_upper": 0.9706031887509345,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 256,
+          "classical": "100/107",
+          "quantum_lower": 0.9345794392523364,
+          "quantum_upper": 0.9345794392523364,
+          "advantage": false
+        }
+      ]
+    },
+    {
+      "matrix": [
+        [
+          11,
+          7,
+          28
+        ],
+        [
+          -7,
+          7,
+          0
+        ],
+        [
+          7,
+          0,
+          28
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          70,
+          70
+        ],
+        "closing_weights": [
+          "infinite",
+          "35/3"
+        ],
+        "gaps": [
+          true,
+          true
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 64,
+          "classical": "88/95",
+          "quantum_lower": 0.9505010672830055,
+          "quantum_upper": 0.9505010737510526,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 64,
+          "classical": "88/95",
+          "quantum_lower": 0.9263542357167551,
+          "quantum_upper": 0.9263542373342105,
+          "advantage": true
+        }
+      ]
+    },
+    {
+      "matrix": [
+        [
+          12,
+          7,
+          28
+        ],
+        [
+          -7,
+          7,
+          0
+        ],
+        [
+          7,
+          0,
+          28
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          70,
+          70
+        ],
+        "closing_weights": [
+          "infinite",
+          "35/3"
+        ],
+        "gaps": [
+          true,
+          false
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 64,
+          "classical": "89/96",
+          "quantum_lower": 0.9506956069704131,
+          "quantum_upper": 0.9506956133710938,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 64,
+          "classical": "89/96",
+          "quantum_lower": 0.9270833333333334,
+          "quantum_upper": 0.9270833333333334,
+          "advantage": false
+        }
+      ]
+    },
+    {
+      "matrix": [
+        [
+          13,
+          6,
+          0,
+          0,
+          24
+        ],
+        [
+          0,
+          6,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          6,
+          6,
+          0
+        ],
+        [
+          -6,
+          0,
+          0,
+          6,
+          0
+        ],
+        [
+          6,
+          0,
+          0,
+          0,
+          18
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          78,
+          78
+        ],
+        "closing_weights": [
+          "infinite",
+          "474/35"
+        ],
+        "gaps": [
+          true,
+          true
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 1024,
+          "classical": "97/103",
+          "quantum_lower": 0.9807470878268089,
+          "quantum_upper": 0.9807470977699029,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 1024,
+          "classical": "97/103",
+          "quantum_lower": 0.941760445267943,
+          "quantum_upper": 0.941760446512136,
+          "advantage": true
+        }
+      ]
+    },
+    {
+      "matrix": [
+        [
+          14,
+          6,
+          0,
+          0,
+          24
+        ],
+        [
+          0,
+          6,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          6,
+          6,
+          0
+        ],
+        [
+          -6,
+          0,
+          0,
+          6,
+          0
+        ],
+        [
+          6,
+          0,
+          0,
+          0,
+          18
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          78,
+          78
+        ],
+        "closing_weights": [
+          "infinite",
+          "474/35"
+        ],
+        "gaps": [
+          true,
+          false
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 1024,
+          "classical": "98/104",
+          "quantum_lower": 0.9808820629543974,
+          "quantum_upper": 0.9808820678786058,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 1024,
+          "classical": "98/104",
+          "quantum_lower": 0.9423076923076923,
+          "quantum_upper": 0.9423076923076923,
+          "advantage": false
+        }
+      ]
+    },
+    {
+      "matrix": [
+        [
+          4,
+          2,
+          0,
+          18,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          -2,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          28,
+          18,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          16,
+          22
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          0,
+          22
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          132,
+          132
+        ],
+        "closing_weights": [
+          "infinite",
+          "10202/2215"
+        ],
+        "gaps": [
+          true,
+          true
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 4096,
+          "classical": "138/140",
+          "quantum_lower": 0.9936229909834382,
+          "quantum_upper": 0.9936229953730357,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 4096,
+          "classical": "138/140",
+          "quantum_lower": 0.9857461752342349,
+          "quantum_upper": 0.9857461774294642,
+          "advantage": true
+        }
+      ]
+    },
+    {
+      "matrix": [
+        [
+          5,
+          2,
+          0,
+          18,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          -2,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          28,
+          18,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          16,
+          22
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          0,
+          22
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          132,
+          132
+        ],
+        "closing_weights": [
+          "infinite",
+          "10202/2215"
+        ],
+        "gaps": [
+          true,
+          false
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 4096,
+          "classical": "139/141",
+          "quantum_lower": 0.993600970546079,
+          "quantum_upper": 0.9936009727257092,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 4096,
+          "classical": "139/141",
+          "quantum_lower": 0.9858156028368794,
+          "quantum_upper": 0.9858156028368794,
+          "advantage": false
+        }
+      ]
+    },
+    {
+      "matrix": [
+        [
+          14,
+          10,
+          40
+        ],
+        [
+          -10,
+          10,
+          0
+        ],
+        [
+          10,
+          0,
+          50
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          110,
+          110
+        ],
+        "closing_weights": [
+          "infinite",
+          "490/33"
+        ],
+        "gaps": [
+          true,
+          true
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 64,
+          "classical": "134/144",
+          "quantum_lower": 0.9537082154984108,
+          "quantum_upper": 0.9537082197654514,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 64,
+          "classical": "134/144",
+          "quantum_lower": 0.9305987449137083,
+          "quantum_upper": 0.930598747047743,
+          "advantage": true
+        }
+      ]
+    },
+    {
+      "matrix": [
+        [
+          15,
+          10,
+          40
+        ],
+        [
+          -10,
+          10,
+          0
+        ],
+        [
+          10,
+          0,
+          50
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          110,
+          110
+        ],
+        "closing_weights": [
+          "infinite",
+          "490/33"
+        ],
+        "gaps": [
+          true,
+          false
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 64,
+          "classical": "135/145",
+          "quantum_lower": 0.9537824344758383,
+          "quantum_upper": 0.9537824387136207,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 64,
+          "classical": "135/145",
+          "quantum_lower": 0.9310344827586207,
+          "quantum_upper": 0.9310344827586207,
+          "advantage": false
+        }
+      ]
+    },
+    {
+      "matrix": [
+        [
+          7,
+          4,
+          32,
+          0
+        ],
+        [
+          -4,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          24,
+          32
+        ],
+        [
+          4,
+          0,
+          0,
+          32
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          128,
+          128
+        ],
+        "closing_weights": [
+          "infinite",
+          "244/33"
+        ],
+        "gaps": [
+          true,
+          true
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 256,
+          "classical": "139/143",
+          "quantum_lower": 0.981071673021905,
+          "quantum_upper": 0.9810716758870629,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 256,
+          "classical": "139/143",
+          "quantum_lower": 0.9720384749532891,
+          "quantum_upper": 0.9720385666125874,
+          "advantage": true
+        }
+      ]
+    },
+    {
+      "matrix": [
+        [
+          8,
+          4,
+          32,
+          0
+        ],
+        [
+          -4,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          24,
+          32
+        ],
+        [
+          4,
+          0,
+          0,
+          32
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          128,
+          128
+        ],
+        "closing_weights": [
+          "infinite",
+          "244/33"
+        ],
+        "gaps": [
+          true,
+          false
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 256,
+          "classical": "140/144",
+          "quantum_lower": 0.981021636305744,
+          "quantum_upper": 0.9810216419953125,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 256,
+          "classical": "140/144",
+          "quantum_lower": 0.9722222222222222,
+          "quantum_upper": 0.9722222222222222,
+          "advantage": false
+        }
+      ]
+    },
+    {
+      "matrix": [
+        [
+          12,
+          8,
+          0,
+          40
+        ],
+        [
+          0,
+          8,
+          8,
+          0
+        ],
+        [
+          -8,
+          0,
+          8,
+          0
+        ],
+        [
+          8,
+          0,
+          0,
+          32
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          104,
+          104
+        ],
+        "closing_weights": [
+          "infinite",
+          "712/55"
+        ],
+        "gaps": [
+          true,
+          true
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 256,
+          "classical": "124/132",
+          "quantum_lower": 0.9732961333273985,
+          "quantum_upper": 0.97329613643125,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 256,
+          "classical": "124/132",
+          "quantum_lower": 0.9394696269228173,
+          "quantum_upper": 0.9394696300267046,
+          "advantage": true
+        }
+      ]
+    },
+    {
+      "matrix": [
+        [
+          13,
+          8,
+          0,
+          40
+        ],
+        [
+          0,
+          8,
+          8,
+          0
+        ],
+        [
+          -8,
+          0,
+          8,
+          0
+        ],
+        [
+          8,
+          0,
+          0,
+          32
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          104,
+          104
+        ],
+        "closing_weights": [
+          "infinite",
+          "712/55"
+        ],
+        "gaps": [
+          true,
+          false
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 256,
+          "classical": "125/133",
+          "quantum_lower": 0.9733845482702627,
+          "quantum_upper": 0.9733845513509398,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 256,
+          "classical": "125/133",
+          "quantum_lower": 0.9398496240601504,
+          "quantum_upper": 0.9398496240601504,
+          "advantage": false
+        }
+      ]
+    },
+    {
+      "matrix": [
+        [
+          14,
+          7,
+          0,
+          77,
+          0,
+          0
+        ],
+        [
+          0,
+          7,
+          7,
+          0,
+          0,
+          0
+        ],
+        [
+          -7,
+          0,
+          7,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          63,
+          91,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          70,
+          70
+        ],
+        [
+          7,
+          0,
+          0,
+          0,
+          0,
+          84
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          483,
+          483
+        ],
+        "closing_weights": [
+          "infinite",
+          "822031/56335"
+        ],
+        "gaps": [
+          true,
+          true
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 4096,
+          "classical": "504/511",
+          "quantum_lower": 0.9938827311407411,
+          "quantum_upper": 0.9938827359504403,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 4096,
+          "classical": "504/511",
+          "quantum_lower": 0.9863044554234094,
+          "quantum_upper": 0.9863143050612524,
+          "advantage": true
+        }
+      ]
+    },
+    {
+      "matrix": [
+        [
+          15,
+          7,
+          0,
+          77,
+          0,
+          0
+        ],
+        [
+          0,
+          7,
+          7,
+          0,
+          0,
+          0
+        ],
+        [
+          -7,
+          0,
+          7,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          63,
+          91,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          70,
+          70
+        ],
+        [
+          7,
+          0,
+          0,
+          0,
+          0,
+          84
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          483,
+          483
+        ],
+        "closing_weights": [
+          "infinite",
+          "822031/56335"
+        ],
+        "gaps": [
+          true,
+          false
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 4096,
+          "classical": "505/512",
+          "quantum_lower": 0.9938741137897406,
+          "quantum_upper": 0.9938741185900879,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 4096,
+          "classical": "505/512",
+          "quantum_lower": 0.986328125,
+          "quantum_upper": 0.986328125,
+          "advantage": false
+        }
+      ]
+    },
+    {
+      "matrix": [
+        [
+          12,
+          8,
+          0,
+          32
+        ],
+        [
+          0,
+          8,
+          8,
+          0
+        ],
+        [
+          -8,
+          0,
+          8,
+          0
+        ],
+        [
+          8,
+          0,
+          0,
+          40
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          104,
+          104
+        ],
+        "closing_weights": [
+          "infinite",
+          "712/55"
+        ],
+        "gaps": [
+          true,
+          true
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 256,
+          "classical": "124/132",
+          "quantum_lower": 0.9732961333273981,
+          "quantum_upper": 0.9732961395344697,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 256,
+          "classical": "124/132",
+          "quantum_lower": 0.9394696269228174,
+          "quantum_upper": 0.9394696300265152,
+          "advantage": true
+        }
+      ]
+    },
+    {
+      "matrix": [
+        [
+          13,
+          8,
+          0,
+          32
+        ],
+        [
+          0,
+          8,
+          8,
+          0
+        ],
+        [
+          -8,
+          0,
+          8,
+          0
+        ],
+        [
+          8,
+          0,
+          0,
+          40
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          104,
+          104
+        ],
+        "closing_weights": [
+          "infinite",
+          "712/55"
+        ],
+        "gaps": [
+          true,
+          false
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 256,
+          "classical": "125/133",
+          "quantum_lower": 0.9733845482702637,
+          "quantum_upper": 0.973384548656203,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 256,
+          "classical": "125/133",
+          "quantum_lower": 0.9398496240601504,
+          "quantum_upper": 0.9398496240601504,
+          "advantage": false
+        }
+      ]
+    },
+    {
+      "matrix": [
+        [
+          20,
+          10,
+          0,
+          100,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          -10,
+          0,
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          130,
+          120,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          120,
+          130
+        ],
+        [
+          10,
+          0,
+          0,
+          0,
+          0,
+          70
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          710,
+          710
+        ],
+        "closing_weights": [
+          "infinite",
+          "6229/298"
+        ],
+        "gaps": [
+          true,
+          true
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 4096,
+          "classical": "740/750",
+          "quantum_lower": 0.9940459244473384,
+          "quantum_upper": 0.9940459260859333,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 4096,
+          "classical": "740/750",
+          "quantum_lower": 0.9866700686617179,
+          "quantum_upper": 0.9866701210907334,
+          "advantage": true
+        }
+      ]
+    },
+    {
+      "matrix": [
+        [
+          21,
+          10,
+          0,
+          100,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          -10,
+          0,
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          130,
+          120,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          120,
+          130
+        ],
+        [
+          10,
+          0,
+          0,
+          0,
+          0,
+          70
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          710,
+          710
+        ],
+        "closing_weights": [
+          "infinite",
+          "6229/298"
+        ],
+        "gaps": [
+          true,
+          false
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 4096,
+          "classical": "741/751",
+          "quantum_lower": 0.9940396197543684,
+          "quantum_upper": 0.994039623026964,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 4096,
+          "classical": "741/751",
+          "quantum_lower": 0.9866844207723036,
+          "quantum_upper": 0.9866844207723036,
+          "advantage": false
+        }
+      ]
+    },
+    {
+      "matrix": [
+        [
+          20,
+          9,
+          0,
+          108,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          9,
+          0,
+          0,
+          0
+        ],
+        [
+          -9,
+          0,
+          9,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          99,
+          117,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          81,
+          63
+        ],
+        [
+          9,
+          0,
+          0,
+          0,
+          0,
+          99
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          603,
+          603
+        ],
+        "closing_weights": [
+          "infinite",
+          "1490607/72785"
+        ],
+        "gaps": [
+          true,
+          true
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 4096,
+          "classical": "632/641",
+          "quantum_lower": 0.9936998643955375,
+          "quantum_upper": 0.9936998682297972,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 4096,
+          "classical": "632/641",
+          "quantum_lower": 0.9859603179255271,
+          "quantum_upper": 0.9859603332617785,
+          "advantage": true
+        }
+      ]
+    },
+    {
+      "matrix": [
+        [
+          21,
+          9,
+          0,
+          108,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          9,
+          0,
+          0,
+          0
+        ],
+        [
+          -9,
+          0,
+          9,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          99,
+          117,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          81,
+          63
+        ],
+        [
+          9,
+          0,
+          0,
+          0,
+          0,
+          99
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          603,
+          603
+        ],
+        "closing_weights": [
+          "infinite",
+          "1490607/72785"
+        ],
+        "gaps": [
+          true,
+          false
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 4096,
+          "classical": "633/642",
+          "quantum_lower": 0.9936952866883322,
+          "quantum_upper": 0.9936952886025701,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 4096,
+          "classical": "633/642",
+          "quantum_lower": 0.985981308411215,
+          "quantum_upper": 0.985981308411215,
+          "advantage": false
+        }
+      ]
+    },
+    {
+      "matrix": [
+        [
+          8,
+          6,
+          0,
+          30
+        ],
+        [
+          0,
+          6,
+          6,
+          0
+        ],
+        [
+          -6,
+          0,
+          6,
+          0
+        ],
+        [
+          6,
+          0,
+          0,
+          30
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          84,
+          84
+        ],
+        "closing_weights": [
+          "infinite",
+          "44/5"
+        ],
+        "gaps": [
+          true,
+          true
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 256,
+          "classical": "98/104",
+          "quantum_lower": 0.9747173696975451,
+          "quantum_upper": 0.9747173736370193,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 256,
+          "classical": "98/104",
+          "quantum_lower": 0.9424450560458163,
+          "quantum_upper": 0.9424450580161058,
+          "advantage": true
+        }
+      ]
+    },
+    {
+      "matrix": [
+        [
+          9,
+          6,
+          0,
+          30
+        ],
+        [
+          0,
+          6,
+          6,
+          0
+        ],
+        [
+          -6,
+          0,
+          6,
+          0
+        ],
+        [
+          6,
+          0,
+          0,
+          30
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          84,
+          84
+        ],
+        "closing_weights": [
+          "infinite",
+          "44/5"
+        ],
+        "gaps": [
+          true,
+          false
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 256,
+          "classical": "99/105",
+          "quantum_lower": 0.9748001797907231,
+          "quantum_upper": 0.9748001836928571,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 256,
+          "classical": "99/105",
+          "quantum_lower": 0.9428571428571428,
+          "quantum_upper": 0.9428571428571428,
+          "advantage": false
+        }
+      ]
+    },
+    {
+      "matrix": [
+        [
+          10,
+          6,
+          60,
+          0
+        ],
+        [
+          -6,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          42,
+          36
+        ],
+        [
+          6,
+          0,
+          0,
+          54
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          204,
+          204
+        ],
+        "closing_weights": [
+          "infinite",
+          "1588/151"
+        ],
+        "gaps": [
+          true,
+          true
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 256,
+          "classical": "220/226",
+          "quantum_lower": 0.9820931780533989,
+          "quantum_upper": 0.9820931816786505,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 256,
+          "classical": "220/226",
+          "quantum_lower": 0.9734604939528545,
+          "quantum_upper": 0.9734606099461283,
+          "advantage": true
+        }
+      ]
+    },
+    {
+      "matrix": [
+        [
+          11,
+          6,
+          60,
+          0
+        ],
+        [
+          -6,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          42,
+          36
+        ],
+        [
+          6,
+          0,
+          0,
+          54
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          204,
+          204
+        ],
+        "closing_weights": [
+          "infinite",
+          "1588/151"
+        ],
+        "gaps": [
+          true,
+          false
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 256,
+          "classical": "221/227",
+          "quantum_lower": 0.9820464353748547,
+          "quantum_upper": 0.9820464389842511,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 256,
+          "classical": "221/227",
+          "quantum_lower": 0.973568281938326,
+          "quantum_upper": 0.973568281938326,
+          "advantage": false
+        }
+      ]
+    },
+    {
+      "matrix": [
+        [
+          12,
+          7,
+          0,
+          56,
+          0
+        ],
+        [
+          0,
+          7,
+          7,
+          0,
+          0
+        ],
+        [
+          -7,
+          0,
+          7,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          49,
+          56
+        ],
+        [
+          7,
+          0,
+          0,
+          0,
+          70
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          259,
+          259
+        ],
+        "closing_weights": [
+          "infinite",
+          "4403/355"
+        ],
+        "gaps": [
+          true,
+          true
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 1024,
+          "classical": "278/285",
+          "quantum_lower": 0.9891084625088641,
+          "quantum_upper": 0.9891084661024562,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 1024,
+          "classical": "278/285",
+          "quantum_lower": 0.9754433810172617,
+          "quantum_upper": 0.9754434385054386,
+          "advantage": true
+        }
+      ]
+    },
+    {
+      "matrix": [
+        [
+          13,
+          7,
+          0,
+          56,
+          0
+        ],
+        [
+          0,
+          7,
+          7,
+          0,
+          0
+        ],
+        [
+          -7,
+          0,
+          7,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          49,
+          56
+        ],
+        [
+          7,
+          0,
+          0,
+          0,
+          70
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          259,
+          259
+        ],
+        "closing_weights": [
+          "infinite",
+          "4403/355"
+        ],
+        "gaps": [
+          true,
+          false
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 1024,
+          "classical": "279/286",
+          "quantum_lower": 0.9891021321054966,
+          "quantum_upper": 0.9891021356863636,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 1024,
+          "classical": "279/286",
+          "quantum_lower": 0.9755244755244755,
+          "quantum_upper": 0.9755244755244755,
+          "advantage": false
+        }
+      ]
+    },
+    {
+      "matrix": [
+        [
+          6,
+          3,
+          0,
+          0,
+          36,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          3,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          -3,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          30,
+          27,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          27,
+          42
+        ],
+        [
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          30
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          210,
+          210
+        ],
+        "closing_weights": [
+          "infinite",
+          "24861/3731"
+        ],
+        "gaps": [
+          true,
+          true
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 16384,
+          "classical": "219/222",
+          "quantum_lower": 0.9955466265517827,
+          "quantum_upper": 0.995546629781419,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 16384,
+          "classical": "219/222",
+          "quantum_lower": 0.9865060694853057,
+          "quantum_upper": 0.986506082401464,
+          "advantage": true
+        }
+      ]
+    },
+    {
+      "matrix": [
+        [
+          7,
+          3,
+          0,
+          0,
+          36,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          3,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          -3,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          30,
+          27,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          27,
+          42
+        ],
+        [
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          30
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          210,
+          210
+        ],
+        "closing_weights": [
+          "infinite",
+          "24861/3731"
+        ],
+        "gaps": [
+          true,
+          false
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 16384,
+          "classical": "220/223",
+          "quantum_lower": 0.9955418362653522,
+          "quantum_upper": 0.9955418394806054,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 16384,
+          "classical": "220/223",
+          "quantum_lower": 0.9865470852017937,
+          "quantum_upper": 0.9865470852017937,
+          "advantage": false
+        }
+      ]
+    },
+    {
+      "matrix": [
+        [
+          16,
+          10,
+          0,
+          50
+        ],
+        [
+          0,
+          10,
+          10,
+          0
+        ],
+        [
+          -10,
+          0,
+          10,
+          0
+        ],
+        [
+          10,
+          0,
+          0,
+          40
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          130,
+          130
+        ],
+        "closing_weights": [
+          "infinite",
+          "178/11"
+        ],
+        "gaps": [
+          true,
+          true
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 256,
+          "classical": "156/166",
+          "quantum_lower": 0.9733660490897803,
+          "quantum_upper": 0.9733660540253012,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 256,
+          "classical": "156/166",
+          "quantum_lower": 0.9397607058995324,
+          "quantum_upper": 0.9397607848591868,
+          "advantage": true
+        }
+      ]
+    },
+    {
+      "matrix": [
+        [
+          17,
+          10,
+          0,
+          50
+        ],
+        [
+          0,
+          10,
+          10,
+          0
+        ],
+        [
+          -10,
+          0,
+          10,
+          0
+        ],
+        [
+          10,
+          0,
+          0,
+          40
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          130,
+          130
+        ],
+        "closing_weights": [
+          "infinite",
+          "178/11"
+        ],
+        "gaps": [
+          true,
+          false
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 256,
+          "classical": "157/167",
+          "quantum_lower": 0.9734422484727501,
+          "quantum_upper": 0.9734422533787425,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 256,
+          "classical": "157/167",
+          "quantum_lower": 0.9401197604790419,
+          "quantum_upper": 0.9401197604790419,
+          "advantage": false
+        }
+      ]
+    },
+    {
+      "matrix": [
+        [
+          16,
+          9,
+          27
+        ],
+        [
+          -9,
+          9,
+          0
+        ],
+        [
+          9,
+          0,
+          45
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          90,
+          90
+        ],
+        "closing_weights": [
+          "infinite",
+          "114/7"
+        ],
+        "gaps": [
+          true,
+          true
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 64,
+          "classical": "115/124",
+          "quantum_lower": 0.9508213081197114,
+          "quantum_upper": 0.950821313075,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 64,
+          "classical": "115/124",
+          "quantum_lower": 0.9274224081972898,
+          "quantum_upper": 0.927422447836492,
+          "advantage": true
+        }
+      ]
+    },
+    {
+      "matrix": [
+        [
+          17,
+          9,
+          27
+        ],
+        [
+          -9,
+          9,
+          0
+        ],
+        [
+          9,
+          0,
+          45
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          90,
+          90
+        ],
+        "closing_weights": [
+          "infinite",
+          "114/7"
+        ],
+        "gaps": [
+          true,
+          false
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 64,
+          "classical": "116/125",
+          "quantum_lower": 0.9509999477508131,
+          "quantum_upper": 0.9509999526664,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 64,
+          "classical": "116/125",
+          "quantum_lower": 0.928,
+          "quantum_upper": 0.928,
+          "advantage": false
+        }
+      ]
+    },
+    {
+      "matrix": [
+        [
+          17,
+          8,
+          0,
+          64,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          8,
+          0,
+          0,
+          0
+        ],
+        [
+          -8,
+          0,
+          8,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          120,
+          64,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          72,
+          120
+        ],
+        [
+          8,
+          0,
+          0,
+          0,
+          0,
+          88
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          560,
+          560
+        ],
+        "closing_weights": [
+          "infinite",
+          "72632/4105"
+        ],
+        "gaps": [
+          true,
+          true
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 4096,
+          "classical": "585/593",
+          "quantum_lower": 0.9939589870305036,
+          "quantum_upper": 0.9939589911750422,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 4096,
+          "classical": "585/593",
+          "quantum_lower": 0.9865118196194987,
+          "quantum_upper": 0.9865160634349073,
+          "advantage": true
+        }
+      ]
+    },
+    {
+      "matrix": [
+        [
+          18,
+          8,
+          0,
+          64,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          8,
+          0,
+          0,
+          0
+        ],
+        [
+          -8,
+          0,
+          8,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          120,
+          64,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          72,
+          120
+        ],
+        [
+          8,
+          0,
+          0,
+          0,
+          0,
+          88
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          560,
+          560
+        ],
+        "closing_weights": [
+          "infinite",
+          "72632/4105"
+        ],
+        "gaps": [
+          true,
+          false
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 4096,
+          "classical": "586/594",
+          "quantum_lower": 0.9939526862265765,
+          "quantum_upper": 0.9939526882955808,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 4096,
+          "classical": "586/594",
+          "quantum_lower": 0.9865319865319865,
+          "quantum_upper": 0.9865319865319865,
+          "advantage": false
+        }
+      ]
+    },
+    {
+      "matrix": [
+        [
+          11,
+          5,
+          25,
+          0
+        ],
+        [
+          -5,
+          5,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          35,
+          45
+        ],
+        [
+          5,
+          0,
+          0,
+          30
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          145,
+          145
+        ],
+        "closing_weights": [
+          "infinite",
+          "8255/717"
+        ],
+        "gaps": [
+          true,
+          true
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 256,
+          "classical": "161/166",
+          "quantum_lower": 0.9793071354276771,
+          "quantum_upper": 0.9793071366621988,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 256,
+          "classical": "161/166",
+          "quantum_lower": 0.9698850872593818,
+          "quantum_upper": 0.9698854030959337,
+          "advantage": true
+        }
+      ]
+    },
+    {
+      "matrix": [
+        [
+          12,
+          5,
+          25,
+          0
+        ],
+        [
+          -5,
+          5,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          35,
+          45
+        ],
+        [
+          5,
+          0,
+          0,
+          30
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          145,
+          145
+        ],
+        "closing_weights": [
+          "infinite",
+          "8255/717"
+        ],
+        "gaps": [
+          true,
+          false
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 256,
+          "classical": "162/167",
+          "quantum_lower": 0.9793121651536454,
+          "quantum_upper": 0.9793121676067366,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 256,
+          "classical": "162/167",
+          "quantum_lower": 0.9700598802395209,
+          "quantum_upper": 0.9700598802395209,
+          "advantage": false
+        }
+      ]
+    },
+    {
+      "matrix": [
+        [
+          18,
+          8,
+          0,
+          0,
+          32
+        ],
+        [
+          0,
+          8,
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          8,
+          8,
+          0
+        ],
+        [
+          -8,
+          0,
+          0,
+          8,
+          0
+        ],
+        [
+          8,
+          0,
+          0,
+          0,
+          24
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          104,
+          104
+        ],
+        "closing_weights": [
+          "infinite",
+          "632/35"
+        ],
+        "gaps": [
+          true,
+          true
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 1024,
+          "classical": "130/138",
+          "quantum_lower": 0.9808142020005712,
+          "quantum_upper": 0.9808142094219203,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 1024,
+          "classical": "130/138",
+          "quantum_lower": 0.9420290293684369,
+          "quantum_upper": 0.9420292668184782,
+          "advantage": true
+        }
+      ]
+    },
+    {
+      "matrix": [
+        [
+          19,
+          8,
+          0,
+          0,
+          32
+        ],
+        [
+          0,
+          8,
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          8,
+          8,
+          0
+        ],
+        [
+          -8,
+          0,
+          0,
+          8,
+          0
+        ],
+        [
+          8,
+          0,
+          0,
+          0,
+          24
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          104,
+          104
+        ],
+        "closing_weights": [
+          "infinite",
+          "632/35"
+        ],
+        "gaps": [
+          true,
+          false
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 1024,
+          "classical": "131/139",
+          "quantum_lower": 0.9809162354103012,
+          "quantum_upper": 0.9809162427778777,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 1024,
+          "classical": "131/139",
+          "quantum_lower": 0.9424460431654677,
+          "quantum_upper": 0.9424460431654677,
+          "advantage": false
+        }
+      ]
+    },
+    {
+      "matrix": [
+        [
+          16,
+          9,
+          72,
+          0
+        ],
+        [
+          -9,
+          9,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          54,
+          72
+        ],
+        [
+          9,
+          0,
+          0,
+          72
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          288,
+          288
+        ],
+        "closing_weights": [
+          "infinite",
+          "183/11"
+        ],
+        "gaps": [
+          true,
+          true
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 256,
+          "classical": "313/322",
+          "quantum_lower": 0.9810643354944748,
+          "quantum_upper": 0.9810643405829969,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 256,
+          "classical": "313/322",
+          "quantum_lower": 0.9720550096815721,
+          "quantum_upper": 0.9720550122259317,
+          "advantage": true
+        }
+      ]
+    },
+    {
+      "matrix": [
+        [
+          17,
+          9,
+          72,
+          0
+        ],
+        [
+          -9,
+          9,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          54,
+          72
+        ],
+        [
+          9,
+          0,
+          0,
+          72
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          288,
+          288
+        ],
+        "closing_weights": [
+          "infinite",
+          "183/11"
+        ],
+        "gaps": [
+          true,
+          false
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 256,
+          "classical": "314/323",
+          "quantum_lower": 0.9810396222848867,
+          "quantum_upper": 0.9810396229192725,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 256,
+          "classical": "314/323",
+          "quantum_lower": 0.9721362229102167,
+          "quantum_upper": 0.9721362229102167,
+          "advantage": false
+        }
+      ]
+    },
+    {
+      "matrix": [
+        [
+          17,
+          9,
+          81,
+          0
+        ],
+        [
+          -9,
+          9,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          45,
+          63
+        ],
+        [
+          9,
+          0,
+          0,
+          90
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          297,
+          297
+        ],
+        "closing_weights": [
+          "infinite",
+          "4827/281"
+        ],
+        "gaps": [
+          true,
+          true
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 256,
+          "classical": "323/332",
+          "quantum_lower": 0.9815572077132696,
+          "quantum_upper": 0.9815572080218373,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 256,
+          "classical": "323/332",
+          "quantum_lower": 0.9728919118982173,
+          "quantum_upper": 0.9729323389250752,
+          "advantage": true
+        }
+      ]
+    },
+    {
+      "matrix": [
+        [
+          18,
+          9,
+          81,
+          0
+        ],
+        [
+          -9,
+          9,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          45,
+          63
+        ],
+        [
+          9,
+          0,
+          0,
+          90
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          297,
+          297
+        ],
+        "closing_weights": [
+          "infinite",
+          "4827/281"
+        ],
+        "gaps": [
+          true,
+          false
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 256,
+          "classical": "324/333",
+          "quantum_lower": 0.9815378749018265,
+          "quantum_upper": 0.9815378798222973,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 256,
+          "classical": "324/333",
+          "quantum_lower": 0.972972972972973,
+          "quantum_upper": 0.972972972972973,
+          "advantage": false
+        }
+      ]
+    },
+    {
+      "matrix": [
+        [
+          4,
+          2,
+          0,
+          16,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          -2,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          26,
+          20,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          14,
+          24
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          0,
+          28
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          136,
+          136
+        ],
+        "closing_weights": [
+          "infinite",
+          "100454/21865"
+        ],
+        "gaps": [
+          true,
+          true
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 4096,
+          "classical": "142/144",
+          "quantum_lower": 0.9938000739170271,
+          "quantum_upper": 0.9938000760510417,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 4096,
+          "classical": "142/144",
+          "quantum_lower": 0.9861411528545632,
+          "quantum_upper": 0.9861411549890625,
+          "advantage": true
+        }
+      ]
+    },
+    {
+      "matrix": [
+        [
+          5,
+          2,
+          0,
+          16,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          -2,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          26,
+          20,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          14,
+          24
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          0,
+          28
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          136,
+          136
+        ],
+        "closing_weights": [
+          "infinite",
+          "100454/21865"
+        ],
+        "gaps": [
+          true,
+          false
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 4096,
+          "classical": "143/145",
+          "quantum_lower": 0.9937774554114118,
+          "quantum_upper": 0.9937774575310345,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 4096,
+          "classical": "143/145",
+          "quantum_lower": 0.9862068965517241,
+          "quantum_upper": 0.9862068965517241,
+          "advantage": false
+        }
+      ]
+    },
+    {
+      "matrix": [
+        [
+          7,
+          3,
+          9
+        ],
+        [
+          -3,
+          3,
+          0
+        ],
+        [
+          9,
+          0,
+          3
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          24,
+          24
+        ],
+        "closing_weights": [
+          "infinite",
+          "8"
+        ],
+        "gaps": [
+          true,
+          true
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 64,
+          "classical": "34/37",
+          "quantum_lower": 0.9441048729046153,
+          "quantum_upper": 0.9441048749824325,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 64,
+          "classical": "34/37",
+          "quantum_lower": 0.9190284399754092,
+          "quantum_upper": 0.9190284420533784,
+          "advantage": true
+        }
+      ]
+    },
+    {
+      "matrix": [
+        [
+          8,
+          3,
+          9
+        ],
+        [
+          -3,
+          3,
+          0
+        ],
+        [
+          9,
+          0,
+          3
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          24,
+          24
+        ],
+        "closing_weights": [
+          "infinite",
+          "8"
+        ],
+        "gaps": [
+          true,
+          false
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 64,
+          "classical": "35/38",
+          "quantum_lower": 0.945109649792031,
+          "quantum_upper": 0.9451096578782895,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 64,
+          "classical": "35/38",
+          "quantum_lower": 0.9210526315789473,
+          "quantum_upper": 0.9210526315789473,
+          "advantage": false
+        }
+      ]
+    },
+    {
+      "matrix": [
+        [
+          9,
+          3,
+          9
+        ],
+        [
+          -3,
+          3,
+          0
+        ],
+        [
+          9,
+          0,
+          3
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          24,
+          24
+        ],
+        "closing_weights": [
+          "infinite",
+          "8"
+        ],
+        "gaps": [
+          true,
+          false
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 64,
+          "classical": "36/39",
+          "quantum_lower": 0.946143527731076,
+          "quantum_upper": 0.946143529701282,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 64,
+          "classical": "36/39",
+          "quantum_lower": 0.9230769230769231,
+          "quantum_upper": 0.9230769230769231,
+          "advantage": false
+        }
+      ]
+    },
+    {
+      "matrix": [
+        [
+          10,
+          3,
+          8
+        ],
+        [
+          -3,
+          3,
+          0
+        ],
+        [
+          8,
+          0,
+          3
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          22,
+          22
+        ],
+        "closing_weights": [
+          "infinite",
+          "11"
+        ],
+        "gaps": [
+          true,
+          true
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 64,
+          "classical": "35/38",
+          "quantum_lower": 0.9444308385795587,
+          "quantum_upper": 0.9444308406026316,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 64,
+          "classical": "35/38",
+          "quantum_lower": 0.9210858003464261,
+          "quantum_upper": 0.9210858013585527,
+          "advantage": true
+        }
+      ]
+    },
+    {
+      "matrix": [
+        [
+          11,
+          3,
+          8
+        ],
+        [
+          -3,
+          3,
+          0
+        ],
+        [
+          8,
+          0,
+          3
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          22,
+          22
+        ],
+        "closing_weights": [
+          "infinite",
+          "11"
+        ],
+        "gaps": [
+          true,
+          false
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 64,
+          "classical": "36/39",
+          "quantum_lower": 0.9455865680653157,
+          "quantum_upper": 0.9455865720057692,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 64,
+          "classical": "36/39",
+          "quantum_lower": 0.9230769230769231,
+          "quantum_upper": 0.9230769230769231,
+          "advantage": false
+        }
+      ]
+    },
+    {
+      "matrix": [
+        [
+          12,
+          3,
+          8
+        ],
+        [
+          -3,
+          3,
+          0
+        ],
+        [
+          8,
+          0,
+          3
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          22,
+          22
+        ],
+        "closing_weights": [
+          "infinite",
+          "11"
+        ],
+        "gaps": [
+          true,
+          false
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 64,
+          "classical": "37/40",
+          "quantum_lower": 0.9467215260005952,
+          "quantum_upper": 0.9467215279225,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 64,
+          "classical": "37/40",
+          "quantum_lower": 0.925,
+          "quantum_upper": 0.925,
+          "advantage": false
+        }
+      ]
+    },
+    {
+      "matrix": [
+        [
+          7,
+          4,
+          14
+        ],
+        [
+          -4,
+          4,
+          0
+        ],
+        [
+          14,
+          0,
+          4
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          36,
+          36
+        ],
+        "closing_weights": [
+          "infinite",
+          "8"
+        ],
+        "gaps": [
+          true,
+          true
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 64,
+          "classical": "47/51",
+          "quantum_lower": 0.9469543381208761,
+          "quantum_upper": 0.9469543411333333,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 64,
+          "classical": "47/51",
+          "quantum_lower": 0.9217298446547891,
+          "quantum_upper": 0.9217298476681373,
+          "advantage": true
+        }
+      ]
+    },
+    {
+      "matrix": [
+        [
+          8,
+          4,
+          14
+        ],
+        [
+          -4,
+          4,
+          0
+        ],
+        [
+          14,
+          0,
+          4
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          36,
+          36
+        ],
+        "closing_weights": [
+          "infinite",
+          "8"
+        ],
+        "gaps": [
+          true,
+          false
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 64,
+          "classical": "48/52",
+          "quantum_lower": 0.9474672008982673,
+          "quantum_upper": 0.9474672038538462,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 64,
+          "classical": "48/52",
+          "quantum_lower": 0.9230769230769231,
+          "quantum_upper": 0.9230769230769231,
+          "advantage": false
+        }
+      ]
+    },
+    {
+      "matrix": [
+        [
+          9,
+          4,
+          14
+        ],
+        [
+          -4,
+          4,
+          0
+        ],
+        [
+          14,
+          0,
+          4
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          36,
+          36
+        ],
+        "closing_weights": [
+          "infinite",
+          "8"
+        ],
+        "gaps": [
+          true,
+          false
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 64,
+          "classical": "49/53",
+          "quantum_lower": 0.9480424340342173,
+          "quantum_upper": 0.9480424398316037,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 64,
+          "classical": "49/53",
+          "quantum_lower": 0.9245283018867925,
+          "quantum_upper": 0.9245283018867925,
+          "advantage": false
+        }
+      ]
+    },
+    {
+      "matrix": [
+        [
+          84,
+          15,
+          36
+        ],
+        [
+          -15,
+          15,
+          0
+        ],
+        [
+          36,
+          0,
+          15
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          102,
+          102
+        ],
+        "closing_weights": [
+          "infinite",
+          "85"
+        ],
+        "gaps": [
+          true,
+          true
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 64,
+          "classical": "201/216",
+          "quantum_lower": 0.9499809958578946,
+          "quantum_upper": 0.9499809987026621,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 64,
+          "classical": "201/216",
+          "quantum_lower": 0.9305557691037225,
+          "quantum_upper": 0.9305557918596065,
+          "advantage": true
+        }
+      ]
+    },
+    {
+      "matrix": [
+        [
+          85,
+          15,
+          36
+        ],
+        [
+          -15,
+          15,
+          0
+        ],
+        [
+          36,
+          0,
+          15
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          102,
+          102
+        ],
+        "closing_weights": [
+          "infinite",
+          "85"
+        ],
+        "gaps": [
+          true,
+          false
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 64,
+          "classical": "202/217",
+          "quantum_lower": 0.9501899949417494,
+          "quantum_upper": 0.9501900062672811,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 64,
+          "classical": "202/217",
+          "quantum_lower": 0.9308755760368663,
+          "quantum_upper": 0.9308755760368663,
+          "advantage": false
+        }
+      ]
+    },
+    {
+      "matrix": [
+        [
+          86,
+          15,
+          36
+        ],
+        [
+          -15,
+          15,
+          0
+        ],
+        [
+          36,
+          0,
+          15
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          102,
+          102
+        ],
+        "closing_weights": [
+          "infinite",
+          "85"
+        ],
+        "gaps": [
+          true,
+          false
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 64,
+          "classical": "203/218",
+          "quantum_lower": 0.9503975201410281,
+          "quantum_upper": 0.9503975215505734,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 64,
+          "classical": "203/218",
+          "quantum_lower": 0.9311926605504587,
+          "quantum_upper": 0.9311926605504587,
+          "advantage": false
+        }
+      ]
+    },
+    {
+      "matrix": [
+        [
+          450,
+          132,
+          360
+        ],
+        [
+          -132,
+          132,
+          0
+        ],
+        [
+          360,
+          0,
+          132
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          984,
+          984
+        ],
+        "closing_weights": [
+          "infinite",
+          "451"
+        ],
+        "gaps": [
+          true,
+          true
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 64,
+          "classical": "1566/1698",
+          "quantum_lower": 0.9452113843027858,
+          "quantum_upper": 0.9452113900922409,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 64,
+          "classical": "1566/1698",
+          "quantum_lower": 0.9222614889490698,
+          "quantum_upper": 0.9222615815794906,
+          "advantage": true
+        }
+      ]
+    },
+    {
+      "matrix": [
+        [
+          451,
+          132,
+          360
+        ],
+        [
+          -132,
+          132,
+          0
+        ],
+        [
+          360,
+          0,
+          132
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          984,
+          984
+        ],
+        "closing_weights": [
+          "infinite",
+          "451"
+        ],
+        "gaps": [
+          true,
+          false
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 64,
+          "classical": "1567/1699",
+          "quantum_lower": 0.9452372185619233,
+          "quantum_upper": 0.9452372214549735,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 64,
+          "classical": "1567/1699",
+          "quantum_lower": 0.922307239552678,
+          "quantum_upper": 0.922307239552678,
+          "advantage": false
+        }
+      ]
+    },
+    {
+      "matrix": [
+        [
+          452,
+          132,
+          360
+        ],
+        [
+          -132,
+          132,
+          0
+        ],
+        [
+          360,
+          0,
+          132
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          984,
+          984
+        ],
+        "closing_weights": [
+          "infinite",
+          "451"
+        ],
+        "gaps": [
+          true,
+          false
+        ]
+      },
+      "checked": [
+        {
+          "verified": true,
+          "strategies": 64,
+          "classical": "1568/1700",
+          "quantum_lower": 0.9452630457970082,
+          "quantum_upper": 0.945263048688353,
+          "advantage": true
+        },
+        {
+          "verified": true,
+          "strategies": 64,
+          "classical": "1568/1700",
+          "quantum_lower": 0.9223529411764706,
+          "quantum_upper": 0.9223529411764706,
+          "advantage": false
+        }
+      ]
+    }
+  ]
+}

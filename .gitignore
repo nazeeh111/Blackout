@@ -1,0 +1,13 @@
+.work/
+reviews/
+docs/brief.md
+.stackplus-review/
+__pycache__/
+.DS_Store
+*.pyc
+dist/
+*.egg-info/
+.venv/
+build/
+.taste-skill/
+.ruff_cache/

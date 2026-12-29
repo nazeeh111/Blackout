@@ -1,0 +1,1053 @@
+{
+  "historic": {
+    "evidence": "published aggregate, no new processor run",
+    "S": 2.0747244690753677,
+    "shots": 1048576,
+    "score": 0.759340558634421,
+    "classical": 0.75,
+    "independent_95": [
+      0.7580142869616727,
+      0.7606668303071692
+    ],
+    "max_observed_marginal_spread": 0.0032062333779251384,
+    "qualification": "Descriptive only. The interval assumes independent trials. Counts do not establish physical separation."
+  },
+  "local": [
+    {
+      "name": "launch",
+      "max_gate_error": 1.6653345369377348e-16,
+      "shots_per_setting": 4096,
+      "tests": [
+        {
+          "counts": {
+            "format": "blackout.counts/1",
+            "source": "cpu-simulation",
+            "job": "seed-704",
+            "bit_order": "Sol Nova",
+            "backend": "four-amplitude",
+            "counts": {
+              "n0-s0": [
+                1703,
+                291,
+                292,
+                1810
+              ],
+              "n0-s1": [
+                1791,
+                304,
+                270,
+                1731
+              ],
+              "n1-s0": [
+                1803,
+                290,
+                314,
+                1689
+              ],
+              "n1-s1": [
+                316,
+                1672,
+                1795,
+                313
+              ]
+            },
+            "visibility": 1,
+            "readout": 0
+          },
+          "report": {
+            "evidence": "cpu-simulation",
+            "backend": "four-amplitude",
+            "job": "seed-704",
+            "shots": 16384,
+            "score": 0.8541259765625,
+            "classical": 0.75,
+            "independent_95": [
+              0.8435158084707765,
+              0.8647361446542235
+            ],
+            "max_observed_marginal_spread": 0.026123046875,
+            "qualification": "Descriptive only. The interval assumes independent trials. Counts do not establish physical separation."
+          }
+        },
+        {
+          "counts": {
+            "format": "blackout.counts/1",
+            "source": "cpu-simulation",
+            "job": "seed-704",
+            "bit_order": "Sol Nova",
+            "backend": "four-amplitude",
+            "counts": {
+              "n0-s0": [
+                1648,
+                342,
+                363,
+                1743
+              ],
+              "n0-s1": [
+                1740,
+                348,
+                323,
+                1685
+              ],
+              "n1-s0": [
+                1745,
+                353,
+                358,
+                1640
+              ],
+              "n1-s1": [
+                361,
+                1628,
+                1741,
+                366
+              ]
+            },
+            "visibility": 0.97,
+            "readout": 0.01
+          },
+          "report": {
+            "evidence": "cpu-simulation",
+            "backend": "four-amplitude",
+            "job": "seed-704",
+            "shots": 16384,
+            "score": 0.8282470703125,
+            "classical": 0.75,
+            "independent_95": [
+              0.8176369022207765,
+              0.8388572384042235
+            ],
+            "max_observed_marginal_spread": 0.0263671875,
+            "qualification": "Descriptive only. The interval assumes independent trials. Counts do not establish physical separation."
+          }
+        },
+        {
+          "counts": {
+            "format": "blackout.counts/1",
+            "source": "cpu-simulation",
+            "job": "seed-704",
+            "bit_order": "Sol Nova",
+            "backend": "four-amplitude",
+            "counts": {
+              "n0-s0": [
+                1486,
+                494,
+                520,
+                1596
+              ],
+              "n0-s1": [
+                1582,
+                509,
+                483,
+                1522
+              ],
+              "n1-s0": [
+                1562,
+                532,
+                509,
+                1493
+              ],
+              "n1-s1": [
+                527,
+                1476,
+                1581,
+                512
+              ]
+            },
+            "visibility": 0.8,
+            "readout": 0.03
+          },
+          "report": {
+            "evidence": "cpu-simulation",
+            "backend": "four-amplitude",
+            "job": "seed-704",
+            "shots": 16384,
+            "score": 0.7506103515625,
+            "classical": 0.75,
+            "independent_95": [
+              0.7400001834707765,
+              0.7612205196542235
+            ],
+            "max_observed_marginal_spread": 0.02783203125,
+            "qualification": "Descriptive only. The interval assumes independent trials. Counts do not establish physical separation."
+          }
+        },
+        {
+          "counts": {
+            "format": "blackout.counts/1",
+            "source": "cpu-simulation",
+            "job": "seed-704",
+            "bit_order": "Sol Nova",
+            "backend": "four-amplitude",
+            "counts": {
+              "n0-s0": [
+                1003,
+                991,
+                1048,
+                1054
+              ],
+              "n0-s1": [
+                1028,
+                1067,
+                984,
+                1017
+              ],
+              "n1-s0": [
+                1039,
+                1054,
+                999,
+                1004
+              ],
+              "n1-s1": [
+                1012,
+                976,
+                991,
+                1117
+              ]
+            },
+            "visibility": 0.0,
+            "readout": 0.0
+          },
+          "report": {
+            "evidence": "cpu-simulation",
+            "backend": "four-amplitude",
+            "job": "seed-704",
+            "shots": 16384,
+            "score": 0.4951171875,
+            "classical": 0.75,
+            "independent_95": [
+              0.4845070194082764,
+              0.5057273555917235
+            ],
+            "max_observed_marginal_spread": 0.026123046875,
+            "qualification": "Descriptive only. The interval assumes independent trials. Counts do not establish physical separation."
+          }
+        }
+      ]
+    },
+    {
+      "name": "cold",
+      "max_gate_error": 1.1102230246251565e-16,
+      "shots_per_setting": 4096,
+      "tests": [
+        {
+          "counts": {
+            "format": "blackout.counts/1",
+            "source": "cpu-simulation",
+            "job": "seed-704",
+            "bit_order": "Sol Nova",
+            "backend": "four-amplitude",
+            "counts": {
+              "n0-s0": [
+                0,
+                1994,
+                2102,
+                0
+              ],
+              "n0-s1": [
+                2095,
+                0,
+                0,
+                2001
+              ],
+              "n0-s2": [
+                2093,
+                0,
+                0,
+                2003
+              ],
+              "n1-s0": [
+                0,
+                1988,
+                2108,
+                0
+              ],
+              "n1-s1": [
+                2103,
+                0,
+                0,
+                1993
+              ],
+              "n2-s0": [
+                2040,
+                0,
+                0,
+                2056
+              ],
+              "n2-s2": [
+                0,
+                2053,
+                2043,
+                0
+              ]
+            },
+            "visibility": 1,
+            "readout": 0
+          },
+          "report": {
+            "evidence": "cpu-simulation",
+            "backend": "four-amplitude",
+            "job": "seed-704",
+            "shots": 28672,
+            "score": 0.9230769230769231,
+            "classical": 0.9230769230769231,
+            "independent_95": [
+              0.9137711900658814,
+              0.9323826560879649
+            ],
+            "max_observed_marginal_spread": 0.0126953125,
+            "qualification": "Descriptive only. The interval assumes independent trials. Counts do not establish physical separation."
+          }
+        },
+        {
+          "counts": {
+            "format": "blackout.counts/1",
+            "source": "cpu-simulation",
+            "job": "seed-704",
+            "bit_order": "Sol Nova",
+            "backend": "four-amplitude",
+            "counts": {
+              "n0-s0": [
+                73,
+                1917,
+                2030,
+                76
+              ],
+              "n0-s1": [
+                2037,
+                51,
+                58,
+                1950
+              ],
+              "n0-s2": [
+                2019,
+                79,
+                67,
+                1931
+              ],
+              "n1-s0": [
+                91,
+                1898,
+                2035,
+                72
+              ],
+              "n1-s1": [
+                2028,
+                87,
+                71,
+                1910
+              ],
+              "n2-s0": [
+                1950,
+                82,
+                64,
+                2000
+              ],
+              "n2-s2": [
+                70,
+                1985,
+                1972,
+                69
+              ]
+            },
+            "visibility": 0.97,
+            "readout": 0.01
+          },
+          "report": {
+            "evidence": "cpu-simulation",
+            "backend": "four-amplitude",
+            "job": "seed-704",
+            "shots": 28672,
+            "score": 0.892822265625,
+            "classical": 0.9230769230769231,
+            "independent_95": [
+              0.8835165326139582,
+              0.9021279986360418
+            ],
+            "max_observed_marginal_spread": 0.010498046875,
+            "qualification": "Descriptive only. The interval assumes independent trials. Counts do not establish physical separation."
+          }
+        },
+        {
+          "counts": {
+            "format": "blackout.counts/1",
+            "source": "cpu-simulation",
+            "job": "seed-704",
+            "bit_order": "Sol Nova",
+            "backend": "four-amplitude",
+            "counts": {
+              "n0-s0": [
+                298,
+                1682,
+                1790,
+                326
+              ],
+              "n0-s1": [
+                1812,
+                279,
+                295,
+                1710
+              ],
+              "n0-s2": [
+                1799,
+                295,
+                302,
+                1700
+              ],
+              "n1-s0": [
+                334,
+                1669,
+                1790,
+                303
+              ],
+              "n1-s1": [
+                1791,
+                331,
+                311,
+                1663
+              ],
+              "n2-s0": [
+                1726,
+                309,
+                283,
+                1778
+              ],
+              "n2-s2": [
+                332,
+                1718,
+                1742,
+                304
+              ]
+            },
+            "visibility": 0.8,
+            "readout": 0.03
+          },
+          "report": {
+            "evidence": "cpu-simulation",
+            "backend": "four-amplitude",
+            "job": "seed-704",
+            "shots": 28672,
+            "score": 0.7986309344951923,
+            "classical": 0.9230769230769231,
+            "independent_95": [
+              0.7893252014841505,
+              0.807936667506234
+            ],
+            "max_observed_marginal_spread": 0.015869140625,
+            "qualification": "Descriptive only. The interval assumes independent trials. Counts do not establish physical separation."
+          }
+        },
+        {
+          "counts": {
+            "format": "blackout.counts/1",
+            "source": "cpu-simulation",
+            "job": "seed-704",
+            "bit_order": "Sol Nova",
+            "backend": "four-amplitude",
+            "counts": {
+              "n0-s0": [
+                1003,
+                991,
+                1048,
+                1054
+              ],
+              "n0-s1": [
+                1028,
+                1067,
+                984,
+                1017
+              ],
+              "n0-s2": [
+                1039,
+                1054,
+                999,
+                1004
+              ],
+              "n1-s0": [
+                1012,
+                976,
+                991,
+                1117
+              ],
+              "n1-s1": [
+                1066,
+                1037,
+                1005,
+                988
+              ],
+              "n2-s0": [
+                1008,
+                1032,
+                1006,
+                1050
+              ],
+              "n2-s2": [
+                1040,
+                1013,
+                1019,
+                1024
+              ]
+            },
+            "visibility": 0.0,
+            "readout": 0.0
+          },
+          "report": {
+            "evidence": "cpu-simulation",
+            "backend": "four-amplitude",
+            "job": "seed-704",
+            "shots": 28672,
+            "score": 0.4988262469951923,
+            "classical": 0.9230769230769231,
+            "independent_95": [
+              0.48952051398415053,
+              0.508131980006234
+            ],
+            "max_observed_marginal_spread": 0.0166015625,
+            "qualification": "Descriptive only. The interval assumes independent trials. Counts do not establish physical separation."
+          }
+        }
+      ]
+    },
+    {
+      "name": "hot",
+      "max_gate_error": 2.220446049250313e-16,
+      "shots_per_setting": 4096,
+      "tests": [
+        {
+          "counts": {
+            "format": "blackout.counts/1",
+            "source": "cpu-simulation",
+            "job": "seed-704",
+            "bit_order": "Sol Nova",
+            "backend": "four-amplitude",
+            "counts": {
+              "n0-s0": [
+                1945,
+                49,
+                47,
+                2055
+              ],
+              "n0-s1": [
+                1663,
+                432,
+                391,
+                1610
+              ],
+              "n0-s2": [
+                2092,
+                1,
+                2,
+                2001
+              ],
+              "n1-s0": [
+                424,
+                1564,
+                1665,
+                443
+              ],
+              "n1-s1": [
+                1657,
+                446,
+                430,
+                1563
+              ],
+              "n2-s0": [
+                2037,
+                3,
+                0,
+                2056
+              ],
+              "n2-s2": [
+                2035,
+                18,
+                12,
+                2031
+              ]
+            },
+            "visibility": 1,
+            "readout": 0
+          },
+          "report": {
+            "evidence": "cpu-simulation",
+            "backend": "four-amplitude",
+            "job": "seed-704",
+            "shots": 28672,
+            "score": 0.9472468449519231,
+            "classical": 0.9230769230769231,
+            "independent_95": [
+              0.9379411119408814,
+              0.9565525779629649
+            ],
+            "max_observed_marginal_spread": 0.02490234375,
+            "qualification": "Descriptive only. The interval assumes independent trials. Counts do not establish physical separation."
+          }
+        },
+        {
+          "counts": {
+            "format": "blackout.counts/1",
+            "source": "cpu-simulation",
+            "job": "seed-704",
+            "bit_order": "Sol Nova",
+            "backend": "four-amplitude",
+            "counts": {
+              "n0-s0": [
+                1876,
+                114,
+                117,
+                1989
+              ],
+              "n0-s1": [
+                1621,
+                467,
+                436,
+                1572
+              ],
+              "n0-s2": [
+                2018,
+                80,
+                68,
+                1930
+              ],
+              "n1-s0": [
+                470,
+                1519,
+                1627,
+                480
+              ],
+              "n1-s1": [
+                1617,
+                498,
+                467,
+                1514
+              ],
+              "n2-s0": [
+                1949,
+                83,
+                64,
+                2000
+              ],
+              "n2-s2": [
+                1959,
+                96,
+                83,
+                1958
+              ]
+            },
+            "visibility": 0.97,
+            "readout": 0.01
+          },
+          "report": {
+            "evidence": "cpu-simulation",
+            "backend": "four-amplitude",
+            "job": "seed-704",
+            "shots": 28672,
+            "score": 0.9156494140625,
+            "classical": 0.9230769230769231,
+            "independent_95": [
+              0.9063436810514582,
+              0.9249551470735418
+            ],
+            "max_observed_marginal_spread": 0.022705078125,
+            "qualification": "Descriptive only. The interval assumes independent trials. Counts do not establish physical separation."
+          }
+        },
+        {
+          "counts": {
+            "format": "blackout.counts/1",
+            "source": "cpu-simulation",
+            "job": "seed-704",
+            "bit_order": "Sol Nova",
+            "backend": "four-amplitude",
+            "counts": {
+              "n0-s0": [
+                1660,
+                320,
+                335,
+                1781
+              ],
+              "n0-s1": [
+                1484,
+                607,
+                552,
+                1453
+              ],
+              "n0-s2": [
+                1795,
+                299,
+                303,
+                1699
+              ],
+              "n1-s0": [
+                604,
+                1399,
+                1500,
+                593
+              ],
+              "n1-s1": [
+                1498,
+                624,
+                614,
+                1360
+              ],
+              "n2-s0": [
+                1722,
+                313,
+                283,
+                1778
+              ],
+              "n2-s2": [
+                1717,
+                333,
+                302,
+                1744
+              ]
+            },
+            "visibility": 0.8,
+            "readout": 0.03
+          },
+          "report": {
+            "evidence": "cpu-simulation",
+            "backend": "four-amplitude",
+            "job": "seed-704",
+            "shots": 28672,
+            "score": 0.8172325721153846,
+            "classical": 0.9230769230769231,
+            "independent_95": [
+              0.8079268391043428,
+              0.8265383051264263
+            ],
+            "max_observed_marginal_spread": 0.025146484375,
+            "qualification": "Descriptive only. The interval assumes independent trials. Counts do not establish physical separation."
+          }
+        },
+        {
+          "counts": {
+            "format": "blackout.counts/1",
+            "source": "cpu-simulation",
+            "job": "seed-704",
+            "bit_order": "Sol Nova",
+            "backend": "four-amplitude",
+            "counts": {
+              "n0-s0": [
+                1003,
+                991,
+                1048,
+                1054
+              ],
+              "n0-s1": [
+                1028,
+                1067,
+                984,
+                1017
+              ],
+              "n0-s2": [
+                1039,
+                1054,
+                999,
+                1004
+              ],
+              "n1-s0": [
+                1012,
+                976,
+                991,
+                1117
+              ],
+              "n1-s1": [
+                1066,
+                1037,
+                1005,
+                988
+              ],
+              "n2-s0": [
+                1008,
+                1032,
+                1006,
+                1050
+              ],
+              "n2-s2": [
+                1040,
+                1013,
+                1019,
+                1024
+              ]
+            },
+            "visibility": 0.0,
+            "readout": 0.0
+          },
+          "report": {
+            "evidence": "cpu-simulation",
+            "backend": "four-amplitude",
+            "job": "seed-704",
+            "shots": 28672,
+            "score": 0.49950232872596156,
+            "classical": 0.9230769230769231,
+            "independent_95": [
+              0.4901965957149198,
+              0.5088080617370033
+            ],
+            "max_observed_marginal_spread": 0.0166015625,
+            "qualification": "Descriptive only. The interval assumes independent trials. Counts do not establish physical separation."
+          }
+        }
+      ]
+    },
+    {
+      "name": "loop",
+      "max_gate_error": 2.220446049250313e-16,
+      "shots_per_setting": 4096,
+      "tests": [
+        {
+          "counts": {
+            "format": "blackout.counts/1",
+            "source": "cpu-simulation",
+            "job": "seed-704",
+            "bit_order": "Sol Nova",
+            "backend": "four-amplitude",
+            "counts": {
+              "n0-s0": [
+                1863,
+                131,
+                137,
+                1965
+              ],
+              "n0-s1": [
+                1973,
+                122,
+                121,
+                1880
+              ],
+              "n1-s1": [
+                1957,
+                136,
+                144,
+                1859
+              ],
+              "n1-s2": [
+                1846,
+                142,
+                118,
+                1990
+              ],
+              "n2-s0": [
+                137,
+                1966,
+                1859,
+                134
+              ],
+              "n2-s2": [
+                1903,
+                137,
+                120,
+                1936
+              ]
+            },
+            "visibility": 1,
+            "readout": 0
+          },
+          "report": {
+            "evidence": "cpu-simulation",
+            "backend": "four-amplitude",
+            "job": "seed-704",
+            "shots": 24576,
+            "score": 0.9357503255208334,
+            "classical": 0.8333333333333334,
+            "independent_95": [
+              0.9270871595508726,
+              0.9444134914907941
+            ],
+            "max_observed_marginal_spread": 0.033447265625,
+            "qualification": "Descriptive only. The interval assumes independent trials. Counts do not establish physical separation."
+          }
+        },
+        {
+          "counts": {
+            "format": "blackout.counts/1",
+            "source": "cpu-simulation",
+            "job": "seed-704",
+            "bit_order": "Sol Nova",
+            "backend": "four-amplitude",
+            "counts": {
+              "n0-s0": [
+                1797,
+                193,
+                205,
+                1901
+              ],
+              "n0-s1": [
+                1906,
+                182,
+                195,
+                1813
+              ],
+              "n1-s1": [
+                1895,
+                203,
+                202,
+                1796
+              ],
+              "n1-s2": [
+                1779,
+                210,
+                182,
+                1925
+              ],
+              "n2-s0": [
+                209,
+                1906,
+                1788,
+                193
+              ],
+              "n2-s2": [
+                1829,
+                203,
+                182,
+                1882
+              ]
+            },
+            "visibility": 0.97,
+            "readout": 0.01
+          },
+          "report": {
+            "evidence": "cpu-simulation",
+            "backend": "four-amplitude",
+            "job": "seed-704",
+            "shots": 24576,
+            "score": 0.9040120442708334,
+            "classical": 0.8333333333333334,
+            "independent_95": [
+              0.8953488783008726,
+              0.9126752102407941
+            ],
+            "max_observed_marginal_spread": 0.033203125,
+            "qualification": "Descriptive only. The interval assumes independent trials. Counts do not establish physical separation."
+          }
+        },
+        {
+          "counts": {
+            "format": "blackout.counts/1",
+            "source": "cpu-simulation",
+            "job": "seed-704",
+            "bit_order": "Sol Nova",
+            "backend": "four-amplitude",
+            "counts": {
+              "n0-s0": [
+                1598,
+                382,
+                407,
+                1709
+              ],
+              "n0-s1": [
+                1700,
+                391,
+                372,
+                1633
+              ],
+              "n1-s1": [
+                1698,
+                396,
+                404,
+                1598
+              ],
+              "n1-s2": [
+                1586,
+                417,
+                389,
+                1704
+              ],
+              "n2-s0": [
+                439,
+                1683,
+                1597,
+                377
+              ],
+              "n2-s2": [
+                1620,
+                415,
+                390,
+                1671
+              ]
+            },
+            "visibility": 0.8,
+            "readout": 0.03
+          },
+          "report": {
+            "evidence": "cpu-simulation",
+            "backend": "four-amplitude",
+            "job": "seed-704",
+            "shots": 24576,
+            "score": 0.8055419921875,
+            "classical": 0.8333333333333334,
+            "independent_95": [
+              0.7968788262175392,
+              0.8142051581574608
+            ],
+            "max_observed_marginal_spread": 0.03466796875,
+            "qualification": "Descriptive only. The interval assumes independent trials. Counts do not establish physical separation."
+          }
+        },
+        {
+          "counts": {
+            "format": "blackout.counts/1",
+            "source": "cpu-simulation",
+            "job": "seed-704",
+            "bit_order": "Sol Nova",
+            "backend": "four-amplitude",
+            "counts": {
+              "n0-s0": [
+                1003,
+                991,
+                1048,
+                1054
+              ],
+              "n0-s1": [
+                1028,
+                1067,
+                984,
+                1017
+              ],
+              "n1-s1": [
+                1039,
+                1054,
+                999,
+                1004
+              ],
+              "n1-s2": [
+                1012,
+                976,
+                991,
+                1117
+              ],
+              "n2-s0": [
+                1066,
+                1037,
+                1005,
+                988
+              ],
+              "n2-s2": [
+                1008,
+                1032,
+                1006,
+                1050
+              ]
+            },
+            "visibility": 0.0,
+            "readout": 0.0
+          },
+          "report": {
+            "evidence": "cpu-simulation",
+            "backend": "four-amplitude",
+            "job": "seed-704",
+            "shots": 24576,
+            "score": 0.5034993489583334,
+            "classical": 0.8333333333333334,
+            "independent_95": [
+              0.4948361829883726,
+              0.5121625149282941
+            ],
+            "max_observed_marginal_spread": 0.026611328125,
+            "qualification": "Descriptive only. The interval assumes independent trials. Counts do not establish physical separation."
+          }
+        }
+      ]
+    }
+  ]
+}

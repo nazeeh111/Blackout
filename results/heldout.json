@@ -1,0 +1,4338 @@
+{
+  "seed": 1789,
+  "tested": 320,
+  "neutral": 77,
+  "off": 97,
+  "flips": 1,
+  "mismatches": [],
+  "cases": [
+    {
+      "index": 0,
+      "matrix": [
+        [
+          2,
+          0
+        ],
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          -3
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          13,
+          13
+        ],
+        "closing_weights": [
+          "0",
+          "0"
+        ],
+        "gaps": [
+          false,
+          false
+        ]
+      },
+      "limits": [
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        },
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "matrix": [
+        [
+          3,
+          0,
+          3
+        ],
+        [
+          -1,
+          -5,
+          9
+        ],
+        [
+          8,
+          5,
+          0
+        ],
+        [
+          6,
+          -8,
+          8
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          41,
+          41
+        ],
+        "closing_weights": [
+          "infinite",
+          "infinite"
+        ],
+        "gaps": [
+          true,
+          true
+        ]
+      },
+      "limits": [
+        {
+          "classical": 0.8928571428571429,
+          "lower": 0.9112252361328537,
+          "upper": 0.9112252425339286,
+          "minimum_visibility": 0.9553332537456999,
+          "gain_pp": 1.8368093275710828
+        },
+        {
+          "classical": 0.8928571428571429,
+          "lower": 0.9031764419855906,
+          "upper": 0.9031764483866072,
+          "minimum_visibility": 0.9744050047229283,
+          "gain_pp": 1.0319299128447723
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "matrix": [
+        [
+          -2,
+          -2,
+          0,
+          1,
+          9,
+          0,
+          -6
+        ],
+        [
+          0,
+          7,
+          0,
+          5,
+          5,
+          0,
+          9
+        ],
+        [
+          0,
+          0,
+          2,
+          2,
+          0,
+          5,
+          1
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          42,
+          42
+        ],
+        "closing_weights": [
+          "infinite",
+          "infinite"
+        ],
+        "gaps": [
+          true,
+          true
+        ]
+      },
+      "limits": [
+        {
+          "classical": 0.8928571428571429,
+          "lower": 0.9073019059398464,
+          "upper": 0.9073019082267857,
+          "minimum_visibility": 0.9645354886091869,
+          "gain_pp": 1.4444763082703544
+        },
+        {
+          "classical": 0.8928571428571429,
+          "lower": 0.9073019059398464,
+          "upper": 0.9073019150848214,
+          "minimum_visibility": 0.9645354886091871,
+          "gain_pp": 1.4444763082703478
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "matrix": [
+        [
+          -2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          -4,
+          0
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          9,
+          9
+        ],
+        "closing_weights": [
+          "0",
+          "0"
+        ],
+        "gaps": [
+          false,
+          false
+        ]
+      },
+      "limits": [
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        },
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "matrix": [
+        [
+          2,
+          -1
+        ],
+        [
+          -9,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          13,
+          13
+        ],
+        "closing_weights": [
+          "0",
+          "0"
+        ],
+        "gaps": [
+          false,
+          false
+        ]
+      },
+      "limits": [
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        },
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "matrix": [
+        [
+          3,
+          6,
+          -5
+        ],
+        [
+          0,
+          3,
+          9
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          17,
+          17
+        ],
+        "closing_weights": [
+          "infinite",
+          "infinite"
+        ],
+        "gaps": [
+          true,
+          true
+        ]
+      },
+      "limits": [
+        {
+          "classical": 0.8846153846153846,
+          "lower": 0.8940384065619849,
+          "upper": 0.8940384164096153,
+          "minimum_visibility": 0.9760860317429034,
+          "gain_pp": 0.9423021946600236
+        },
+        {
+          "classical": 0.8846153846153846,
+          "lower": 0.8940384065619849,
+          "upper": 0.8940384164096153,
+          "minimum_visibility": 0.9760860317429034,
+          "gain_pp": 0.9423021946600236
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "matrix": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          7,
+          0,
+          5
+        ],
+        [
+          -3,
+          0,
+          -3,
+          -7
+        ],
+        [
+          0,
+          0,
+          0,
+          8
+        ],
+        [
+          -1,
+          -1,
+          -6,
+          0
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          41,
+          41
+        ],
+        "closing_weights": [
+          "0",
+          "0"
+        ],
+        "gaps": [
+          false,
+          false
+        ]
+      },
+      "limits": [
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        },
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "matrix": [
+        [
+          2,
+          -6
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          19,
+          19
+        ],
+        "closing_weights": [
+          "0",
+          "0"
+        ],
+        "gaps": [
+          false,
+          false
+        ]
+      },
+      "limits": [
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        },
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "matrix": [
+        [
+          -2,
+          0,
+          3,
+          2,
+          8,
+          -8,
+          4
+        ],
+        [
+          0,
+          9,
+          8,
+          0,
+          6,
+          5,
+          7
+        ],
+        [
+          0,
+          2,
+          0,
+          -5,
+          1,
+          5,
+          0
+        ],
+        [
+          0,
+          3,
+          0,
+          -2,
+          0,
+          0,
+          0
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          58,
+          58
+        ],
+        "closing_weights": [
+          "infinite",
+          "infinite"
+        ],
+        "gaps": [
+          true,
+          true
+        ]
+      },
+      "limits": [
+        {
+          "classical": 0.875,
+          "lower": 0.9142203988796193,
+          "upper": 0.914220400640625,
+          "minimum_visibility": 0.9053151438565017,
+          "gain_pp": 3.9220398879619216
+        },
+        {
+          "classical": 0.875,
+          "lower": 0.9142203988796193,
+          "upper": 0.914220400640625,
+          "minimum_visibility": 0.9053151438565017,
+          "gain_pp": 3.9220398879619216
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "matrix": [
+        [
+          2,
+          1,
+          -1
+        ],
+        [
+          -4,
+          4,
+          -6
+        ],
+        [
+          0,
+          6,
+          3
+        ],
+        [
+          0,
+          -2,
+          -6
+        ],
+        [
+          5,
+          0,
+          3
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          31,
+          31
+        ],
+        "closing_weights": [
+          "infinite",
+          "infinite"
+        ],
+        "gaps": [
+          true,
+          true
+        ]
+      },
+      "limits": [
+        {
+          "classical": 0.8837209302325582,
+          "lower": 0.8911893628511101,
+          "upper": 0.8911893652354651,
+          "minimum_visibility": 0.9809083954529855,
+          "gain_pp": 0.7468432618551967
+        },
+        {
+          "classical": 0.8837209302325582,
+          "lower": 0.9117771897703286,
+          "upper": 0.9117771921540697,
+          "minimum_visibility": 0.9318654353986459,
+          "gain_pp": 2.805625953777054
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "matrix": [
+        [
+          -2,
+          0
+        ],
+        [
+          0,
+          9
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          9,
+          9
+        ],
+        "closing_weights": [
+          "0",
+          "0"
+        ],
+        "gaps": [
+          false,
+          false
+        ]
+      },
+      "limits": [
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        },
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        }
+      ]
+    },
+    {
+      "index": 47,
+      "matrix": [
+        [
+          3,
+          1,
+          9
+        ],
+        [
+          0,
+          0,
+          7
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          17,
+          17
+        ],
+        "closing_weights": [
+          "0",
+          "0"
+        ],
+        "gaps": [
+          false,
+          false
+        ]
+      },
+      "limits": [
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        },
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        }
+      ]
+    },
+    {
+      "index": 54,
+      "matrix": [
+        [
+          2,
+          0
+        ],
+        [
+          7,
+          0
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          7,
+          7
+        ],
+        "closing_weights": [
+          "0",
+          "0"
+        ],
+        "gaps": [
+          false,
+          false
+        ]
+      },
+      "limits": [
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        },
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        }
+      ]
+    },
+    {
+      "index": 55,
+      "matrix": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          6,
+          6
+        ],
+        "closing_weights": [
+          "0",
+          "0"
+        ],
+        "gaps": [
+          false,
+          false
+        ]
+      },
+      "limits": [
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        },
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        }
+      ]
+    },
+    {
+      "index": 57,
+      "matrix": [
+        [
+          2,
+          9,
+          0,
+          0
+        ],
+        [
+          0,
+          7,
+          4,
+          0
+        ],
+        [
+          0,
+          -3,
+          0,
+          4
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          27,
+          27
+        ],
+        "closing_weights": [
+          "0",
+          "0"
+        ],
+        "gaps": [
+          false,
+          false
+        ]
+      },
+      "limits": [
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        },
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        }
+      ]
+    },
+    {
+      "index": 59,
+      "matrix": [
+        [
+          -2,
+          -9,
+          0
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          -8,
+          6
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          24,
+          24
+        ],
+        "closing_weights": [
+          "infinite",
+          "infinite"
+        ],
+        "gaps": [
+          true,
+          true
+        ]
+      },
+      "limits": [
+        {
+          "classical": 0.90625,
+          "lower": 0.9189279422006544,
+          "upper": 0.9189279470015626,
+          "minimum_visibility": 0.9697371769138712,
+          "gain_pp": 1.267794220065441
+        },
+        {
+          "classical": 0.90625,
+          "lower": 0.918927942200652,
+          "upper": 0.918927943403125,
+          "minimum_visibility": 0.9697371769138767,
+          "gain_pp": 1.2677942200652008
+        }
+      ]
+    },
+    {
+      "index": 68,
+      "matrix": [
+        [
+          -2,
+          0,
+          0
+        ],
+        [
+          -9,
+          4,
+          0
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          -5,
+          5,
+          0
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          26,
+          26
+        ],
+        "closing_weights": [
+          "0",
+          "0"
+        ],
+        "gaps": [
+          false,
+          false
+        ]
+      },
+      "limits": [
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        },
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        }
+      ]
+    },
+    {
+      "index": 71,
+      "matrix": [
+        [
+          3,
+          6,
+          0,
+          -2
+        ],
+        [
+          -7,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          15,
+          15
+        ],
+        "closing_weights": [
+          "0",
+          "0"
+        ],
+        "gaps": [
+          false,
+          false
+        ]
+      },
+      "limits": [
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        },
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        }
+      ]
+    },
+    {
+      "index": 77,
+      "matrix": [
+        [
+          -2,
+          0,
+          0,
+          3,
+          3
+        ],
+        [
+          3,
+          3,
+          3,
+          2,
+          -3
+        ],
+        [
+          2,
+          -4,
+          5,
+          -1,
+          2
+        ],
+        [
+          3,
+          8,
+          -1,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          -7,
+          9
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          44,
+          44
+        ],
+        "closing_weights": [
+          "infinite",
+          "infinite"
+        ],
+        "gaps": [
+          true,
+          true
+        ]
+      },
+      "limits": [
+        {
+          "classical": 0.8484848484848485,
+          "lower": 0.8581973359653922,
+          "upper": 0.8581973379068182,
+          "minimum_visibility": 0.9728850929212883,
+          "gain_pp": 0.9712487480543665
+        },
+        {
+          "classical": 0.8484848484848485,
+          "lower": 0.8558366052682967,
+          "upper": 0.8558366130276515,
+          "minimum_visibility": 0.979339515174654,
+          "gain_pp": 0.7351756783448293
+        }
+      ]
+    },
+    {
+      "index": 80,
+      "matrix": [
+        [
+          1,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          -2
+        ],
+        [
+          7,
+          0,
+          5
+        ],
+        [
+          4,
+          0,
+          1
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          27,
+          27
+        ],
+        "closing_weights": [
+          "0",
+          "0"
+        ],
+        "gaps": [
+          false,
+          false
+        ]
+      },
+      "limits": [
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        },
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        }
+      ]
+    },
+    {
+      "index": 88,
+      "matrix": [
+        [
+          1,
+          5,
+          8
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          5,
+          4
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          24,
+          24
+        ],
+        "closing_weights": [
+          "0",
+          "0"
+        ],
+        "gaps": [
+          false,
+          false
+        ]
+      },
+      "limits": [
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        },
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        }
+      ]
+    },
+    {
+      "index": 90,
+      "matrix": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          0,
+          9,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          9,
+          2,
+          2,
+          0,
+          6,
+          4,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          -7,
+          0,
+          8,
+          9
+        ],
+        [
+          -8,
+          0,
+          -8,
+          4,
+          7,
+          0,
+          3
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          78,
+          78
+        ],
+        "closing_weights": [
+          "infinite",
+          "infinite"
+        ],
+        "gaps": [
+          true,
+          true
+        ]
+      },
+      "limits": [
+        {
+          "classical": 0.9072164948453608,
+          "lower": 0.9187835262531152,
+          "upper": 0.9187835389221649,
+          "minimum_visibility": 0.9723794498049019,
+          "gain_pp": 1.1567031407754358
+        },
+        {
+          "classical": 0.9072164948453608,
+          "lower": 0.9187835262531152,
+          "upper": 0.9187835389221649,
+          "minimum_visibility": 0.9723794498049019,
+          "gain_pp": 1.1567031407754358
+        }
+      ]
+    },
+    {
+      "index": 93,
+      "matrix": [
+        [
+          -2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          -9,
+          5
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          17,
+          17
+        ],
+        "closing_weights": [
+          "infinite",
+          "infinite"
+        ],
+        "gaps": [
+          true,
+          true
+        ]
+      },
+      "limits": [
+        {
+          "classical": 0.8518518518518519,
+          "lower": 0.8792138825084425,
+          "upper": 0.8792138957842592,
+          "minimum_visibility": 0.927845387738458,
+          "gain_pp": 2.7362030656590606
+        },
+        {
+          "classical": 0.8518518518518519,
+          "lower": 0.8792138825084425,
+          "upper": 0.8792138957842592,
+          "minimum_visibility": 0.927845387738458,
+          "gain_pp": 2.7362030656590606
+        }
+      ]
+    },
+    {
+      "index": 96,
+      "matrix": [
+        [
+          1,
+          1,
+          4,
+          -4,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          9,
+          0,
+          2,
+          7
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          37,
+          37
+        ],
+        "closing_weights": [
+          "0",
+          "0"
+        ],
+        "gaps": [
+          false,
+          false
+        ]
+      },
+      "limits": [
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        },
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        }
+      ]
+    },
+    {
+      "index": 98,
+      "matrix": [
+        [
+          2,
+          4,
+          0,
+          -6,
+          -1,
+          9,
+          1
+        ],
+        [
+          0,
+          -3,
+          0,
+          3,
+          5,
+          8,
+          7
+        ],
+        [
+          0,
+          -4,
+          -7,
+          4,
+          9,
+          -3,
+          3
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          59,
+          59
+        ],
+        "closing_weights": [
+          "infinite",
+          "infinite"
+        ],
+        "gaps": [
+          true,
+          true
+        ]
+      },
+      "limits": [
+        {
+          "classical": 0.8860759493670886,
+          "lower": 0.905293229020052,
+          "upper": 0.9052932419835443,
+          "minimum_visibility": 0.9525842568368873,
+          "gain_pp": 1.9217279652963386
+        },
+        {
+          "classical": 0.8860759493670886,
+          "lower": 0.9052932290200514,
+          "upper": 0.9052932419835443,
+          "minimum_visibility": 0.9525842568368886,
+          "gain_pp": 1.921727965296282
+        }
+      ]
+    },
+    {
+      "index": 103,
+      "matrix": [
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          -3,
+          0,
+          3
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          6,
+          6
+        ],
+        "closing_weights": [
+          "0",
+          "0"
+        ],
+        "gaps": [
+          false,
+          false
+        ]
+      },
+      "limits": [
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        },
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        }
+      ]
+    },
+    {
+      "index": 110,
+      "matrix": [
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          -5
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          8,
+          -1
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          25,
+          25
+        ],
+        "closing_weights": [
+          "156/37",
+          "696/73"
+        ],
+        "gaps": [
+          true,
+          true
+        ]
+      },
+      "limits": [
+        {
+          "classical": 0.90625,
+          "lower": 0.9126624311965887,
+          "upper": 0.9126624359992187,
+          "minimum_visibility": 0.9844608311495798,
+          "gain_pp": 0.6412431196588702
+        },
+        {
+          "classical": 0.90625,
+          "lower": 0.9147283616174114,
+          "upper": 0.9147283712195312,
+          "minimum_visibility": 0.9795568318878738,
+          "gain_pp": 0.847836161741139
+        }
+      ]
+    },
+    {
+      "index": 116,
+      "matrix": [
+        [
+          -2,
+          0,
+          0,
+          7
+        ],
+        [
+          0,
+          9,
+          0,
+          0
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          16,
+          16
+        ],
+        "closing_weights": [
+          "0",
+          "0"
+        ],
+        "gaps": [
+          false,
+          false
+        ]
+      },
+      "limits": [
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        },
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        }
+      ]
+    },
+    {
+      "index": 118,
+      "matrix": [
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          24,
+          24
+        ],
+        "closing_weights": [
+          "0",
+          "0"
+        ],
+        "gaps": [
+          false,
+          false
+        ]
+      },
+      "limits": [
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        },
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        }
+      ]
+    },
+    {
+      "index": 119,
+      "matrix": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          -3,
+          -2
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          2,
+          7
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          28,
+          28
+        ],
+        "closing_weights": [
+          "0",
+          "0"
+        ],
+        "gaps": [
+          false,
+          false
+        ]
+      },
+      "limits": [
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        },
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        }
+      ]
+    },
+    {
+      "index": 121,
+      "matrix": [
+        [
+          -2,
+          5,
+          0,
+          -8,
+          9,
+          2
+        ],
+        [
+          0,
+          3,
+          4,
+          7,
+          9,
+          7
+        ],
+        [
+          0,
+          -5,
+          6,
+          9,
+          0,
+          -7
+        ],
+        [
+          7,
+          0,
+          4,
+          0,
+          0,
+          2
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          68,
+          68
+        ],
+        "closing_weights": [
+          "infinite",
+          "infinite"
+        ],
+        "gaps": [
+          true,
+          true
+        ]
+      },
+      "limits": [
+        {
+          "classical": 0.8645833333333334,
+          "lower": 0.8875120158195435,
+          "upper": 0.8875120211541667,
+          "minimum_visibility": 0.940831041231796,
+          "gain_pp": 2.2928682486210183
+        },
+        {
+          "classical": 0.8645833333333334,
+          "lower": 0.8846141463497518,
+          "upper": 0.8846141470179687,
+          "minimum_visibility": 0.947919718485333,
+          "gain_pp": 2.003081301641844
+        }
+      ]
+    },
+    {
+      "index": 129,
+      "matrix": [
+        [
+          1,
+          5
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          5,
+          5
+        ],
+        "closing_weights": [
+          "0",
+          "0"
+        ],
+        "gaps": [
+          false,
+          false
+        ]
+      },
+      "limits": [
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        },
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        }
+      ]
+    },
+    {
+      "index": 134,
+      "matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          6
+        ],
+        [
+          -2,
+          0,
+          -7
+        ],
+        [
+          8,
+          0,
+          4
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          36,
+          36
+        ],
+        "closing_weights": [
+          "0",
+          "0"
+        ],
+        "gaps": [
+          false,
+          false
+        ]
+      },
+      "limits": [
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        },
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        }
+      ]
+    },
+    {
+      "index": 142,
+      "matrix": [
+        [
+          -2,
+          1
+        ],
+        [
+          -8,
+          0
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          9,
+          9
+        ],
+        "closing_weights": [
+          "0",
+          "0"
+        ],
+        "gaps": [
+          false,
+          false
+        ]
+      },
+      "limits": [
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        },
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        }
+      ]
+    },
+    {
+      "index": 151,
+      "matrix": [
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          -2,
+          0,
+          5
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          7,
+          7
+        ],
+        "closing_weights": [
+          "0",
+          "0"
+        ],
+        "gaps": [
+          false,
+          false
+        ]
+      },
+      "limits": [
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        },
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        }
+      ]
+    },
+    {
+      "index": 153,
+      "matrix": [
+        [
+          1,
+          0
+        ],
+        [
+          9,
+          2
+        ],
+        [
+          -5,
+          4
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          16,
+          16
+        ],
+        "closing_weights": [
+          "infinite",
+          "infinite"
+        ],
+        "gaps": [
+          true,
+          true
+        ]
+      },
+      "limits": [
+        {
+          "classical": 0.9047619047619048,
+          "lower": 0.9057609255189861,
+          "upper": 0.9057609285690477,
+          "minimum_visibility": 0.9975379079298885,
+          "gain_pp": 0.09990207570814019
+        },
+        {
+          "classical": 0.9047619047619048,
+          "lower": 0.9057609255189861,
+          "upper": 0.9057609285690477,
+          "minimum_visibility": 0.9975379079298885,
+          "gain_pp": 0.09990207570814019
+        }
+      ]
+    },
+    {
+      "index": 155,
+      "matrix": [
+        [
+          1,
+          -5,
+          0,
+          4
+        ],
+        [
+          8,
+          7,
+          -4,
+          -8
+        ],
+        [
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          7,
+          -6,
+          0,
+          1
+        ],
+        [
+          4,
+          0,
+          0,
+          6
+        ],
+        [
+          5,
+          2,
+          -3,
+          2
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          47,
+          47
+        ],
+        "closing_weights": [
+          "infinite",
+          "infinite"
+        ],
+        "gaps": [
+          true,
+          true
+        ]
+      },
+      "limits": [
+        {
+          "classical": 0.8243243243243243,
+          "lower": 0.8767428567623543,
+          "upper": 0.8767428584935811,
+          "minimum_visibility": 0.8608638982872738,
+          "gain_pp": 5.241853243802996
+        },
+        {
+          "classical": 0.8243243243243243,
+          "lower": 0.8763567961135312,
+          "upper": 0.8763567995746622,
+          "minimum_visibility": 0.8617469584008499,
+          "gain_pp": 5.203247178920689
+        }
+      ]
+    },
+    {
+      "index": 158,
+      "matrix": [
+        [
+          -2,
+          7
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          12,
+          12
+        ],
+        "closing_weights": [
+          "0",
+          "0"
+        ],
+        "gaps": [
+          false,
+          false
+        ]
+      },
+      "limits": [
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        },
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        }
+      ]
+    },
+    {
+      "index": 164,
+      "matrix": [
+        [
+          1,
+          0
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          -9,
+          6
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          20,
+          20
+        ],
+        "closing_weights": [
+          "infinite",
+          "infinite"
+        ],
+        "gaps": [
+          true,
+          true
+        ]
+      },
+      "limits": [
+        {
+          "classical": 0.8387096774193549,
+          "lower": 0.8894024335628656,
+          "upper": 0.8894024434741935,
+          "minimum_visibility": 0.8698191080120025,
+          "gain_pp": 5.069275614351078
+        },
+        {
+          "classical": 0.8387096774193549,
+          "lower": 0.8894024335628656,
+          "upper": 0.8894024434741935,
+          "minimum_visibility": 0.8698191080120025,
+          "gain_pp": 5.069275614351078
+        }
+      ]
+    },
+    {
+      "index": 172,
+      "matrix": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          7,
+          -4,
+          1
+        ],
+        [
+          7,
+          8,
+          7
+        ],
+        [
+          -4,
+          6,
+          0
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          29,
+          29
+        ],
+        "closing_weights": [
+          "infinite",
+          "infinite"
+        ],
+        "gaps": [
+          true,
+          true
+        ]
+      },
+      "limits": [
+        {
+          "classical": 0.8260869565217391,
+          "lower": 0.8771502392097636,
+          "upper": 0.8771502470027174,
+          "minimum_visibility": 0.8646075823920555,
+          "gain_pp": 5.106328268802449
+        },
+        {
+          "classical": 0.8260869565217391,
+          "lower": 0.8803412177646944,
+          "upper": 0.8803412255576087,
+          "minimum_visibility": 0.8573537163239543,
+          "gain_pp": 5.4254261242955275
+        }
+      ]
+    },
+    {
+      "index": 174,
+      "matrix": [
+        [
+          2,
+          2,
+          8,
+          0,
+          0,
+          0,
+          9
+        ],
+        [
+          0,
+          0,
+          2,
+          4,
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          0,
+          9,
+          1,
+          0,
+          0,
+          8
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          48,
+          48
+        ],
+        "closing_weights": [
+          "0",
+          "0"
+        ],
+        "gaps": [
+          false,
+          false
+        ]
+      },
+      "limits": [
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        },
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        }
+      ]
+    },
+    {
+      "index": 181,
+      "matrix": [
+        [
+          -2,
+          0
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          20,
+          20
+        ],
+        "closing_weights": [
+          "0",
+          "0"
+        ],
+        "gaps": [
+          false,
+          false
+        ]
+      },
+      "limits": [
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        },
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        }
+      ]
+    },
+    {
+      "index": 183,
+      "matrix": [
+        [
+          3,
+          0
+        ],
+        [
+          0,
+          -3
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          -2
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          26,
+          26
+        ],
+        "closing_weights": [
+          "infinite",
+          "infinite"
+        ],
+        "gaps": [
+          true,
+          true
+        ]
+      },
+      "limits": [
+        {
+          "classical": 0.967741935483871,
+          "lower": 0.9683165103183036,
+          "upper": 0.9683165367459677,
+          "minimum_visibility": 0.9987731057484136,
+          "gain_pp": 0.057457483443255235
+        },
+        {
+          "classical": 0.967741935483871,
+          "lower": 0.9683165103183036,
+          "upper": 0.9683165367459677,
+          "minimum_visibility": 0.9987731057484136,
+          "gain_pp": 0.057457483443255235
+        }
+      ]
+    },
+    {
+      "index": 186,
+      "matrix": [
+        [
+          3,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          5,
+          1,
+          0
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          7,
+          7
+        ],
+        "closing_weights": [
+          "0",
+          "0"
+        ],
+        "gaps": [
+          false,
+          false
+        ]
+      },
+      "limits": [
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        },
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        }
+      ]
+    },
+    {
+      "index": 191,
+      "matrix": [
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          3,
+          3
+        ],
+        "closing_weights": [
+          "0",
+          "0"
+        ],
+        "gaps": [
+          false,
+          false
+        ]
+      },
+      "limits": [
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        },
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        }
+      ]
+    },
+    {
+      "index": 197,
+      "matrix": [
+        [
+          3,
+          -6
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          23,
+          23
+        ],
+        "closing_weights": [
+          "0",
+          "0"
+        ],
+        "gaps": [
+          false,
+          false
+        ]
+      },
+      "limits": [
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        },
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        }
+      ]
+    },
+    {
+      "index": 198,
+      "matrix": [
+        [
+          3,
+          -3,
+          6,
+          0
+        ],
+        [
+          -9,
+          -1,
+          0,
+          7
+        ],
+        [
+          0,
+          0,
+          -4,
+          1
+        ],
+        [
+          4,
+          9,
+          2,
+          0
+        ],
+        [
+          -8,
+          -9,
+          0,
+          2
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          59,
+          59
+        ],
+        "closing_weights": [
+          "436063/220224",
+          "679554/60293"
+        ],
+        "gaps": [
+          false,
+          true
+        ]
+      },
+      "limits": [
+        {
+          "classical": 0.9558823529411765,
+          "lower": 0.9558823529411765,
+          "upper": 0.9558823529411765,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        },
+        {
+          "classical": 0.9558823529411765,
+          "lower": 0.9574317949208746,
+          "upper": 0.9574317983102941,
+          "minimum_visibility": 0.9966127365939524,
+          "gain_pp": 0.15494419796981274
+        }
+      ]
+    },
+    {
+      "index": 207,
+      "matrix": [
+        [
+          1,
+          4,
+          1,
+          0,
+          -4
+        ],
+        [
+          3,
+          -6,
+          1,
+          -1,
+          6
+        ],
+        [
+          0,
+          2,
+          0,
+          9,
+          0
+        ],
+        [
+          3,
+          0,
+          6,
+          3,
+          4
+        ],
+        [
+          0,
+          -1,
+          2,
+          4,
+          -4
+        ],
+        [
+          0,
+          5,
+          3,
+          1,
+          -7
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          62,
+          62
+        ],
+        "closing_weights": [
+          "953002755/58484441",
+          "infinite"
+        ],
+        "gaps": [
+          true,
+          true
+        ]
+      },
+      "limits": [
+        {
+          "classical": 0.8888888888888888,
+          "lower": 0.9048241143504875,
+          "upper": 0.9048241178287038,
+          "minimum_visibility": 0.9606366693664837,
+          "gain_pp": 1.5935225461598639
+        },
+        {
+          "classical": 0.8888888888888888,
+          "lower": 0.9117155931553781,
+          "upper": 0.911715596633642,
+          "minimum_visibility": 0.9445571053271363,
+          "gain_pp": 2.28267042664892
+        }
+      ]
+    },
+    {
+      "index": 208,
+      "matrix": [
+        [
+          -2,
+          0,
+          0,
+          -4
+        ],
+        [
+          -7,
+          0,
+          -4,
+          0
+        ],
+        [
+          1,
+          0,
+          7,
+          0
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          23,
+          23
+        ],
+        "closing_weights": [
+          "0",
+          "0"
+        ],
+        "gaps": [
+          false,
+          false
+        ]
+      },
+      "limits": [
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        },
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        }
+      ]
+    },
+    {
+      "index": 211,
+      "matrix": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          -7,
+          0
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          13,
+          13
+        ],
+        "closing_weights": [
+          "0",
+          "0"
+        ],
+        "gaps": [
+          false,
+          false
+        ]
+      },
+      "limits": [
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        },
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        }
+      ]
+    },
+    {
+      "index": 218,
+      "matrix": [
+        [
+          3,
+          8,
+          6,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          4,
+          5,
+          2
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          31,
+          31
+        ],
+        "closing_weights": [
+          "0",
+          "0"
+        ],
+        "gaps": [
+          false,
+          false
+        ]
+      },
+      "limits": [
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        },
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        }
+      ]
+    },
+    {
+      "index": 226,
+      "matrix": [
+        [
+          2,
+          -2,
+          9
+        ],
+        [
+          0,
+          -2,
+          9
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          22,
+          22
+        ],
+        "closing_weights": [
+          "0",
+          "0"
+        ],
+        "gaps": [
+          false,
+          false
+        ]
+      },
+      "limits": [
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        },
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        }
+      ]
+    },
+    {
+      "index": 228,
+      "matrix": [
+        [
+          3,
+          0,
+          3,
+          -3
+        ],
+        [
+          0,
+          -1,
+          0,
+          2
+        ],
+        [
+          5,
+          0,
+          6,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          18,
+          18
+        ],
+        "closing_weights": [
+          "infinite",
+          "30"
+        ],
+        "gaps": [
+          true,
+          true
+        ]
+      },
+      "limits": [
+        {
+          "classical": 0.8888888888888888,
+          "lower": 0.9010802493234952,
+          "upper": 0.9010802569101852,
+          "minimum_visibility": 0.9696036879024346,
+          "gain_pp": 1.2191360434606318
+        },
+        {
+          "classical": 0.8888888888888888,
+          "lower": 0.8950775349256184,
+          "upper": 0.8950775652694445,
+          "minimum_visibility": 0.9843356164559075,
+          "gain_pp": 0.6188646036729484
+        }
+      ]
+    },
+    {
+      "index": 231,
+      "matrix": [
+        [
+          3,
+          9,
+          9,
+          6,
+          3,
+          9,
+          7
+        ],
+        [
+          0,
+          -6,
+          8,
+          0,
+          -2,
+          8,
+          -7
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          44,
+          44
+        ],
+        "closing_weights": [
+          "infinite",
+          "infinite"
+        ],
+        "gaps": [
+          true,
+          true
+        ]
+      },
+      "limits": [
+        {
+          "classical": 0.8051948051948052,
+          "lower": 0.8727941446936107,
+          "upper": 0.8727941506792207,
+          "minimum_visibility": 0.8186684515810634,
+          "gain_pp": 6.759933949880553
+        },
+        {
+          "classical": 0.8051948051948052,
+          "lower": 0.8727941446936107,
+          "upper": 0.8727941506792207,
+          "minimum_visibility": 0.8186684515810634,
+          "gain_pp": 6.759933949880553
+        }
+      ]
+    },
+    {
+      "index": 233,
+      "matrix": [
+        [
+          -2,
+          0,
+          -7,
+          1,
+          5
+        ],
+        [
+          2,
+          2,
+          8,
+          5,
+          8
+        ],
+        [
+          1,
+          6,
+          -6,
+          5,
+          0
+        ],
+        [
+          0,
+          -3,
+          8,
+          -9,
+          3
+        ],
+        [
+          1,
+          0,
+          3,
+          1,
+          8
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          64,
+          64
+        ],
+        "closing_weights": [
+          "infinite",
+          "infinite"
+        ],
+        "gaps": [
+          true,
+          true
+        ]
+      },
+      "limits": [
+        {
+          "classical": 0.851063829787234,
+          "lower": 0.8750877987729192,
+          "upper": 0.8750878096680851,
+          "minimum_visibility": 0.9359510784827488,
+          "gain_pp": 2.402396898568519
+        },
+        {
+          "classical": 0.851063829787234,
+          "lower": 0.8658084870257141,
+          "upper": 0.8658084897502659,
+          "minimum_visibility": 0.9596929602198003,
+          "gain_pp": 1.47446572384801
+        }
+      ]
+    },
+    {
+      "index": 235,
+      "matrix": [
+        [
+          2,
+          2,
+          0,
+          0,
+          0,
+          -5
+        ],
+        [
+          0,
+          -8,
+          0,
+          8,
+          0,
+          -9
+        ],
+        [
+          0,
+          -9,
+          0,
+          6,
+          7,
+          5
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          45,
+          45
+        ],
+        "closing_weights": [
+          "infinite",
+          "infinite"
+        ],
+        "gaps": [
+          true,
+          true
+        ]
+      },
+      "limits": [
+        {
+          "classical": 0.8852459016393442,
+          "lower": 0.9004624402923087,
+          "upper": 0.9004624478471311,
+          "minimum_visibility": 0.9620025822100633,
+          "gain_pp": 1.5216538652964422
+        },
+        {
+          "classical": 0.8852459016393442,
+          "lower": 0.9004624402923078,
+          "upper": 0.900462447847541,
+          "minimum_visibility": 0.9620025822100654,
+          "gain_pp": 1.521653865296356
+        }
+      ]
+    },
+    {
+      "index": 245,
+      "matrix": [
+        [
+          -2,
+          0
+        ],
+        [
+          -6,
+          0
+        ],
+        [
+          9,
+          2
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          9,
+          -8
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          37,
+          37
+        ],
+        "closing_weights": [
+          "0",
+          "0"
+        ],
+        "gaps": [
+          false,
+          false
+        ]
+      },
+      "limits": [
+        {
+          "classical": 0.9333333333333333,
+          "lower": 0.9333333333333333,
+          "upper": 0.9333333333333333,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        },
+        {
+          "classical": 0.9333333333333333,
+          "lower": 0.9333333333333333,
+          "upper": 0.9333333333333333,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        }
+      ]
+    },
+    {
+      "index": 250,
+      "matrix": [
+        [
+          3,
+          6,
+          6,
+          2,
+          -9,
+          2
+        ],
+        [
+          0,
+          -4,
+          3,
+          0,
+          2,
+          8
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          32,
+          32
+        ],
+        "closing_weights": [
+          "infinite",
+          "infinite"
+        ],
+        "gaps": [
+          true,
+          true
+        ]
+      },
+      "limits": [
+        {
+          "classical": 0.8888888888888888,
+          "lower": 0.9049727933440133,
+          "upper": 0.9049727936305556,
+          "minimum_visibility": 0.9602839876666444,
+          "gain_pp": 1.6083904455124323
+        },
+        {
+          "classical": 0.8888888888888888,
+          "lower": 0.9049727933440133,
+          "upper": 0.9049727936305556,
+          "minimum_visibility": 0.9602839876666444,
+          "gain_pp": 1.6083904455124323
+        }
+      ]
+    },
+    {
+      "index": 255,
+      "matrix": [
+        [
+          -2,
+          1,
+          0,
+          7
+        ],
+        [
+          -3,
+          0,
+          -4,
+          0
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          15,
+          15
+        ],
+        "closing_weights": [
+          "0",
+          "0"
+        ],
+        "gaps": [
+          false,
+          false
+        ]
+      },
+      "limits": [
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        },
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        }
+      ]
+    },
+    {
+      "index": 257,
+      "matrix": [
+        [
+          3,
+          7,
+          0,
+          0,
+          -2
+        ],
+        [
+          0,
+          -8,
+          8,
+          3,
+          0
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          28,
+          28
+        ],
+        "closing_weights": [
+          "0",
+          "0"
+        ],
+        "gaps": [
+          false,
+          false
+        ]
+      },
+      "limits": [
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        },
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        }
+      ]
+    },
+    {
+      "index": 259,
+      "matrix": [
+        [
+          1,
+          1,
+          5,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          8,
+          0,
+          0,
+          5,
+          1,
+          4
+        ],
+        [
+          0,
+          9,
+          8,
+          -3,
+          7,
+          -1,
+          9
+        ],
+        [
+          0,
+          -2,
+          6,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          7,
+          8,
+          -4,
+          6,
+          4
+        ],
+        [
+          0,
+          0,
+          6,
+          7,
+          0,
+          0,
+          7
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          101,
+          101
+        ],
+        "closing_weights": [
+          "infinite",
+          "infinite"
+        ],
+        "gaps": [
+          true,
+          true
+        ]
+      },
+      "limits": [
+        {
+          "classical": 0.9180327868852459,
+          "lower": 0.9182896850826289,
+          "upper": 0.9182896878118852,
+          "minimum_visibility": 0.999385836642536,
+          "gain_pp": 0.02568981973829167
+        },
+        {
+          "classical": 0.9180327868852459,
+          "lower": 0.918289685082628,
+          "upper": 0.9182896878116803,
+          "minimum_visibility": 0.999385836642538,
+          "gain_pp": 0.025689819738208445
+        }
+      ]
+    },
+    {
+      "index": 267,
+      "matrix": [
+        [
+          -2,
+          2,
+          7,
+          1,
+          -2,
+          2
+        ],
+        [
+          0,
+          0,
+          1,
+          -4,
+          0,
+          5
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          22,
+          22
+        ],
+        "closing_weights": [
+          "0",
+          "0"
+        ],
+        "gaps": [
+          false,
+          false
+        ]
+      },
+      "limits": [
+        {
+          "classical": 0.9615384615384616,
+          "lower": 0.9615384615384616,
+          "upper": 0.9615384615384616,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        },
+        {
+          "classical": 0.9615384615384616,
+          "lower": 0.9615384615384616,
+          "upper": 0.9615384615384616,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        }
+      ]
+    },
+    {
+      "index": 271,
+      "matrix": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          -8,
+          8
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          22,
+          22
+        ],
+        "closing_weights": [
+          "0",
+          "0"
+        ],
+        "gaps": [
+          false,
+          false
+        ]
+      },
+      "limits": [
+        {
+          "classical": 0.96,
+          "lower": 0.96,
+          "upper": 0.96,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        },
+        {
+          "classical": 0.96,
+          "lower": 0.96,
+          "upper": 0.96,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        }
+      ]
+    },
+    {
+      "index": 278,
+      "matrix": [
+        [
+          1,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          28,
+          28
+        ],
+        "closing_weights": [
+          "0",
+          "0"
+        ],
+        "gaps": [
+          false,
+          false
+        ]
+      },
+      "limits": [
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        },
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        }
+      ]
+    },
+    {
+      "index": 280,
+      "matrix": [
+        [
+          3,
+          0,
+          9,
+          0,
+          1
+        ],
+        [
+          0,
+          4,
+          0,
+          -2,
+          0
+        ],
+        [
+          0,
+          -9,
+          0,
+          6,
+          0
+        ],
+        [
+          4,
+          0,
+          0,
+          9,
+          0
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          44,
+          44
+        ],
+        "closing_weights": [
+          "0",
+          "0"
+        ],
+        "gaps": [
+          false,
+          false
+        ]
+      },
+      "limits": [
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        },
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        }
+      ]
+    },
+    {
+      "index": 282,
+      "matrix": [
+        [
+          3,
+          8,
+          2,
+          -8,
+          -7,
+          0,
+          9
+        ],
+        [
+          0,
+          0,
+          -3,
+          -9,
+          4,
+          8,
+          7
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          53,
+          53
+        ],
+        "closing_weights": [
+          "infinite",
+          "infinite"
+        ],
+        "gaps": [
+          true,
+          true
+        ]
+      },
+      "limits": [
+        {
+          "classical": 0.9117647058823529,
+          "lower": 0.9168054428558601,
+          "upper": 0.9168054564099265,
+          "minimum_visibility": 0.9879062592393969,
+          "gain_pp": 0.5040736973507132
+        },
+        {
+          "classical": 0.9117647058823529,
+          "lower": 0.9168054428558601,
+          "upper": 0.9168054564099265,
+          "minimum_visibility": 0.9879062592393969,
+          "gain_pp": 0.5040736973507132
+        }
+      ]
+    },
+    {
+      "index": 283,
+      "matrix": [
+        [
+          3,
+          7,
+          0,
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          1
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          13,
+          13
+        ],
+        "closing_weights": [
+          "0",
+          "0"
+        ],
+        "gaps": [
+          false,
+          false
+        ]
+      },
+      "limits": [
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        },
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        }
+      ]
+    },
+    {
+      "index": 284,
+      "matrix": [
+        [
+          1,
+          3,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          6,
+          7,
+          4,
+          0
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          21,
+          21
+        ],
+        "closing_weights": [
+          "0",
+          "0"
+        ],
+        "gaps": [
+          false,
+          false
+        ]
+      },
+      "limits": [
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        },
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        }
+      ]
+    },
+    {
+      "index": 286,
+      "matrix": [
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          5,
+          5
+        ],
+        "closing_weights": [
+          "0",
+          "0"
+        ],
+        "gaps": [
+          false,
+          false
+        ]
+      },
+      "limits": [
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        },
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        }
+      ]
+    },
+    {
+      "index": 288,
+      "matrix": [
+        [
+          -2,
+          7,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          8,
+          6,
+          9,
+          1
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          41,
+          41
+        ],
+        "closing_weights": [
+          "0",
+          "0"
+        ],
+        "gaps": [
+          false,
+          false
+        ]
+      },
+      "limits": [
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        },
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        }
+      ]
+    },
+    {
+      "index": 291,
+      "matrix": [
+        [
+          3,
+          0,
+          0,
+          0,
+          -5
+        ],
+        [
+          0,
+          1,
+          0,
+          5,
+          -7
+        ],
+        [
+          0,
+          -9,
+          7,
+          6,
+          7
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          37,
+          37
+        ],
+        "closing_weights": [
+          "infinite",
+          "infinite"
+        ],
+        "gaps": [
+          true,
+          true
+        ]
+      },
+      "limits": [
+        {
+          "classical": 0.9,
+          "lower": 0.9224424415523225,
+          "upper": 0.9224424456495,
+          "minimum_visibility": 0.9468745577034007,
+          "gain_pp": 2.2442441552322463
+        },
+        {
+          "classical": 0.9,
+          "lower": 0.9224424415523224,
+          "upper": 0.9224424497455,
+          "minimum_visibility": 0.9468745577034008,
+          "gain_pp": 2.244244155232239
+        }
+      ]
+    },
+    {
+      "index": 293,
+      "matrix": [
+        [
+          3,
+          4,
+          6,
+          5,
+          0
+        ],
+        [
+          4,
+          0,
+          0,
+          -5,
+          -8
+        ],
+        [
+          0,
+          9,
+          -5,
+          6,
+          -4
+        ],
+        [
+          0,
+          0,
+          0,
+          7,
+          6
+        ],
+        [
+          4,
+          0,
+          1,
+          8,
+          9
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          65,
+          65
+        ],
+        "closing_weights": [
+          "infinite",
+          "infinite"
+        ],
+        "gaps": [
+          true,
+          true
+        ]
+      },
+      "limits": [
+        {
+          "classical": 0.8617021276595744,
+          "lower": 0.8772297343467792,
+          "upper": 0.8772297452420212,
+          "minimum_visibility": 0.9588377975715708,
+          "gain_pp": 1.5527606687204683
+        },
+        {
+          "classical": 0.8617021276595744,
+          "lower": 0.8766314052617863,
+          "upper": 0.8766314107101064,
+          "minimum_visibility": 0.9603610389530982,
+          "gain_pp": 1.4929277602211808
+        }
+      ]
+    },
+    {
+      "index": 296,
+      "matrix": [
+        [
+          3,
+          0,
+          -6,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          -2,
+          -1,
+          3,
+          0,
+          1,
+          3
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          17,
+          17
+        ],
+        "closing_weights": [
+          "0",
+          "0"
+        ],
+        "gaps": [
+          false,
+          false
+        ]
+      },
+      "limits": [
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        },
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        }
+      ]
+    },
+    {
+      "index": 301,
+      "matrix": [
+        [
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          9,
+          9,
+          8,
+          9
+        ],
+        [
+          4,
+          -1,
+          -4,
+          7
+        ],
+        [
+          0,
+          8,
+          9,
+          0
+        ],
+        [
+          8,
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          5,
+          0,
+          0
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          75,
+          75
+        ],
+        "closing_weights": [
+          "infinite",
+          "infinite"
+        ],
+        "gaps": [
+          true,
+          true
+        ]
+      },
+      "limits": [
+        {
+          "classical": 0.9431818181818182,
+          "lower": 0.9433039193045469,
+          "upper": 0.9433039207596591,
+          "minimum_visibility": 0.999724565659333,
+          "gain_pp": 0.012210112272872716
+        },
+        {
+          "classical": 0.9431818181818182,
+          "lower": 0.9433039193045469,
+          "upper": 0.9433039207596591,
+          "minimum_visibility": 0.999724565659333,
+          "gain_pp": 0.012210112272872716
+        }
+      ]
+    },
+    {
+      "index": 302,
+      "matrix": [
+        [
+          1,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          -9
+        ],
+        [
+          0,
+          -7
+        ],
+        [
+          2,
+          7
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          35,
+          35
+        ],
+        "closing_weights": [
+          "0",
+          "0"
+        ],
+        "gaps": [
+          false,
+          false
+        ]
+      },
+      "limits": [
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        },
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        }
+      ]
+    },
+    {
+      "index": 311,
+      "matrix": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          5,
+          0
+        ],
+        [
+          0,
+          -6,
+          5
+        ],
+        [
+          2,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          7,
+          -1,
+          3
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          30,
+          30
+        ],
+        "closing_weights": [
+          "0",
+          "0"
+        ],
+        "gaps": [
+          false,
+          false
+        ]
+      },
+      "limits": [
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        },
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        }
+      ]
+    },
+    {
+      "index": 316,
+      "matrix": [
+        [
+          2,
+          0
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          9,
+          7
+        ]
+      ],
+      "prediction": {
+        "neutral": true,
+        "backbone_bias": [
+          31,
+          31
+        ],
+        "closing_weights": [
+          "0",
+          "0"
+        ],
+        "gaps": [
+          false,
+          false
+        ]
+      },
+      "limits": [
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        },
+        {
+          "classical": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "minimum_visibility": null,
+          "gain_pp": 0.0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "origin": "Simon Storz, Non-local Physics with Superconducting Circuits, Table 5.5, p.125",
+  "source": "https://www.research-collection.ethz.ch/server/api/core/bitstreams/006af2cc-e045-4e0d-9e40-ec134158de21/content#page=136",
+  "paper": "https://doi.org/10.1038/s41586-023-05885-0",
+  "type": "published aggregate counts, not a Blackout hardware run",
+  "settings": ["00","01","10","11"],
+  "outcomes": ["++","+-","-+","--"],
+  "counts": [[100529,31780,29926,99965],[30638,101342,96592,33131],[94661,30018,35565,102060],[96291,29186,32104,104788]]
+}

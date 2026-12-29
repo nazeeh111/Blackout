@@ -1,0 +1,5161 @@
+{
+  "edit": [
+    0,
+    0
+  ],
+  "rule": {
+    "neutral": true,
+    "backbone_bias": [
+      151,
+      151
+    ],
+    "closing_weights": [
+      "infinite",
+      "1260/107"
+    ],
+    "gaps": [
+      true,
+      false
+    ]
+  },
+  "hot": {
+    "full": {
+      "format": "blackout.witness/1",
+      "matrix": [
+        [
+          52,
+          18,
+          70
+        ],
+        [
+          4,
+          -10,
+          2
+        ],
+        [
+          4,
+          -10,
+          65
+        ]
+      ],
+      "classical": {
+        "left": [
+          1,
+          -1,
+          1
+        ],
+        "right": [
+          1,
+          1,
+          1
+        ],
+        "won": 219,
+        "total": 235,
+        "strategies": 64
+      },
+      "axes": [
+        [
+          99910873271319,
+          5970820000000,
+          100089126728681
+        ],
+        [
+          27913294628679,
+          -169807780000000,
+          172086705371321
+        ],
+        [
+          98617661318559,
+          -23514580000000,
+          101382338681441
+        ],
+        [
+          99975355395804,
+          -3139720000000,
+          100024644604196
+        ],
+        [
+          61742608214464,
+          123705120000000,
+          138257391785536
+        ],
+        [
+          99768342609136,
+          -9626160000000,
+          100231657390864
+        ]
+      ],
+      "dual": {
+        "scale": 10000000000,
+        "diagonal": [
+          1299205781534,
+          93894302897,
+          660324917722,
+          564749604196,
+          148207109369,
+          1340468288589
+        ]
+      },
+      "advantage": true
+    },
+    "proper": [
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            52
+          ]
+        ],
+        "classical": {
+          "left": [
+            1
+          ],
+          "right": [
+            1
+          ],
+          "won": 52,
+          "total": 52,
+          "strategies": 4
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            520000000001,
+            520000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            18
+          ]
+        ],
+        "classical": {
+          "left": [
+            1
+          ],
+          "right": [
+            1
+          ],
+          "won": 18,
+          "total": 18,
+          "strategies": 4
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            180000000001,
+            180000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            52,
+            18
+          ]
+        ],
+        "classical": {
+          "left": [
+            1
+          ],
+          "right": [
+            1,
+            1
+          ],
+          "won": 70,
+          "total": 70,
+          "strategies": 8
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            700000000001,
+            520000000001,
+            180000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            70
+          ]
+        ],
+        "classical": {
+          "left": [
+            1
+          ],
+          "right": [
+            1
+          ],
+          "won": 70,
+          "total": 70,
+          "strategies": 4
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            700000000001,
+            700000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            52,
+            70
+          ]
+        ],
+        "classical": {
+          "left": [
+            1
+          ],
+          "right": [
+            1,
+            1
+          ],
+          "won": 122,
+          "total": 122,
+          "strategies": 8
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            1220000000001,
+            520000000001,
+            700000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            18,
+            70
+          ]
+        ],
+        "classical": {
+          "left": [
+            1
+          ],
+          "right": [
+            1,
+            1
+          ],
+          "won": 88,
+          "total": 88,
+          "strategies": 8
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            880000000001,
+            180000000001,
+            700000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            52,
+            18,
+            70
+          ]
+        ],
+        "classical": {
+          "left": [
+            1
+          ],
+          "right": [
+            1,
+            1,
+            1
+          ],
+          "won": 140,
+          "total": 140,
+          "strategies": 16
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            1400000000001,
+            520000000001,
+            180000000001,
+            700000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            4
+          ]
+        ],
+        "classical": {
+          "left": [
+            1
+          ],
+          "right": [
+            1
+          ],
+          "won": 4,
+          "total": 4,
+          "strategies": 4
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            40000000001,
+            40000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            -10
+          ]
+        ],
+        "classical": {
+          "left": [
+            1
+          ],
+          "right": [
+            -1
+          ],
+          "won": 10,
+          "total": 10,
+          "strategies": 4
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            100000000001,
+            100000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            4,
+            -10
+          ]
+        ],
+        "classical": {
+          "left": [
+            1
+          ],
+          "right": [
+            1,
+            -1
+          ],
+          "won": 14,
+          "total": 14,
+          "strategies": 8
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            140000000001,
+            40000000001,
+            100000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            2
+          ]
+        ],
+        "classical": {
+          "left": [
+            1
+          ],
+          "right": [
+            1
+          ],
+          "won": 2,
+          "total": 2,
+          "strategies": 4
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            20000000001,
+            20000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            4,
+            2
+          ]
+        ],
+        "classical": {
+          "left": [
+            1
+          ],
+          "right": [
+            1,
+            1
+          ],
+          "won": 6,
+          "total": 6,
+          "strategies": 8
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            60000000001,
+            40000000001,
+            20000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            -10,
+            2
+          ]
+        ],
+        "classical": {
+          "left": [
+            1
+          ],
+          "right": [
+            -1,
+            1
+          ],
+          "won": 12,
+          "total": 12,
+          "strategies": 8
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            120000000001,
+            100000000001,
+            20000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            4,
+            -10,
+            2
+          ]
+        ],
+        "classical": {
+          "left": [
+            1
+          ],
+          "right": [
+            1,
+            -1,
+            1
+          ],
+          "won": 16,
+          "total": 16,
+          "strategies": 16
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            160000000001,
+            40000000001,
+            100000000001,
+            20000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            52
+          ],
+          [
+            4
+          ]
+        ],
+        "classical": {
+          "left": [
+            1,
+            1
+          ],
+          "right": [
+            1
+          ],
+          "won": 56,
+          "total": 56,
+          "strategies": 8
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            520000000001,
+            40000000001,
+            560000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            18
+          ],
+          [
+            -10
+          ]
+        ],
+        "classical": {
+          "left": [
+            1,
+            -1
+          ],
+          "right": [
+            1
+          ],
+          "won": 28,
+          "total": 28,
+          "strategies": 8
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            180000000001,
+            100000000001,
+            280000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            52,
+            18
+          ],
+          [
+            4,
+            -10
+          ]
+        ],
+        "classical": {
+          "left": [
+            1,
+            -1
+          ],
+          "right": [
+            1,
+            1
+          ],
+          "won": 80,
+          "total": 84,
+          "strategies": 16
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            700000000001,
+            60000000001,
+            480000000001,
+            280000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            70
+          ],
+          [
+            2
+          ]
+        ],
+        "classical": {
+          "left": [
+            1,
+            1
+          ],
+          "right": [
+            1
+          ],
+          "won": 72,
+          "total": 72,
+          "strategies": 8
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            700000000001,
+            20000000001,
+            720000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            52,
+            70
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "classical": {
+          "left": [
+            1,
+            1
+          ],
+          "right": [
+            1,
+            1
+          ],
+          "won": 128,
+          "total": 128,
+          "strategies": 16
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            1220000000001,
+            60000000001,
+            560000000001,
+            720000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            18,
+            70
+          ],
+          [
+            -10,
+            2
+          ]
+        ],
+        "classical": {
+          "left": [
+            1,
+            -1
+          ],
+          "right": [
+            1,
+            1
+          ],
+          "won": 98,
+          "total": 100,
+          "strategies": 16
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            880000000001,
+            80000000001,
+            280000000001,
+            680000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            52,
+            18,
+            70
+          ],
+          [
+            4,
+            -10,
+            2
+          ]
+        ],
+        "classical": {
+          "left": [
+            1,
+            -1
+          ],
+          "right": [
+            1,
+            1,
+            1
+          ],
+          "won": 150,
+          "total": 156,
+          "strategies": 32
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            1400000000001,
+            40000000001,
+            480000000001,
+            280000000001,
+            680000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            4
+          ]
+        ],
+        "classical": {
+          "left": [
+            1
+          ],
+          "right": [
+            1
+          ],
+          "won": 4,
+          "total": 4,
+          "strategies": 4
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            40000000001,
+            40000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            -10
+          ]
+        ],
+        "classical": {
+          "left": [
+            1
+          ],
+          "right": [
+            -1
+          ],
+          "won": 10,
+          "total": 10,
+          "strategies": 4
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            100000000001,
+            100000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            4,
+            -10
+          ]
+        ],
+        "classical": {
+          "left": [
+            1
+          ],
+          "right": [
+            1,
+            -1
+          ],
+          "won": 14,
+          "total": 14,
+          "strategies": 8
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            140000000001,
+            40000000001,
+            100000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            65
+          ]
+        ],
+        "classical": {
+          "left": [
+            1
+          ],
+          "right": [
+            1
+          ],
+          "won": 65,
+          "total": 65,
+          "strategies": 4
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            650000000001,
+            650000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            4,
+            65
+          ]
+        ],
+        "classical": {
+          "left": [
+            1
+          ],
+          "right": [
+            1,
+            1
+          ],
+          "won": 69,
+          "total": 69,
+          "strategies": 8
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            690000000001,
+            40000000001,
+            650000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            -10,
+            65
+          ]
+        ],
+        "classical": {
+          "left": [
+            1
+          ],
+          "right": [
+            -1,
+            1
+          ],
+          "won": 75,
+          "total": 75,
+          "strategies": 8
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            750000000001,
+            100000000001,
+            650000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            4,
+            -10,
+            65
+          ]
+        ],
+        "classical": {
+          "left": [
+            1
+          ],
+          "right": [
+            1,
+            -1,
+            1
+          ],
+          "won": 79,
+          "total": 79,
+          "strategies": 16
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            790000000001,
+            40000000001,
+            100000000001,
+            650000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            52
+          ],
+          [
+            4
+          ]
+        ],
+        "classical": {
+          "left": [
+            1,
+            1
+          ],
+          "right": [
+            1
+          ],
+          "won": 56,
+          "total": 56,
+          "strategies": 8
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            520000000001,
+            40000000001,
+            560000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            18
+          ],
+          [
+            -10
+          ]
+        ],
+        "classical": {
+          "left": [
+            1,
+            -1
+          ],
+          "right": [
+            1
+          ],
+          "won": 28,
+          "total": 28,
+          "strategies": 8
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            180000000001,
+            100000000001,
+            280000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            52,
+            18
+          ],
+          [
+            4,
+            -10
+          ]
+        ],
+        "classical": {
+          "left": [
+            1,
+            -1
+          ],
+          "right": [
+            1,
+            1
+          ],
+          "won": 80,
+          "total": 84,
+          "strategies": 16
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            700000000001,
+            60000000001,
+            480000000001,
+            280000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            70
+          ],
+          [
+            65
+          ]
+        ],
+        "classical": {
+          "left": [
+            1,
+            1
+          ],
+          "right": [
+            1
+          ],
+          "won": 135,
+          "total": 135,
+          "strategies": 8
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            700000000001,
+            650000000001,
+            1350000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            52,
+            70
+          ],
+          [
+            4,
+            65
+          ]
+        ],
+        "classical": {
+          "left": [
+            1,
+            1
+          ],
+          "right": [
+            1,
+            1
+          ],
+          "won": 191,
+          "total": 191,
+          "strategies": 16
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            1220000000001,
+            690000000001,
+            560000000001,
+            1350000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            18,
+            70
+          ],
+          [
+            -10,
+            65
+          ]
+        ],
+        "classical": {
+          "left": [
+            1,
+            1
+          ],
+          "right": [
+            1,
+            1
+          ],
+          "won": 153,
+          "total": 163,
+          "strategies": 16
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            880000000001,
+            550000000001,
+            80000000001,
+            1350000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            52,
+            18,
+            70
+          ],
+          [
+            4,
+            -10,
+            65
+          ]
+        ],
+        "classical": {
+          "left": [
+            1,
+            1
+          ],
+          "right": [
+            1,
+            1,
+            1
+          ],
+          "won": 209,
+          "total": 219,
+          "strategies": 32
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            1400000000001,
+            590000000001,
+            560000000001,
+            80000000001,
+            1350000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            4
+          ],
+          [
+            4
+          ]
+        ],
+        "classical": {
+          "left": [
+            1,
+            1
+          ],
+          "right": [
+            1
+          ],
+          "won": 8,
+          "total": 8,
+          "strategies": 8
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            40000000001,
+            40000000001,
+            80000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            -10
+          ],
+          [
+            -10
+          ]
+        ],
+        "classical": {
+          "left": [
+            -1,
+            -1
+          ],
+          "right": [
+            1
+          ],
+          "won": 20,
+          "total": 20,
+          "strategies": 8
+        },
+        "axes": [
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            100000000001,
+            100000000001,
+            200000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            4,
+            -10
+          ],
+          [
+            4,
+            -10
+          ]
+        ],
+        "classical": {
+          "left": [
+            1,
+            1
+          ],
+          "right": [
+            1,
+            -1
+          ],
+          "won": 28,
+          "total": 28,
+          "strategies": 16
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            140000000001,
+            140000000001,
+            80000000001,
+            200000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            2
+          ],
+          [
+            65
+          ]
+        ],
+        "classical": {
+          "left": [
+            1,
+            1
+          ],
+          "right": [
+            1
+          ],
+          "won": 67,
+          "total": 67,
+          "strategies": 8
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            20000000001,
+            650000000001,
+            670000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            65
+          ]
+        ],
+        "classical": {
+          "left": [
+            1,
+            1
+          ],
+          "right": [
+            1,
+            1
+          ],
+          "won": 75,
+          "total": 75,
+          "strategies": 16
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            60000000001,
+            690000000001,
+            80000000001,
+            670000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            -10,
+            2
+          ],
+          [
+            -10,
+            65
+          ]
+        ],
+        "classical": {
+          "left": [
+            1,
+            1
+          ],
+          "right": [
+            -1,
+            1
+          ],
+          "won": 87,
+          "total": 87,
+          "strategies": 16
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            120000000001,
+            750000000001,
+            200000000001,
+            670000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            4,
+            -10,
+            2
+          ],
+          [
+            4,
+            -10,
+            65
+          ]
+        ],
+        "classical": {
+          "left": [
+            1,
+            1
+          ],
+          "right": [
+            1,
+            -1,
+            1
+          ],
+          "won": 95,
+          "total": 95,
+          "strategies": 32
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            160000000001,
+            790000000001,
+            80000000001,
+            200000000001,
+            670000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            52
+          ],
+          [
+            4
+          ],
+          [
+            4
+          ]
+        ],
+        "classical": {
+          "left": [
+            1,
+            1,
+            1
+          ],
+          "right": [
+            1
+          ],
+          "won": 60,
+          "total": 60,
+          "strategies": 16
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            520000000001,
+            40000000001,
+            40000000001,
+            600000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            18
+          ],
+          [
+            -10
+          ],
+          [
+            -10
+          ]
+        ],
+        "classical": {
+          "left": [
+            1,
+            -1,
+            -1
+          ],
+          "right": [
+            1
+          ],
+          "won": 38,
+          "total": 38,
+          "strategies": 16
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            180000000001,
+            100000000001,
+            100000000001,
+            380000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            52,
+            18
+          ],
+          [
+            4,
+            -10
+          ],
+          [
+            4,
+            -10
+          ]
+        ],
+        "classical": {
+          "left": [
+            1,
+            -1,
+            -1
+          ],
+          "right": [
+            1,
+            1
+          ],
+          "won": 90,
+          "total": 98,
+          "strategies": 32
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            700000000001,
+            60000000001,
+            60000000001,
+            440000000001,
+            380000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            70
+          ],
+          [
+            2
+          ],
+          [
+            65
+          ]
+        ],
+        "classical": {
+          "left": [
+            1,
+            1,
+            1
+          ],
+          "right": [
+            1
+          ],
+          "won": 137,
+          "total": 137,
+          "strategies": 16
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            700000000001,
+            20000000001,
+            650000000001,
+            1370000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            52,
+            70
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            65
+          ]
+        ],
+        "classical": {
+          "left": [
+            1,
+            1,
+            1
+          ],
+          "right": [
+            1,
+            1
+          ],
+          "won": 197,
+          "total": 197,
+          "strategies": 32
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            1220000000001,
+            60000000001,
+            690000000001,
+            600000000001,
+            1370000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            18,
+            70
+          ],
+          [
+            -10,
+            2
+          ],
+          [
+            -10,
+            65
+          ]
+        ],
+        "classical": {
+          "left": [
+            1,
+            -1,
+            1
+          ],
+          "right": [
+            1,
+            1
+          ],
+          "won": 163,
+          "total": 175,
+          "strategies": 32
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            880000000001,
+            80000000001,
+            550000000001,
+            180000000001,
+            1330000000001
+          ]
+        },
+        "advantage": false
+      }
+    ]
+  },
+  "cold": {
+    "full": {
+      "format": "blackout.witness/1",
+      "matrix": [
+        [
+          -52,
+          18,
+          70
+        ],
+        [
+          4,
+          -10,
+          2
+        ],
+        [
+          4,
+          -10,
+          65
+        ]
+      ],
+      "classical": {
+        "left": [
+          1,
+          -1,
+          1
+        ],
+        "right": [
+          -1,
+          1,
+          1
+        ],
+        "won": 219,
+        "total": 235,
+        "strategies": 64
+      },
+      "axes": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "dual": {
+        "scale": 10000000000,
+        "diagonal": [
+          1400000000001,
+          120000000001,
+          510000000001,
+          520000000001,
+          180000000001,
+          1330000000001
+        ]
+      },
+      "advantage": false
+    },
+    "proper": [
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            -52
+          ]
+        ],
+        "classical": {
+          "left": [
+            1
+          ],
+          "right": [
+            -1
+          ],
+          "won": 52,
+          "total": 52,
+          "strategies": 4
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            520000000001,
+            520000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            18
+          ]
+        ],
+        "classical": {
+          "left": [
+            1
+          ],
+          "right": [
+            1
+          ],
+          "won": 18,
+          "total": 18,
+          "strategies": 4
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            180000000001,
+            180000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            -52,
+            18
+          ]
+        ],
+        "classical": {
+          "left": [
+            1
+          ],
+          "right": [
+            -1,
+            1
+          ],
+          "won": 70,
+          "total": 70,
+          "strategies": 8
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            700000000001,
+            520000000001,
+            180000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            70
+          ]
+        ],
+        "classical": {
+          "left": [
+            1
+          ],
+          "right": [
+            1
+          ],
+          "won": 70,
+          "total": 70,
+          "strategies": 4
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            700000000001,
+            700000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            -52,
+            70
+          ]
+        ],
+        "classical": {
+          "left": [
+            1
+          ],
+          "right": [
+            -1,
+            1
+          ],
+          "won": 122,
+          "total": 122,
+          "strategies": 8
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            1220000000001,
+            520000000001,
+            700000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            18,
+            70
+          ]
+        ],
+        "classical": {
+          "left": [
+            1
+          ],
+          "right": [
+            1,
+            1
+          ],
+          "won": 88,
+          "total": 88,
+          "strategies": 8
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            880000000001,
+            180000000001,
+            700000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            -52,
+            18,
+            70
+          ]
+        ],
+        "classical": {
+          "left": [
+            1
+          ],
+          "right": [
+            -1,
+            1,
+            1
+          ],
+          "won": 140,
+          "total": 140,
+          "strategies": 16
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            1400000000001,
+            520000000001,
+            180000000001,
+            700000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            4
+          ]
+        ],
+        "classical": {
+          "left": [
+            1
+          ],
+          "right": [
+            1
+          ],
+          "won": 4,
+          "total": 4,
+          "strategies": 4
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            40000000001,
+            40000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            -10
+          ]
+        ],
+        "classical": {
+          "left": [
+            1
+          ],
+          "right": [
+            -1
+          ],
+          "won": 10,
+          "total": 10,
+          "strategies": 4
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            100000000001,
+            100000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            4,
+            -10
+          ]
+        ],
+        "classical": {
+          "left": [
+            1
+          ],
+          "right": [
+            1,
+            -1
+          ],
+          "won": 14,
+          "total": 14,
+          "strategies": 8
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            140000000001,
+            40000000001,
+            100000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            2
+          ]
+        ],
+        "classical": {
+          "left": [
+            1
+          ],
+          "right": [
+            1
+          ],
+          "won": 2,
+          "total": 2,
+          "strategies": 4
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            20000000001,
+            20000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            4,
+            2
+          ]
+        ],
+        "classical": {
+          "left": [
+            1
+          ],
+          "right": [
+            1,
+            1
+          ],
+          "won": 6,
+          "total": 6,
+          "strategies": 8
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            60000000001,
+            40000000001,
+            20000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            -10,
+            2
+          ]
+        ],
+        "classical": {
+          "left": [
+            1
+          ],
+          "right": [
+            -1,
+            1
+          ],
+          "won": 12,
+          "total": 12,
+          "strategies": 8
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            120000000001,
+            100000000001,
+            20000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            4,
+            -10,
+            2
+          ]
+        ],
+        "classical": {
+          "left": [
+            1
+          ],
+          "right": [
+            1,
+            -1,
+            1
+          ],
+          "won": 16,
+          "total": 16,
+          "strategies": 16
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            160000000001,
+            40000000001,
+            100000000001,
+            20000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            -52
+          ],
+          [
+            4
+          ]
+        ],
+        "classical": {
+          "left": [
+            -1,
+            1
+          ],
+          "right": [
+            1
+          ],
+          "won": 56,
+          "total": 56,
+          "strategies": 8
+        },
+        "axes": [
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            520000000001,
+            40000000001,
+            560000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            18
+          ],
+          [
+            -10
+          ]
+        ],
+        "classical": {
+          "left": [
+            1,
+            -1
+          ],
+          "right": [
+            1
+          ],
+          "won": 28,
+          "total": 28,
+          "strategies": 8
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            180000000001,
+            100000000001,
+            280000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            -52,
+            18
+          ],
+          [
+            4,
+            -10
+          ]
+        ],
+        "classical": {
+          "left": [
+            1,
+            -1
+          ],
+          "right": [
+            -1,
+            1
+          ],
+          "won": 84,
+          "total": 84,
+          "strategies": 16
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            700000000001,
+            140000000001,
+            560000000001,
+            280000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            70
+          ],
+          [
+            2
+          ]
+        ],
+        "classical": {
+          "left": [
+            1,
+            1
+          ],
+          "right": [
+            1
+          ],
+          "won": 72,
+          "total": 72,
+          "strategies": 8
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            700000000001,
+            20000000001,
+            720000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            -52,
+            70
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "classical": {
+          "left": [
+            1,
+            -1
+          ],
+          "right": [
+            -1,
+            1
+          ],
+          "won": 126,
+          "total": 128,
+          "strategies": 16
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            1220000000001,
+            20000000001,
+            560000000001,
+            680000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            18,
+            70
+          ],
+          [
+            -10,
+            2
+          ]
+        ],
+        "classical": {
+          "left": [
+            1,
+            -1
+          ],
+          "right": [
+            1,
+            1
+          ],
+          "won": 98,
+          "total": 100,
+          "strategies": 16
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            880000000001,
+            80000000001,
+            280000000001,
+            680000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            -52,
+            18,
+            70
+          ],
+          [
+            4,
+            -10,
+            2
+          ]
+        ],
+        "classical": {
+          "left": [
+            1,
+            -1
+          ],
+          "right": [
+            -1,
+            1,
+            1
+          ],
+          "won": 154,
+          "total": 156,
+          "strategies": 32
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            1400000000001,
+            120000000001,
+            560000000001,
+            280000000001,
+            680000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            4
+          ]
+        ],
+        "classical": {
+          "left": [
+            1
+          ],
+          "right": [
+            1
+          ],
+          "won": 4,
+          "total": 4,
+          "strategies": 4
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            40000000001,
+            40000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            -10
+          ]
+        ],
+        "classical": {
+          "left": [
+            1
+          ],
+          "right": [
+            -1
+          ],
+          "won": 10,
+          "total": 10,
+          "strategies": 4
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            100000000001,
+            100000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            4,
+            -10
+          ]
+        ],
+        "classical": {
+          "left": [
+            1
+          ],
+          "right": [
+            1,
+            -1
+          ],
+          "won": 14,
+          "total": 14,
+          "strategies": 8
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            140000000001,
+            40000000001,
+            100000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            65
+          ]
+        ],
+        "classical": {
+          "left": [
+            1
+          ],
+          "right": [
+            1
+          ],
+          "won": 65,
+          "total": 65,
+          "strategies": 4
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            650000000001,
+            650000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            4,
+            65
+          ]
+        ],
+        "classical": {
+          "left": [
+            1
+          ],
+          "right": [
+            1,
+            1
+          ],
+          "won": 69,
+          "total": 69,
+          "strategies": 8
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            690000000001,
+            40000000001,
+            650000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            -10,
+            65
+          ]
+        ],
+        "classical": {
+          "left": [
+            1
+          ],
+          "right": [
+            -1,
+            1
+          ],
+          "won": 75,
+          "total": 75,
+          "strategies": 8
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            750000000001,
+            100000000001,
+            650000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            4,
+            -10,
+            65
+          ]
+        ],
+        "classical": {
+          "left": [
+            1
+          ],
+          "right": [
+            1,
+            -1,
+            1
+          ],
+          "won": 79,
+          "total": 79,
+          "strategies": 16
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            790000000001,
+            40000000001,
+            100000000001,
+            650000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            -52
+          ],
+          [
+            4
+          ]
+        ],
+        "classical": {
+          "left": [
+            -1,
+            1
+          ],
+          "right": [
+            1
+          ],
+          "won": 56,
+          "total": 56,
+          "strategies": 8
+        },
+        "axes": [
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            520000000001,
+            40000000001,
+            560000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            18
+          ],
+          [
+            -10
+          ]
+        ],
+        "classical": {
+          "left": [
+            1,
+            -1
+          ],
+          "right": [
+            1
+          ],
+          "won": 28,
+          "total": 28,
+          "strategies": 8
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            180000000001,
+            100000000001,
+            280000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            -52,
+            18
+          ],
+          [
+            4,
+            -10
+          ]
+        ],
+        "classical": {
+          "left": [
+            1,
+            -1
+          ],
+          "right": [
+            -1,
+            1
+          ],
+          "won": 84,
+          "total": 84,
+          "strategies": 16
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            700000000001,
+            140000000001,
+            560000000001,
+            280000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            70
+          ],
+          [
+            65
+          ]
+        ],
+        "classical": {
+          "left": [
+            1,
+            1
+          ],
+          "right": [
+            1
+          ],
+          "won": 135,
+          "total": 135,
+          "strategies": 8
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            700000000001,
+            650000000001,
+            1350000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            -52,
+            70
+          ],
+          [
+            4,
+            65
+          ]
+        ],
+        "classical": {
+          "left": [
+            1,
+            1
+          ],
+          "right": [
+            -1,
+            1
+          ],
+          "won": 187,
+          "total": 191,
+          "strategies": 16
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            1220000000001,
+            610000000001,
+            480000000001,
+            1350000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            18,
+            70
+          ],
+          [
+            -10,
+            65
+          ]
+        ],
+        "classical": {
+          "left": [
+            1,
+            1
+          ],
+          "right": [
+            1,
+            1
+          ],
+          "won": 153,
+          "total": 163,
+          "strategies": 16
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            880000000001,
+            550000000001,
+            80000000001,
+            1350000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            -52,
+            18,
+            70
+          ],
+          [
+            4,
+            -10,
+            65
+          ]
+        ],
+        "classical": {
+          "left": [
+            1,
+            1
+          ],
+          "right": [
+            -1,
+            1,
+            1
+          ],
+          "won": 205,
+          "total": 219,
+          "strategies": 32
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            1400000000001,
+            510000000001,
+            480000000001,
+            80000000001,
+            1350000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            4
+          ],
+          [
+            4
+          ]
+        ],
+        "classical": {
+          "left": [
+            1,
+            1
+          ],
+          "right": [
+            1
+          ],
+          "won": 8,
+          "total": 8,
+          "strategies": 8
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            40000000001,
+            40000000001,
+            80000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            -10
+          ],
+          [
+            -10
+          ]
+        ],
+        "classical": {
+          "left": [
+            -1,
+            -1
+          ],
+          "right": [
+            1
+          ],
+          "won": 20,
+          "total": 20,
+          "strategies": 8
+        },
+        "axes": [
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            100000000001,
+            100000000001,
+            200000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            4,
+            -10
+          ],
+          [
+            4,
+            -10
+          ]
+        ],
+        "classical": {
+          "left": [
+            1,
+            1
+          ],
+          "right": [
+            1,
+            -1
+          ],
+          "won": 28,
+          "total": 28,
+          "strategies": 16
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            140000000001,
+            140000000001,
+            80000000001,
+            200000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            2
+          ],
+          [
+            65
+          ]
+        ],
+        "classical": {
+          "left": [
+            1,
+            1
+          ],
+          "right": [
+            1
+          ],
+          "won": 67,
+          "total": 67,
+          "strategies": 8
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            20000000001,
+            650000000001,
+            670000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            65
+          ]
+        ],
+        "classical": {
+          "left": [
+            1,
+            1
+          ],
+          "right": [
+            1,
+            1
+          ],
+          "won": 75,
+          "total": 75,
+          "strategies": 16
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            60000000001,
+            690000000001,
+            80000000001,
+            670000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            -10,
+            2
+          ],
+          [
+            -10,
+            65
+          ]
+        ],
+        "classical": {
+          "left": [
+            1,
+            1
+          ],
+          "right": [
+            -1,
+            1
+          ],
+          "won": 87,
+          "total": 87,
+          "strategies": 16
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            120000000001,
+            750000000001,
+            200000000001,
+            670000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            4,
+            -10,
+            2
+          ],
+          [
+            4,
+            -10,
+            65
+          ]
+        ],
+        "classical": {
+          "left": [
+            1,
+            1
+          ],
+          "right": [
+            1,
+            -1,
+            1
+          ],
+          "won": 95,
+          "total": 95,
+          "strategies": 32
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            160000000001,
+            790000000001,
+            80000000001,
+            200000000001,
+            670000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            -52
+          ],
+          [
+            4
+          ],
+          [
+            4
+          ]
+        ],
+        "classical": {
+          "left": [
+            -1,
+            1,
+            1
+          ],
+          "right": [
+            1
+          ],
+          "won": 60,
+          "total": 60,
+          "strategies": 16
+        },
+        "axes": [
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            520000000001,
+            40000000001,
+            40000000001,
+            600000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            18
+          ],
+          [
+            -10
+          ],
+          [
+            -10
+          ]
+        ],
+        "classical": {
+          "left": [
+            1,
+            -1,
+            -1
+          ],
+          "right": [
+            1
+          ],
+          "won": 38,
+          "total": 38,
+          "strategies": 16
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            180000000001,
+            100000000001,
+            100000000001,
+            380000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            -52,
+            18
+          ],
+          [
+            4,
+            -10
+          ],
+          [
+            4,
+            -10
+          ]
+        ],
+        "classical": {
+          "left": [
+            -1,
+            1,
+            1
+          ],
+          "right": [
+            1,
+            -1
+          ],
+          "won": 98,
+          "total": 98,
+          "strategies": 32
+        },
+        "axes": [
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            700000000001,
+            140000000001,
+            140000000001,
+            600000000001,
+            380000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            70
+          ],
+          [
+            2
+          ],
+          [
+            65
+          ]
+        ],
+        "classical": {
+          "left": [
+            1,
+            1,
+            1
+          ],
+          "right": [
+            1
+          ],
+          "won": 137,
+          "total": 137,
+          "strategies": 16
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            700000000001,
+            20000000001,
+            650000000001,
+            1370000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            -52,
+            70
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            65
+          ]
+        ],
+        "classical": {
+          "left": [
+            -1,
+            1,
+            -1
+          ],
+          "right": [
+            1,
+            -1
+          ],
+          "won": 191,
+          "total": 197,
+          "strategies": 32
+        },
+        "axes": [
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            1220000000001,
+            20000000001,
+            610000000001,
+            520000000001,
+            1330000000001
+          ]
+        },
+        "advantage": false
+      },
+      {
+        "format": "blackout.witness/1",
+        "matrix": [
+          [
+            18,
+            70
+          ],
+          [
+            -10,
+            2
+          ],
+          [
+            -10,
+            65
+          ]
+        ],
+        "classical": {
+          "left": [
+            1,
+            -1,
+            1
+          ],
+          "right": [
+            1,
+            1
+          ],
+          "won": 163,
+          "total": 175,
+          "strategies": 32
+        },
+        "axes": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "dual": {
+          "scale": 10000000000,
+          "diagonal": [
+            880000000001,
+            80000000001,
+            550000000001,
+            180000000001,
+            1330000000001
+          ]
+        },
+        "advantage": false
+      }
+    ]
+  }
+}
