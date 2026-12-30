@@ -1,0 +1,5027 @@
+{
+  "alpha_per_check": 0.0001953125,
+  "archived_calibration": "unreported",
+  "available_bell_shots": 645120,
+  "available_rotated_shots": 98304,
+  "available_zurich_trials": 1048576,
+  "cases": [
+    {
+      "bias": 0.0,
+      "rows": [
+        {
+          "acquisition": null,
+          "device": "ibm_fez",
+          "held": 12288,
+          "offline_status": "accept",
+          "paired": {
+            "fresh": {
+              "estimate": -0.0013299630310681758,
+              "lower": -0.0026795623797566124,
+              "sampling": 0.0013495993486884127,
+              "systematic": 0.0,
+              "unobserved": 2.3781059305683688e-17,
+              "upper": 1.963631762026078e-05
+            },
+            "keep_z": {
+              "estimate": -0.0013276963997412294,
+              "lower": -0.002687536487247985,
+              "sampling": 0.0013598400875067518,
+              "systematic": 0.0,
+              "unobserved": 3.974516309945226e-18,
+              "upper": 3.214368776552627e-05
+            }
+          },
+          "policies": {
+            "fresh": {
+              "audit": {
+                "estimate": 0.08329557605738136,
+                "lower": 0.06958910428152494,
+                "sampling": 0.013706471775856405,
+                "systematic": 0.0,
+                "unobserved": 1.3877787807814457e-17,
+                "upper": 0.09700204783323778
+              },
+              "audited_score": 0.8332955760573814,
+              "controllers": {
+                "left": [
+                  [
+                    1.5707963267948966,
+                    1
+                  ],
+                  [
+                    0.0,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    -2.3395358536184614,
+                    1
+                  ],
+                  [
+                    -0.802056799971332,
+                    1
+                  ]
+                ]
+              },
+              "extra": 4096,
+              "status": "accept",
+              "total": 8192,
+              "total_with_audit": 20480,
+              "training_lower": 0.0647522957307391,
+              "validated_gain": true
+            },
+            "keep_z": {
+              "audit": {
+                "estimate": 0.08329330942605451,
+                "lower": 0.06958683765019809,
+                "sampling": 0.013706471775856405,
+                "systematic": 0.0,
+                "unobserved": 1.3877787807814457e-17,
+                "upper": 0.09699978120191093
+              },
+              "audited_score": 0.8332933094260545,
+              "controllers": {
+                "left": [
+                  [
+                    1.5707963267948966,
+                    1
+                  ],
+                  [
+                    0.0,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    -2.33878779334833,
+                    1
+                  ],
+                  [
+                    -0.8028048602414631,
+                    1
+                  ]
+                ]
+              },
+              "extra": 2048,
+              "status": "accept",
+              "total": 6144,
+              "total_with_audit": 18432,
+              "training_lower": 0.06452480867123184,
+              "validated_gain": true
+            },
+            "reuse": {
+              "audit": {
+                "estimate": 0.08196561302631322,
+                "lower": 0.0682591412504568,
+                "sampling": 0.013706471775856405,
+                "systematic": 0.0,
+                "unobserved": 9.903271497869231e-18,
+                "upper": 0.09567208480216964
+              },
+              "audited_score": 0.8319656130263132,
+              "controllers": {
+                "left": [
+                  [
+                    0.0,
+                    1
+                  ],
+                  [
+                    1.5707963267948966,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    -2.438040061078389,
+                    1
+                  ],
+                  [
+                    2.438040061078389,
+                    1
+                  ]
+                ]
+              },
+              "extra": 0,
+              "status": "accept",
+              "total": 4096,
+              "total_with_audit": 16384,
+              "training_lower": 0.03653622028979642,
+              "validated_gain": true
+            }
+          },
+          "prior": 4096,
+          "session": "fez-140-141-8dd900"
+        },
+        {
+          "acquisition": null,
+          "device": "ibm_fez",
+          "held": 12288,
+          "offline_status": "accept",
+          "paired": {
+            "fresh": {
+              "estimate": -0.0012942784055082045,
+              "lower": -0.0024595946142100564,
+              "sampling": 0.001165316208701851,
+              "systematic": 0.0,
+              "unobserved": 9.70429465770585e-19,
+              "upper": -0.00012896219680635273
+            },
+            "keep_z": {
+              "estimate": -0.0012959767083795277,
+              "lower": -0.0025028766733512457,
+              "sampling": 0.001206899964971717,
+              "systematic": 0.0,
+              "unobserved": 1.0036938299899549e-18,
+              "upper": -8.907674340780949e-05
+            }
+          },
+          "policies": {
+            "fresh": {
+              "audit": {
+                "estimate": 0.08308374218232895,
+                "lower": 0.06937727040647253,
+                "sampling": 0.013706471775856405,
+                "systematic": 0.0,
+                "unobserved": 1.0676644508977935e-17,
+                "upper": 0.09679021395818536
+              },
+              "audited_score": 0.833083742182329,
+              "controllers": {
+                "left": [
+                  [
+                    0.0,
+                    1
+                  ],
+                  [
+                    1.5707963267948966,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    -2.369757770922984,
+                    1
+                  ],
+                  [
+                    2.369757770922984,
+                    1
+                  ]
+                ]
+              },
+              "extra": 4096,
+              "status": "accept",
+              "total": 8192,
+              "total_with_audit": 20480,
+              "training_lower": 0.0628120515897444,
+              "validated_gain": true
+            },
+            "keep_z": {
+              "audit": {
+                "estimate": 0.08308544048520028,
+                "lower": 0.06937896870934386,
+                "sampling": 0.013706471775856405,
+                "systematic": 0.0,
+                "unobserved": 1.0709908873197305e-17,
+                "upper": 0.0967919122610567
+              },
+              "audited_score": 0.8330854404852003,
+              "controllers": {
+                "left": [
+                  [
+                    0.0,
+                    1
+                  ],
+                  [
+                    1.5707963267948966,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    -2.366721049225609,
+                    1
+                  ],
+                  [
+                    2.366721049225609,
+                    1
+                  ]
+                ]
+              },
+              "extra": 2048,
+              "status": "accept",
+              "total": 6144,
+              "total_with_audit": 18432,
+              "training_lower": 0.06184048317660279,
+              "validated_gain": true
+            },
+            "reuse": {
+              "audit": {
+                "estimate": 0.08178946377682073,
+                "lower": 0.0680829920009643,
+                "sampling": 0.013706471775856405,
+                "systematic": 0.0,
+                "unobserved": 9.70621504320735e-18,
+                "upper": 0.09549593555267714
+              },
+              "audited_score": 0.8317894637768207,
+              "controllers": {
+                "left": [
+                  [
+                    0.0,
+                    1
+                  ],
+                  [
+                    1.5707963267948966,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    -2.454802812599752,
+                    1
+                  ],
+                  [
+                    2.454802812599752,
+                    1
+                  ]
+                ]
+              },
+              "extra": 0,
+              "status": "accept",
+              "total": 4096,
+              "total_with_audit": 16384,
+              "training_lower": 0.03813845536527377,
+              "validated_gain": true
+            }
+          },
+          "prior": 4096,
+          "session": "fez-25-37-8dd900"
+        },
+        {
+          "acquisition": null,
+          "device": "ibm_fez",
+          "held": 12288,
+          "offline_status": "accept",
+          "paired": {
+            "fresh": {
+              "estimate": -0.001644471195674485,
+              "lower": -0.003038964731228294,
+              "sampling": 0.0013944935355538078,
+              "systematic": 0.0,
+              "unobserved": 1.1558733466484398e-18,
+              "upper": -0.0002499776601206762
+            },
+            "keep_z": {
+              "estimate": -0.0016429693851570133,
+              "lower": -0.002965731413225095,
+              "sampling": 0.0013227620280680803,
+              "systematic": 0.0,
+              "unobserved": 1.0990065631786812e-18,
+              "upper": -0.00032020735708893186
+            }
+          },
+          "policies": {
+            "fresh": {
+              "audit": {
+                "estimate": 0.07903943480018549,
+                "lower": 0.06533296302432907,
+                "sampling": 0.013706471775856405,
+                "systematic": 0.0,
+                "unobserved": 1.0824450702943668e-17,
+                "upper": 0.09274590657604191
+              },
+              "audited_score": 0.8290394348001855,
+              "controllers": {
+                "left": [
+                  [
+                    0.0,
+                    1
+                  ],
+                  [
+                    1.5707963267948966,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    -2.356194490192345,
+                    1
+                  ],
+                  [
+                    2.356194490192345,
+                    1
+                  ]
+                ]
+              },
+              "extra": 4096,
+              "status": "accept",
+              "total": 8192,
+              "total_with_audit": 20480,
+              "training_lower": 0.05761962610991972,
+              "validated_gain": true
+            },
+            "keep_z": {
+              "audit": {
+                "estimate": 0.07903793298966799,
+                "lower": 0.06533146121381157,
+                "sampling": 0.013706471775856405,
+                "systematic": 0.0,
+                "unobserved": 1.0767583919473909e-17,
+                "upper": 0.09274440476552441
+              },
+              "audited_score": 0.829037932989668,
+              "controllers": {
+                "left": [
+                  [
+                    0.0,
+                    1
+                  ],
+                  [
+                    1.5707963267948966,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    -2.361434335333129,
+                    1
+                  ],
+                  [
+                    2.361434335333129,
+                    1
+                  ]
+                ]
+              },
+              "extra": 2048,
+              "status": "accept",
+              "total": 6144,
+              "total_with_audit": 18432,
+              "training_lower": 0.0592442595243407,
+              "validated_gain": true
+            },
+            "reuse": {
+              "audit": {
+                "estimate": 0.07739496360451092,
+                "lower": 0.0636884918286545,
+                "sampling": 0.013706471775856405,
+                "systematic": 0.0,
+                "unobserved": 9.668577356295228e-18,
+                "upper": 0.09110143538036734
+              },
+              "audited_score": 0.8273949636045109,
+              "controllers": {
+                "left": [
+                  [
+                    0.0,
+                    1
+                  ],
+                  [
+                    1.5707963267948966,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    -2.4579782090332727,
+                    1
+                  ],
+                  [
+                    2.4579782090332727,
+                    1
+                  ]
+                ]
+              },
+              "extra": 0,
+              "status": "accept",
+              "total": 4096,
+              "total_with_audit": 16384,
+              "training_lower": 0.03351960512676355,
+              "validated_gain": true
+            }
+          },
+          "prior": 4096,
+          "session": "fez-34-35-8dd900"
+        },
+        {
+          "acquisition": {
+            "basis": "XX",
+            "gap": 1.6520013967902258e-09,
+            "guaranteed_width": 0.059855809303751006,
+            "initial_width": 0.09767618694174049,
+            "price": 2048,
+            "realized_width": 0.03865640059935749,
+            "repeat": 0,
+            "status": "better"
+          },
+          "device": "ibm_fez",
+          "held": 12288,
+          "offline_status": "hold",
+          "paired": {
+            "fresh": {
+              "estimate": -6.526919869592664e-05,
+              "lower": -0.0005285437210294139,
+              "sampling": 0.0004632745223334873,
+              "systematic": 0.0,
+              "unobserved": 0.0,
+              "upper": 0.00039800532363756065
+            },
+            "keep_z": {
+              "estimate": -6.282894581856389e-05,
+              "lower": -0.0002181334196592944,
+              "sampling": 0.00015530447384071663,
+              "systematic": 0.0,
+              "unobserved": 1.3877787807814457e-17,
+              "upper": 9.247552802216661e-05
+            }
+          },
+          "policies": {
+            "fresh": {
+              "audit": {
+                "estimate": 0.07166516871368073,
+                "lower": 0.057958696937824294,
+                "sampling": 0.013706471775856405,
+                "systematic": 0.0,
+                "unobserved": 2.7755575615628914e-17,
+                "upper": 0.08537164048953716
+              },
+              "audited_score": 0.8216651687136807,
+              "controllers": {
+                "left": [
+                  [
+                    1.5707963267948966,
+                    1
+                  ],
+                  [
+                    0.0,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    -2.3465189123345875,
+                    1
+                  ],
+                  [
+                    -0.7950737412552056,
+                    1
+                  ]
+                ]
+              },
+              "extra": 4096,
+              "status": "accept",
+              "total": 8192,
+              "total_with_audit": 20480,
+              "training_lower": 0.04574367731503515,
+              "validated_gain": true
+            },
+            "keep_z": {
+              "audit": {
+                "estimate": 0.07166272846080335,
+                "lower": 0.05795625668494693,
+                "sampling": 0.013706471775856405,
+                "systematic": 0.0,
+                "unobserved": 1.3877787807814457e-17,
+                "upper": 0.08536920023665977
+              },
+              "audited_score": 0.8216627284608033,
+              "controllers": {
+                "left": [
+                  [
+                    1.5707963267948966,
+                    1
+                  ],
+                  [
+                    0.0,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    -2.3240484124274565,
+                    1
+                  ],
+                  [
+                    -0.8175442411623367,
+                    1
+                  ]
+                ]
+              },
+              "extra": 2048,
+              "status": "accept",
+              "total": 6144,
+              "total_with_audit": 18432,
+              "training_lower": 0.03943811409850939,
+              "validated_gain": true
+            },
+            "reuse": {
+              "audit": {
+                "estimate": 0.0715998995149848,
+                "lower": 0.05789342773912837,
+                "sampling": 0.013706471775856405,
+                "systematic": 0.0,
+                "unobserved": 2.7755575615628914e-17,
+                "upper": 0.08530637129084123
+              },
+              "audited_score": 0.8215998995149848,
+              "controllers": {
+                "left": [
+                  [
+                    1.5707963267948966,
+                    1
+                  ],
+                  [
+                    0.0,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    -2.3127176113884507,
+                    1
+                  ],
+                  [
+                    -0.8288750422013424,
+                    1
+                  ]
+                ]
+              },
+              "extra": 2048,
+              "status": "accept",
+              "total": 6144,
+              "total_with_audit": 18432,
+              "training_lower": 0.042997344485011135,
+              "validated_gain": true
+            }
+          },
+          "prior": 4096,
+          "session": "fez-37-45-8dd900"
+        },
+        {
+          "acquisition": {
+            "basis": "XX",
+            "gap": 1.6529227014894232e-09,
+            "guaranteed_width": 0.06906930256892704,
+            "initial_width": 0.16930965686534918,
+            "price": 2048,
+            "realized_width": 0.05802699917560303,
+            "repeat": 0,
+            "status": "unresolved"
+          },
+          "device": "ibm_torino",
+          "held": 12288,
+          "offline_status": "hold",
+          "paired": {
+            "fresh": {
+              "estimate": 0.0,
+              "lower": 0.0,
+              "sampling": 0.0,
+              "systematic": 0.0,
+              "unobserved": 0.0,
+              "upper": 0.0
+            },
+            "keep_z": {
+              "estimate": 0.0,
+              "lower": 0.0,
+              "sampling": 0.0,
+              "systematic": 0.0,
+              "unobserved": 0.0,
+              "upper": 0.0
+            }
+          },
+          "policies": {
+            "fresh": {
+              "audit": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "sampling": 0.0,
+                "systematic": 0.0,
+                "unobserved": 0.0,
+                "upper": 0.0
+              },
+              "audited_score": 0.75,
+              "controllers": {
+                "left": [
+                  [
+                    null,
+                    1
+                  ],
+                  [
+                    null,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    null,
+                    1
+                  ],
+                  [
+                    null,
+                    1
+                  ]
+                ]
+              },
+              "extra": 4096,
+              "status": "hold",
+              "total": 8192,
+              "total_with_audit": 20480,
+              "training_lower": -0.03674191054924275,
+              "validated_gain": false
+            },
+            "keep_z": {
+              "audit": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "sampling": 0.0,
+                "systematic": 0.0,
+                "unobserved": 0.0,
+                "upper": 0.0
+              },
+              "audited_score": 0.75,
+              "controllers": {
+                "left": [
+                  [
+                    null,
+                    1
+                  ],
+                  [
+                    null,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    null,
+                    1
+                  ],
+                  [
+                    null,
+                    1
+                  ]
+                ]
+              },
+              "extra": 2048,
+              "status": "hold",
+              "total": 6144,
+              "total_with_audit": 18432,
+              "training_lower": -0.030573794059132353,
+              "validated_gain": false
+            },
+            "reuse": {
+              "audit": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "sampling": 0.0,
+                "systematic": 0.0,
+                "unobserved": 0.0,
+                "upper": 0.0
+              },
+              "audited_score": 0.75,
+              "controllers": {
+                "left": [
+                  [
+                    null,
+                    1
+                  ],
+                  [
+                    null,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    null,
+                    1
+                  ],
+                  [
+                    null,
+                    1
+                  ]
+                ]
+              },
+              "extra": 2048,
+              "status": "hold",
+              "total": 6144,
+              "total_with_audit": 18432,
+              "training_lower": -0.025611814810442973,
+              "validated_gain": false
+            }
+          },
+          "prior": 4096,
+          "session": "torino-0-1-34ba8d"
+        },
+        {
+          "acquisition": {
+            "basis": "XX",
+            "gap": 1.6527239715680153e-09,
+            "guaranteed_width": 0.06708185837009578,
+            "initial_width": 0.15013755647259958,
+            "price": 2048,
+            "realized_width": 0.053707593993293945,
+            "repeat": 0,
+            "status": "unresolved"
+          },
+          "device": "ibm_torino",
+          "held": 12288,
+          "offline_status": "hold",
+          "paired": {
+            "fresh": {
+              "estimate": 0.0,
+              "lower": 0.0,
+              "sampling": 0.0,
+              "systematic": 0.0,
+              "unobserved": 0.0,
+              "upper": 0.0
+            },
+            "keep_z": {
+              "estimate": 0.0,
+              "lower": 0.0,
+              "sampling": 0.0,
+              "systematic": 0.0,
+              "unobserved": 0.0,
+              "upper": 0.0
+            }
+          },
+          "policies": {
+            "fresh": {
+              "audit": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "sampling": 0.0,
+                "systematic": 0.0,
+                "unobserved": 0.0,
+                "upper": 0.0
+              },
+              "audited_score": 0.75,
+              "controllers": {
+                "left": [
+                  [
+                    null,
+                    1
+                  ],
+                  [
+                    null,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    null,
+                    1
+                  ],
+                  [
+                    null,
+                    1
+                  ]
+                ]
+              },
+              "extra": 4096,
+              "status": "hold",
+              "total": 8192,
+              "total_with_audit": 20480,
+              "training_lower": -0.014387896496763697,
+              "validated_gain": false
+            },
+            "keep_z": {
+              "audit": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "sampling": 0.0,
+                "systematic": 0.0,
+                "unobserved": 0.0,
+                "upper": 0.0
+              },
+              "audited_score": 0.75,
+              "controllers": {
+                "left": [
+                  [
+                    null,
+                    1
+                  ],
+                  [
+                    null,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    null,
+                    1
+                  ],
+                  [
+                    null,
+                    1
+                  ]
+                ]
+              },
+              "extra": 2048,
+              "status": "hold",
+              "total": 6144,
+              "total_with_audit": 18432,
+              "training_lower": -0.01147594444648481,
+              "validated_gain": false
+            },
+            "reuse": {
+              "audit": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "sampling": 0.0,
+                "systematic": 0.0,
+                "unobserved": 0.0,
+                "upper": 0.0
+              },
+              "audited_score": 0.75,
+              "controllers": {
+                "left": [
+                  [
+                    null,
+                    1
+                  ],
+                  [
+                    null,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    null,
+                    1
+                  ],
+                  [
+                    null,
+                    1
+                  ]
+                ]
+              },
+              "extra": 2048,
+              "status": "hold",
+              "total": 6144,
+              "total_with_audit": 18432,
+              "training_lower": -0.006776529977635254,
+              "validated_gain": false
+            }
+          },
+          "prior": 4096,
+          "session": "torino-112-124-181797"
+        },
+        {
+          "acquisition": null,
+          "device": "ibm_torino",
+          "held": 12288,
+          "offline_status": "accept",
+          "paired": {
+            "fresh": {
+              "estimate": -0.0025525185346730386,
+              "lower": -0.004447959197105804,
+              "sampling": 0.0018954406624327614,
+              "systematic": 0.0,
+              "unobserved": 4.469447723845284e-18,
+              "upper": -0.0006570778722402727
+            },
+            "keep_z": {
+              "estimate": -0.0025404042791800086,
+              "lower": -0.004476572346822949,
+              "sampling": 0.001936168067642917,
+              "systematic": 0.0,
+              "unobserved": 2.328612789178363e-17,
+              "upper": -0.0006042362115370684
+            }
+          },
+          "policies": {
+            "fresh": {
+              "audit": {
+                "estimate": 0.06877835252517928,
+                "lower": 0.05507188074932286,
+                "sampling": 0.013706471775856405,
+                "systematic": 0.0,
+                "unobserved": 1.3877787807814457e-17,
+                "upper": 0.0824848243010357
+              },
+              "audited_score": 0.8187783525251793,
+              "controllers": {
+                "left": [
+                  [
+                    1.5707963267948966,
+                    1
+                  ],
+                  [
+                    0.0,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    -2.341316168297139,
+                    1
+                  ],
+                  [
+                    -0.8002764852926544,
+                    1
+                  ]
+                ]
+              },
+              "extra": 4096,
+              "status": "accept",
+              "total": 8192,
+              "total_with_audit": 20480,
+              "training_lower": 0.04865680007771361,
+              "validated_gain": true
+            },
+            "keep_z": {
+              "audit": {
+                "estimate": 0.0687662382696862,
+                "lower": 0.05505976649382978,
+                "sampling": 0.013706471775856401,
+                "systematic": 0.0,
+                "unobserved": 1.3877787807814457e-17,
+                "upper": 0.08247271004554262
+              },
+              "audited_score": 0.8187662382696862,
+              "controllers": {
+                "left": [
+                  [
+                    1.5707963267948966,
+                    1
+                  ],
+                  [
+                    0.0,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    -2.3383374852806993,
+                    1
+                  ],
+                  [
+                    -0.803255168309094,
+                    1
+                  ]
+                ]
+              },
+              "extra": 2048,
+              "status": "accept",
+              "total": 6144,
+              "total_with_audit": 18432,
+              "training_lower": 0.047797093664709245,
+              "validated_gain": true
+            },
+            "reuse": {
+              "audit": {
+                "estimate": 0.06622583399050619,
+                "lower": 0.05251936221464978,
+                "sampling": 0.013706471775856405,
+                "systematic": 0.0,
+                "unobserved": 9.408340083969173e-18,
+                "upper": 0.07993230576636261
+              },
+              "audited_score": 0.8162258339905062,
+              "controllers": {
+                "left": [
+                  [
+                    0.0,
+                    1
+                  ],
+                  [
+                    1.5707963267948966,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    -2.4797146028901964,
+                    1
+                  ],
+                  [
+                    2.4797146028901964,
+                    1
+                  ]
+                ]
+              },
+              "extra": 0,
+              "status": "accept",
+              "total": 4096,
+              "total_with_audit": 16384,
+              "training_lower": 0.012132877975965628,
+              "validated_gain": true
+            }
+          },
+          "prior": 4096,
+          "session": "torino-12-13-92689d"
+        },
+        {
+          "acquisition": null,
+          "device": "ibm_torino",
+          "held": 12288,
+          "offline_status": "accept",
+          "paired": {
+            "fresh": {
+              "estimate": -0.0024997145578407563,
+              "lower": -0.0041620773358902385,
+              "sampling": 0.001662362778049481,
+              "systematic": 0.0,
+              "unobserved": 1.3909366605028253e-18,
+              "upper": -0.0008373517797912739
+            },
+            "keep_z": {
+              "estimate": -0.0025004993392411384,
+              "lower": -0.0042138992861793165,
+              "sampling": 0.0017133999469381735,
+              "systematic": 0.0,
+              "unobserved": 4.452360321484544e-18,
+              "upper": -0.0007870993923029604
+            }
+          },
+          "policies": {
+            "fresh": {
+              "audit": {
+                "estimate": 0.07639186718426383,
+                "lower": 0.06268539540840741,
+                "sampling": 0.013706471775856405,
+                "systematic": 0.0,
+                "unobserved": 1.0816364146832738e-17,
+                "upper": 0.09009833896012025
+              },
+              "audited_score": 0.8263918671842638,
+              "controllers": {
+                "left": [
+                  [
+                    0.0,
+                    1
+                  ],
+                  [
+                    1.5707963267948966,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    0.784651378294797,
+                    1
+                  ],
+                  [
+                    -0.784651378294797,
+                    1
+                  ]
+                ]
+              },
+              "extra": 4096,
+              "status": "accept",
+              "total": 8192,
+              "total_with_audit": 20480,
+              "training_lower": 0.05739015195042163,
+              "validated_gain": true
+            },
+            "keep_z": {
+              "audit": {
+                "estimate": 0.07639265196566425,
+                "lower": 0.06268618018980783,
+                "sampling": 0.013706471775856405,
+                "systematic": 0.0,
+                "unobserved": 1.3877787807814457e-17,
+                "upper": 0.09009912374152067
+              },
+              "audited_score": 0.8263926519656642,
+              "controllers": {
+                "left": [
+                  [
+                    1.5707963267948966,
+                    1
+                  ],
+                  [
+                    0.0,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    0.7883820391313785,
+                    1
+                  ],
+                  [
+                    2.3532106144584146,
+                    1
+                  ]
+                ]
+              },
+              "extra": 2048,
+              "status": "accept",
+              "total": 6144,
+              "total_with_audit": 18432,
+              "training_lower": 0.05624806303529706,
+              "validated_gain": true
+            },
+            "reuse": {
+              "audit": {
+                "estimate": 0.07389215262642312,
+                "lower": 0.06018568085056671,
+                "sampling": 0.013706471775856405,
+                "systematic": 0.0,
+                "unobserved": 9.425427486329913e-18,
+                "upper": 0.08759862440227954
+              },
+              "audited_score": 0.8238921526264231,
+              "controllers": {
+                "left": [
+                  [
+                    0.0,
+                    1
+                  ],
+                  [
+                    1.5707963267948966,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    0.6632938651636802,
+                    1
+                  ],
+                  [
+                    -0.6632938651636802,
+                    1
+                  ]
+                ]
+              },
+              "extra": 0,
+              "status": "accept",
+              "total": 4096,
+              "total_with_audit": 16384,
+              "training_lower": 0.02399921822845169,
+              "validated_gain": true
+            }
+          },
+          "prior": 4096,
+          "session": "torino-12-18-181797"
+        },
+        {
+          "acquisition": {
+            "basis": "XX",
+            "gap": 1.652232607673998e-09,
+            "guaranteed_width": 0.0621631398839252,
+            "initial_width": 0.1085201730136845,
+            "price": 2048,
+            "realized_width": 0.043671828197197504,
+            "repeat": 0,
+            "status": "better"
+          },
+          "device": "ibm_torino",
+          "held": 12288,
+          "offline_status": "hold",
+          "paired": {
+            "fresh": {
+              "estimate": -0.00012891865502336324,
+              "lower": -0.000647663638650764,
+              "sampling": 0.000518744983627373,
+              "systematic": 0.0,
+              "unobserved": 2.7755575615628914e-17,
+              "upper": 0.00038982632860403755
+            },
+            "keep_z": {
+              "estimate": -9.575441729247703e-05,
+              "lower": -0.0002799693268854986,
+              "sampling": 0.00018421490959302163,
+              "systematic": 0.0,
+              "unobserved": 0.0,
+              "upper": 8.84604923005446e-05
+            }
+          },
+          "policies": {
+            "fresh": {
+              "audit": {
+                "estimate": 0.054702019057085605,
+                "lower": 0.040995547281229186,
+                "sampling": 0.013706471775856405,
+                "systematic": 0.0,
+                "unobserved": 1.3877787807814457e-17,
+                "upper": 0.06840849083294202
+              },
+              "audited_score": 0.8047020190570856,
+              "controllers": {
+                "left": [
+                  [
+                    1.5707963267948966,
+                    1
+                  ],
+                  [
+                    0.0,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    -2.3546860946410706,
+                    1
+                  ],
+                  [
+                    -0.7869065589487226,
+                    1
+                  ]
+                ]
+              },
+              "extra": 4096,
+              "status": "accept",
+              "total": 8192,
+              "total_with_audit": 20480,
+              "training_lower": 0.03125741250402536,
+              "validated_gain": true
+            },
+            "keep_z": {
+              "audit": {
+                "estimate": 0.054668854819354684,
+                "lower": 0.040962383043498266,
+                "sampling": 0.013706471775856401,
+                "systematic": 0.0,
+                "unobserved": 1.3877787807814457e-17,
+                "upper": 0.0683753265952111
+              },
+              "audited_score": 0.8046688548193547,
+              "controllers": {
+                "left": [
+                  [
+                    1.5707963267948966,
+                    1
+                  ],
+                  [
+                    0.0,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    -2.3302772126279754,
+                    1
+                  ],
+                  [
+                    -0.811315440961818,
+                    1
+                  ]
+                ]
+              },
+              "extra": 2048,
+              "status": "accept",
+              "total": 6144,
+              "total_with_audit": 18432,
+              "training_lower": 0.024656035109792085,
+              "validated_gain": true
+            },
+            "reuse": {
+              "audit": {
+                "estimate": 0.0545731004020622,
+                "lower": 0.040866628626205784,
+                "sampling": 0.013706471775856401,
+                "systematic": 0.0,
+                "unobserved": 1.3877787807814457e-17,
+                "upper": 0.06827957217791862
+              },
+              "audited_score": 0.8045731004020622,
+              "controllers": {
+                "left": [
+                  [
+                    1.5707963267948966,
+                    1
+                  ],
+                  [
+                    0.0,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    -2.31683711665669,
+                    1
+                  ],
+                  [
+                    -0.8247555369331032,
+                    1
+                  ]
+                ]
+              },
+              "extra": 2048,
+              "status": "accept",
+              "total": 6144,
+              "total_with_audit": 18432,
+              "training_lower": 0.028625135815070146,
+              "validated_gain": true
+            }
+          },
+          "prior": 4096,
+          "session": "torino-12-18-92689d"
+        },
+        {
+          "acquisition": {
+            "basis": "XX",
+            "gap": 1.6519173459683678e-09,
+            "guaranteed_width": 0.05901633593153194,
+            "initial_width": 0.09365236366609594,
+            "price": 2048,
+            "realized_width": 0.04039902111082738,
+            "repeat": 0,
+            "status": "better"
+          },
+          "device": "ibm_torino",
+          "held": 12288,
+          "offline_status": "hold",
+          "paired": {
+            "fresh": {
+              "estimate": -1.0230729862670263e-05,
+              "lower": -7.976786358217182e-05,
+              "sampling": 6.953713371950156e-05,
+              "systematic": 0.0,
+              "unobserved": 0.0,
+              "upper": 5.9306403856831296e-05
+            },
+            "keep_z": {
+              "estimate": -9.399297527269094e-06,
+              "lower": -0.0001925512978385699,
+              "sampling": 0.00018315200031129,
+              "systematic": 0.0,
+              "unobserved": 1.0791839333950022e-17,
+              "upper": 0.0001737527027840317
+            }
+          },
+          "policies": {
+            "fresh": {
+              "audit": {
+                "estimate": 0.06683801436572484,
+                "lower": 0.053131542589868436,
+                "sampling": 0.013706471775856405,
+                "systematic": 0.0,
+                "unobserved": 0.0,
+                "upper": 0.08054448614158125
+              },
+              "audited_score": 0.8168380143657248,
+              "controllers": {
+                "left": [
+                  [
+                    1.5707963267948966,
+                    1
+                  ],
+                  [
+                    0.0,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    0.7906791673107167,
+                    1
+                  ],
+                  [
+                    2.3509134862790764,
+                    1
+                  ]
+                ]
+              },
+              "extra": 4096,
+              "status": "accept",
+              "total": 8192,
+              "total_with_audit": 20480,
+              "training_lower": 0.03105110234794306,
+              "validated_gain": true
+            },
+            "keep_z": {
+              "audit": {
+                "estimate": 0.06683718293338947,
+                "lower": 0.05313071115753305,
+                "sampling": 0.013706471775856405,
+                "systematic": 0.0,
+                "unobserved": 1.0791839333950022e-17,
+                "upper": 0.08054365470924589
+              },
+              "audited_score": 0.8168371829333895,
+              "controllers": {
+                "left": [
+                  [
+                    0.0,
+                    1
+                  ],
+                  [
+                    1.5707963267948966,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    0.782389933106942,
+                    1
+                  ],
+                  [
+                    -0.782389933106942,
+                    1
+                  ]
+                ]
+              },
+              "extra": 2048,
+              "status": "accept",
+              "total": 6144,
+              "total_with_audit": 18432,
+              "training_lower": 0.03338518172399224,
+              "validated_gain": true
+            },
+            "reuse": {
+              "audit": {
+                "estimate": 0.06682778363586217,
+                "lower": 0.053121311860005765,
+                "sampling": 0.013706471775856405,
+                "systematic": 0.0,
+                "unobserved": 0.0,
+                "upper": 0.08053425541171857
+              },
+              "audited_score": 0.8168277836358622,
+              "controllers": {
+                "left": [
+                  [
+                    1.5707963267948966,
+                    1
+                  ],
+                  [
+                    0.0,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    0.7957524793512567,
+                    1
+                  ],
+                  [
+                    2.3458401742385364,
+                    1
+                  ]
+                ]
+              },
+              "extra": 2048,
+              "status": "accept",
+              "total": 6144,
+              "total_with_audit": 18432,
+              "training_lower": 0.0372257569114422,
+              "validated_gain": true
+            }
+          },
+          "prior": 4096,
+          "session": "torino-2-3-34ba8d"
+        },
+        {
+          "acquisition": {
+            "basis": "XX",
+            "gap": 1.6519682496940469e-09,
+            "guaranteed_width": 0.05952473438046113,
+            "initial_width": 0.0996868290797967,
+            "price": 2048,
+            "realized_width": 0.04223247136684105,
+            "repeat": 0,
+            "status": "better"
+          },
+          "device": "ibm_torino",
+          "held": 12288,
+          "offline_status": "hold",
+          "paired": {
+            "fresh": {
+              "estimate": -2.3373870559721677e-07,
+              "lower": -0.0001248342408861827,
+              "sampling": 0.0001246005021805608,
+              "systematic": 0.0,
+              "unobserved": 2.4695195005741633e-17,
+              "upper": 0.00012436676347498828
+            },
+            "keep_z": {
+              "estimate": 5.2425623910297165e-05,
+              "lower": -0.0001465947768452927,
+              "sampling": 0.0001990204007555897,
+              "systematic": 0.0,
+              "unobserved": 1.5841135218630237e-19,
+              "upper": 0.00025144602466588707
+            }
+          },
+          "policies": {
+            "fresh": {
+              "audit": {
+                "estimate": 0.053661694966025575,
+                "lower": 0.039955223190169156,
+                "sampling": 0.013706471775856401,
+                "systematic": 0.0,
+                "unobserved": 1.3877787807814457e-17,
+                "upper": 0.067368166741882
+              },
+              "audited_score": 0.8036616949660256,
+              "controllers": {
+                "left": [
+                  [
+                    1.5707963267948966,
+                    1
+                  ],
+                  [
+                    0.0,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    0.7938383358158849,
+                    1
+                  ],
+                  [
+                    2.347754317773908,
+                    1
+                  ]
+                ]
+              },
+              "extra": 4096,
+              "status": "accept",
+              "total": 8192,
+              "total_with_audit": 20480,
+              "training_lower": 0.020984286173987232,
+              "validated_gain": true
+            },
+            "keep_z": {
+              "audit": {
+                "estimate": 0.05360903560340968,
+                "lower": 0.039902563827553264,
+                "sampling": 0.013706471775856405,
+                "systematic": 0.0,
+                "unobserved": 1.0658995845740876e-17,
+                "upper": 0.0673155073792661
+              },
+              "audited_score": 0.8036090356034097,
+              "controllers": {
+                "left": [
+                  [
+                    0.0,
+                    1
+                  ],
+                  [
+                    1.5707963267948966,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    0.7702273668028388,
+                    1
+                  ],
+                  [
+                    -0.7702273668028388,
+                    1
+                  ]
+                ]
+              },
+              "extra": 2048,
+              "status": "accept",
+              "total": 6144,
+              "total_with_audit": 18432,
+              "training_lower": 0.02750348702831945,
+              "validated_gain": true
+            },
+            "reuse": {
+              "audit": {
+                "estimate": 0.05366146122731996,
+                "lower": 0.03995498945146354,
+                "sampling": 0.013706471775856405,
+                "systematic": 0.0,
+                "unobserved": 1.0817407197927178e-17,
+                "upper": 0.06736793300317638
+              },
+              "audited_score": 0.80366146122732,
+              "controllers": {
+                "left": [
+                  [
+                    0.0,
+                    1
+                  ],
+                  [
+                    1.5707963267948966,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    0.7847476716930403,
+                    1
+                  ],
+                  [
+                    -0.7847476716930403,
+                    1
+                  ]
+                ]
+              },
+              "extra": 2048,
+              "status": "accept",
+              "total": 6144,
+              "total_with_audit": 18432,
+              "training_lower": 0.0314982908358008,
+              "validated_gain": true
+            }
+          },
+          "prior": 4096,
+          "session": "torino-23-24-181797"
+        },
+        {
+          "acquisition": null,
+          "device": "ibm_torino",
+          "held": 12288,
+          "offline_status": "accept",
+          "paired": {
+            "fresh": {
+              "estimate": -0.002392968586357073,
+              "lower": -0.003993815656833327,
+              "sampling": 0.0016008470704762523,
+              "systematic": 0.0,
+              "unobserved": 1.3774584611920094e-18,
+              "upper": -0.0007921215158808192
+            },
+            "keep_z": {
+              "estimate": -0.0022438587018439662,
+              "lower": -0.0035096139322464606,
+              "sampling": 0.001265755230402493,
+              "systematic": 0.0,
+              "unobserved": 1.1000766200979845e-18,
+              "upper": -0.0009781034714414721
+            }
+          },
+          "policies": {
+            "fresh": {
+              "audit": {
+                "estimate": 0.062008774533742206,
+                "lower": 0.04830230275788579,
+                "sampling": 0.013706471775856405,
+                "systematic": 0.0,
+                "unobserved": 1.0431345352852587e-17,
+                "upper": 0.07571524630959862
+              },
+              "audited_score": 0.8120087745337422,
+              "controllers": {
+                "left": [
+                  [
+                    0.0,
+                    1
+                  ],
+                  [
+                    1.5707963267948966,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    -2.39188176637307,
+                    1
+                  ],
+                  [
+                    2.39188176637307,
+                    1
+                  ]
+                ]
+              },
+              "extra": 4096,
+              "status": "accept",
+              "total": 8192,
+              "total_with_audit": 20480,
+              "training_lower": 0.027096217366170017,
+              "validated_gain": true
+            },
+            "keep_z": {
+              "audit": {
+                "estimate": 0.061859664649229096,
+                "lower": 0.04815319287337268,
+                "sampling": 0.013706471775856405,
+                "systematic": 0.0,
+                "unobserved": 1.0153963511758562e-17,
+                "upper": 0.07556613642508551
+              },
+              "audited_score": 0.8118596646492291,
+              "controllers": {
+                "left": [
+                  [
+                    0.0,
+                    1
+                  ],
+                  [
+                    1.5707963267948966,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    -2.416363115958682,
+                    1
+                  ],
+                  [
+                    2.416363115958682,
+                    1
+                  ]
+                ]
+              },
+              "extra": 2048,
+              "status": "accept",
+              "total": 6144,
+              "total_with_audit": 18432,
+              "training_lower": 0.0346658138306597,
+              "validated_gain": true
+            },
+            "reuse": {
+              "audit": {
+                "estimate": 0.059615805947385136,
+                "lower": 0.045909334171528725,
+                "sampling": 0.013706471775856405,
+                "systematic": 0.0,
+                "unobserved": 9.053886891660578e-18,
+                "upper": 0.07332227772324156
+              },
+              "audited_score": 0.8096158059473851,
+              "controllers": {
+                "left": [
+                  [
+                    0.0,
+                    1
+                  ],
+                  [
+                    1.5707963267948966,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    -2.508743230195152,
+                    1
+                  ],
+                  [
+                    2.508743230195152,
+                    1
+                  ]
+                ]
+              },
+              "extra": 0,
+              "status": "accept",
+              "total": 4096,
+              "total_with_audit": 16384,
+              "training_lower": 0.014190524719651931,
+              "validated_gain": true
+            }
+          },
+          "prior": 4096,
+          "session": "torino-39-40-92689d"
+        },
+        {
+          "acquisition": null,
+          "device": "ibm_torino",
+          "held": 12288,
+          "offline_status": "accept",
+          "paired": {
+            "fresh": {
+              "estimate": -0.0019128434507524328,
+              "lower": -0.0033099719020261613,
+              "sampling": 0.0013971284512737272,
+              "systematic": 0.0,
+              "unobserved": 1.1674486227791455e-18,
+              "upper": -0.0005157149994787045
+            },
+            "keep_z": {
+              "estimate": -0.0018997057823995044,
+              "lower": -0.003235600213224247,
+              "sampling": 0.0013358944308247413,
+              "systematic": 0.0,
+              "unobserved": 1.1184923533267256e-18,
+              "upper": -0.0005638113515747619
+            }
+          },
+          "policies": {
+            "fresh": {
+              "audit": {
+                "estimate": 0.07488944546801135,
+                "lower": 0.06118297369215493,
+                "sampling": 0.013706471775856405,
+                "systematic": 0.0,
+                "unobserved": 1.0727369905302104e-17,
+                "upper": 0.08859591724386777
+              },
+              "audited_score": 0.8248894454680114,
+              "controllers": {
+                "left": [
+                  [
+                    0.0,
+                    1
+                  ],
+                  [
+                    1.5707963267948966,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    0.7764692491289944,
+                    1
+                  ],
+                  [
+                    -0.7764692491289944,
+                    1
+                  ]
+                ]
+              },
+              "extra": 4096,
+              "status": "accept",
+              "total": 8192,
+              "total_with_audit": 20480,
+              "training_lower": 0.05174200148184238,
+              "validated_gain": true
+            },
+            "keep_z": {
+              "audit": {
+                "estimate": 0.07487630779965843,
+                "lower": 0.06116983602380201,
+                "sampling": 0.013706471775856405,
+                "systematic": 0.0,
+                "unobserved": 1.0678413635849685e-17,
+                "upper": 0.08858277957551484
+              },
+              "audited_score": 0.8248763077996584,
+              "controllers": {
+                "left": [
+                  [
+                    0.0,
+                    1
+                  ],
+                  [
+                    1.5707963267948966,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    0.771996160961425,
+                    1
+                  ],
+                  [
+                    -0.771996160961425,
+                    1
+                  ]
+                ]
+              },
+              "extra": 2048,
+              "status": "accept",
+              "total": 6144,
+              "total_with_audit": 18432,
+              "training_lower": 0.0531253628970787,
+              "validated_gain": true
+            },
+            "reuse": {
+              "audit": {
+                "estimate": 0.07297660201725892,
+                "lower": 0.0592701302414025,
+                "sampling": 0.013706471775856405,
+                "systematic": 0.0,
+                "unobserved": 9.559921282522959e-18,
+                "upper": 0.08668307379311534
+              },
+              "audited_score": 0.8229766020172589,
+              "controllers": {
+                "left": [
+                  [
+                    0.0,
+                    1
+                  ],
+                  [
+                    1.5707963267948966,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    0.6744930417971151,
+                    1
+                  ],
+                  [
+                    -0.6744930417971151,
+                    1
+                  ]
+                ]
+              },
+              "extra": 0,
+              "status": "accept",
+              "total": 4096,
+              "total_with_audit": 16384,
+              "training_lower": 0.028090510028777438,
+              "validated_gain": true
+            }
+          },
+          "prior": 4096,
+          "session": "torino-80-92-181797"
+        },
+        {
+          "acquisition": null,
+          "device": "ibm_torino",
+          "held": 12288,
+          "offline_status": "accept",
+          "paired": {
+            "fresh": {
+              "estimate": -0.002112272613520663,
+              "lower": -0.003877497007180662,
+              "sampling": 0.0017652243936599943,
+              "systematic": 0.0,
+              "unobserved": 4.3187999444410015e-18,
+              "upper": -0.0003470482198606646
+            },
+            "keep_z": {
+              "estimate": -0.002115481826262573,
+              "lower": -0.0035239002907282266,
+              "sampling": 0.0014084184644656526,
+              "systematic": 0.0,
+              "unobserved": 1.1765336351423606e-18,
+              "upper": -0.0007070633617969192
+            }
+          },
+          "policies": {
+            "fresh": {
+              "audit": {
+                "estimate": 0.0715904487725802,
+                "lower": 0.05788397699672378,
+                "sampling": 0.013706471775856405,
+                "systematic": 0.0,
+                "unobserved": 1.3877787807814457e-17,
+                "upper": 0.08529692054843661
+              },
+              "audited_score": 0.8215904487725803,
+              "controllers": {
+                "left": [
+                  [
+                    1.5707963267948966,
+                    1
+                  ],
+                  [
+                    0.0,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    -2.338300852231242,
+                    1
+                  ],
+                  [
+                    -0.8032918013585514,
+                    1
+                  ]
+                ]
+              },
+              "extra": 4096,
+              "status": "accept",
+              "total": 8192,
+              "total_with_audit": 20480,
+              "training_lower": 0.04251713877855745,
+              "validated_gain": true
+            },
+            "keep_z": {
+              "audit": {
+                "estimate": 0.07159365798532213,
+                "lower": 0.057887186209465716,
+                "sampling": 0.013706471775856405,
+                "systematic": 0.0,
+                "unobserved": 1.0735521498515816e-17,
+                "upper": 0.08530012976117855
+              },
+              "audited_score": 0.8215936579853221,
+              "controllers": {
+                "left": [
+                  [
+                    0.0,
+                    1
+                  ],
+                  [
+                    1.5707963267948966,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    -2.364376693339095,
+                    1
+                  ],
+                  [
+                    2.364376693339095,
+                    1
+                  ]
+                ]
+              },
+              "extra": 2048,
+              "status": "accept",
+              "total": 6144,
+              "total_with_audit": 18432,
+              "training_lower": 0.05017030769893882,
+              "validated_gain": true
+            },
+            "reuse": {
+              "audit": {
+                "estimate": 0.0694781761590596,
+                "lower": 0.05577170438320319,
+                "sampling": 0.013706471775856401,
+                "systematic": 0.0,
+                "unobserved": 9.558987863373455e-18,
+                "upper": 0.083184647934916
+              },
+              "audited_score": 0.8194781761590596,
+              "controllers": {
+                "left": [
+                  [
+                    0.0,
+                    1
+                  ],
+                  [
+                    1.5707963267948966,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    -2.4671776807005097,
+                    1
+                  ],
+                  [
+                    2.4671776807005097,
+                    1
+                  ]
+                ]
+              },
+              "extra": 0,
+              "status": "accept",
+              "total": 4096,
+              "total_with_audit": 16384,
+              "training_lower": 0.02395926873585824,
+              "validated_gain": true
+            }
+          },
+          "prior": 4096,
+          "session": "torino-80-92-92689d"
+        },
+        {
+          "acquisition": {
+            "basis": "XX",
+            "gap": 1.6530831425942694e-09,
+            "guaranteed_width": 0.07067389894696398,
+            "initial_width": 0.1826661001017201,
+            "price": 2048,
+            "realized_width": 0.05784946094364135,
+            "repeat": 0,
+            "status": "unresolved"
+          },
+          "device": "ibm_torino",
+          "held": 12288,
+          "offline_status": "hold",
+          "paired": {
+            "fresh": {
+              "estimate": 0.0,
+              "lower": 0.0,
+              "sampling": 0.0,
+              "systematic": 0.0,
+              "unobserved": 0.0,
+              "upper": 0.0
+            },
+            "keep_z": {
+              "estimate": 0.0,
+              "lower": 0.0,
+              "sampling": 0.0,
+              "systematic": 0.0,
+              "unobserved": 0.0,
+              "upper": 0.0
+            }
+          },
+          "policies": {
+            "fresh": {
+              "audit": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "sampling": 0.0,
+                "systematic": 0.0,
+                "unobserved": 0.0,
+                "upper": 0.0
+              },
+              "audited_score": 0.75,
+              "controllers": {
+                "left": [
+                  [
+                    null,
+                    1
+                  ],
+                  [
+                    null,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    null,
+                    1
+                  ],
+                  [
+                    null,
+                    1
+                  ]
+                ]
+              },
+              "extra": 4096,
+              "status": "hold",
+              "total": 8192,
+              "total_with_audit": 20480,
+              "training_lower": -0.03037867372423328,
+              "validated_gain": false
+            },
+            "keep_z": {
+              "audit": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "sampling": 0.0,
+                "systematic": 0.0,
+                "unobserved": 0.0,
+                "upper": 0.0
+              },
+              "audited_score": 0.75,
+              "controllers": {
+                "left": [
+                  [
+                    null,
+                    1
+                  ],
+                  [
+                    null,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    null,
+                    1
+                  ],
+                  [
+                    null,
+                    1
+                  ]
+                ]
+              },
+              "extra": 2048,
+              "status": "hold",
+              "total": 6144,
+              "total_with_audit": 18432,
+              "training_lower": -0.027700182234656923,
+              "validated_gain": false
+            },
+            "reuse": {
+              "audit": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "sampling": 0.0,
+                "systematic": 0.0,
+                "unobserved": 0.0,
+                "upper": 0.0
+              },
+              "audited_score": 0.75,
+              "controllers": {
+                "left": [
+                  [
+                    null,
+                    1
+                  ],
+                  [
+                    null,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    null,
+                    1
+                  ],
+                  [
+                    null,
+                    1
+                  ]
+                ]
+              },
+              "extra": 2048,
+              "status": "hold",
+              "total": 6144,
+              "total_with_audit": 18432,
+              "training_lower": -0.02268378555349393,
+              "validated_gain": false
+            }
+          },
+          "prior": 4096,
+          "session": "torino-87-88-181797"
+        },
+        {
+          "acquisition": {
+            "basis": "XX",
+            "gap": 1.6531920971063485e-09,
+            "guaranteed_width": 0.07176264961339641,
+            "initial_width": 0.19188325838360554,
+            "price": 2048,
+            "realized_width": 0.058170859588884516,
+            "repeat": 0,
+            "status": "unresolved"
+          },
+          "device": "ibm_torino",
+          "held": 12288,
+          "offline_status": "hold",
+          "paired": {
+            "fresh": {
+              "estimate": 0.0,
+              "lower": 0.0,
+              "sampling": 0.0,
+              "systematic": 0.0,
+              "unobserved": 0.0,
+              "upper": 0.0
+            },
+            "keep_z": {
+              "estimate": 0.0,
+              "lower": 0.0,
+              "sampling": 0.0,
+              "systematic": 0.0,
+              "unobserved": 0.0,
+              "upper": 0.0
+            }
+          },
+          "policies": {
+            "fresh": {
+              "audit": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "sampling": 0.0,
+                "systematic": 0.0,
+                "unobserved": 0.0,
+                "upper": 0.0
+              },
+              "audited_score": 0.75,
+              "controllers": {
+                "left": [
+                  [
+                    null,
+                    1
+                  ],
+                  [
+                    null,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    null,
+                    1
+                  ],
+                  [
+                    null,
+                    1
+                  ]
+                ]
+              },
+              "extra": 4096,
+              "status": "hold",
+              "total": 8192,
+              "total_with_audit": 20480,
+              "training_lower": -0.031438839874699614,
+              "validated_gain": false
+            },
+            "keep_z": {
+              "audit": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "sampling": 0.0,
+                "systematic": 0.0,
+                "unobserved": 0.0,
+                "upper": 0.0
+              },
+              "audited_score": 0.75,
+              "controllers": {
+                "left": [
+                  [
+                    null,
+                    1
+                  ],
+                  [
+                    null,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    null,
+                    1
+                  ],
+                  [
+                    null,
+                    1
+                  ]
+                ]
+              },
+              "extra": 2048,
+              "status": "hold",
+              "total": 6144,
+              "total_with_audit": 18432,
+              "training_lower": -0.028231464694017105,
+              "validated_gain": false
+            },
+            "reuse": {
+              "audit": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "sampling": 0.0,
+                "systematic": 0.0,
+                "unobserved": 0.0,
+                "upper": 0.0
+              },
+              "audited_score": 0.75,
+              "controllers": {
+                "left": [
+                  [
+                    null,
+                    1
+                  ],
+                  [
+                    null,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    null,
+                    1
+                  ],
+                  [
+                    null,
+                    1
+                  ]
+                ]
+              },
+              "extra": 2048,
+              "status": "hold",
+              "total": 6144,
+              "total_with_audit": 18432,
+              "training_lower": -0.02317934402615926,
+              "validated_gain": false
+            }
+          },
+          "prior": 4096,
+          "session": "torino-87-88-92689d"
+        }
+      ],
+      "summary": {
+        "batches": 8,
+        "offline_accepted": 8,
+        "paired": {
+          "fresh": {
+            "largest_upper": 0.00039800532363756065,
+            "mean": -0.000996480168605149,
+            "within_one_percentage_point": 16,
+            "worst_lower": -0.004447959197105804
+          },
+          "keep_z": {
+            "largest_upper": 0.00025144602466588707,
+            "mean": -0.000980134341183311,
+            "within_one_percentage_point": 16,
+            "worst_lower": -0.004476572346822949
+          }
+        },
+        "results": {
+          "fresh": {
+            "acquired": 65536,
+            "approved": 12,
+            "mean_projection": 0.8028715336641369,
+            "total": 131072,
+            "total_with_audit": 327680,
+            "validated": 12
+          },
+          "keep_z": {
+            "acquired": 32768,
+            "approved": 12,
+            "mean_projection": 0.802855187836715,
+            "total": 98304,
+            "total_with_audit": 294912,
+            "validated": 12
+          },
+          "reuse": {
+            "acquired": 16384,
+            "approved": 12,
+            "mean_projection": 0.8018750534955317,
+            "total": 81920,
+            "total_with_audit": 278528,
+            "validated": 12
+          }
+        },
+        "sources": 16
+      }
+    },
+    {
+      "bias": 0.02,
+      "rows": [
+        {
+          "acquisition": null,
+          "device": "ibm_fez",
+          "held": 12288,
+          "offline_status": "accept",
+          "paired": {
+            "fresh": {
+              "estimate": -0.0018457145335512952,
+              "lower": -0.004228589053162557,
+              "sampling": 0.001572363814830854,
+              "systematic": 0.00081051070478039,
+              "unobserved": 1.8039066800495494e-17,
+              "upper": 0.0005371599860599669
+            },
+            "keep_z": {
+              "estimate": -0.0018432949807634588,
+              "lower": -0.0042420576393810685,
+              "sampling": 0.0015828394836127641,
+              "systematic": 0.0008159231750048412,
+              "unobserved": 4.161278992681037e-18,
+              "upper": 0.0005554676778541509
+            }
+          },
+          "policies": {
+            "fresh": {
+              "audit": {
+                "estimate": 0.08329443939027736,
+                "lower": 0.06251792653725041,
+                "sampling": 0.013706471775856401,
+                "systematic": 0.007070041077170515,
+                "unobserved": 2.7755575615628914e-17,
+                "upper": 0.10407095224330432
+              },
+              "audited_score": 0.8332944393902774,
+              "controllers": {
+                "left": [
+                  [
+                    1.5707963267948966,
+                    1
+                  ],
+                  [
+                    0.0,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    -2.33915302739478,
+                    1
+                  ],
+                  [
+                    -0.8024396261950135,
+                    1
+                  ]
+                ]
+              },
+              "extra": 4096,
+              "status": "accept",
+              "total": 8192,
+              "total_with_audit": 20480,
+              "training_lower": 0.0576822315891663,
+              "validated_gain": true
+            },
+            "keep_z": {
+              "audit": {
+                "estimate": 0.08329201983748946,
+                "lower": 0.06251560130218989,
+                "sampling": 0.013706471775856405,
+                "systematic": 0.0070699467594431496,
+                "unobserved": 1.3877787807814457e-17,
+                "upper": 0.10406843837278903
+              },
+              "audited_score": 0.8332920198374895,
+              "controllers": {
+                "left": [
+                  [
+                    1.5707963267948966,
+                    1
+                  ],
+                  [
+                    0.0,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    -2.3383874722864375,
+                    1
+                  ],
+                  [
+                    -0.8032051813033557,
+                    1
+                  ]
+                ]
+              },
+              "extra": 2048,
+              "status": "accept",
+              "total": 6144,
+              "total_with_audit": 18432,
+              "training_lower": 0.057454836710570945,
+              "validated_gain": true
+            },
+            "reuse": {
+              "audit": {
+                "estimate": 0.08144872485672605,
+                "lower": 0.06070493263723899,
+                "sampling": 0.013706471775856405,
+                "systematic": 0.007037320443630652,
+                "unobserved": 9.71650881513342e-18,
+                "upper": 0.10219251707621312
+              },
+              "audited_score": 0.831448724856726,
+              "controllers": {
+                "left": [
+                  [
+                    0.0,
+                    1
+                  ],
+                  [
+                    1.5707963267948966,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    -2.453932913619485,
+                    1
+                  ],
+                  [
+                    2.453932913619485,
+                    1
+                  ]
+                ]
+              },
+              "extra": 0,
+              "status": "accept",
+              "total": 4096,
+              "total_with_audit": 16384,
+              "training_lower": 0.026289060984448387,
+              "validated_gain": true
+            }
+          },
+          "prior": 4096,
+          "session": "fez-140-141-8dd900"
+        },
+        {
+          "acquisition": null,
+          "device": "ibm_fez",
+          "held": 12288,
+          "offline_status": "accept",
+          "paired": {
+            "fresh": {
+              "estimate": -0.0018204429383210062,
+              "lower": -0.003919628862198682,
+              "sampling": 0.0013857645007193688,
+              "systematic": 0.0007134214231583053,
+              "unobserved": 1.162595765161488e-18,
+              "upper": 0.00027874298555666905
+            },
+            "keep_z": {
+              "estimate": -0.0018224686866166254,
+              "lower": -0.003986134977416024,
+              "sampling": 0.0014282827434853895,
+              "systematic": 0.0007353835473140081,
+              "unobserved": 1.1966299189646744e-18,
+              "upper": 0.00034119760418277337
+            }
+          },
+          "policies": {
+            "fresh": {
+              "audit": {
+                "estimate": 0.08308339173135487,
+                "lower": 0.06230653297023417,
+                "sampling": 0.013706471775856405,
+                "systematic": 0.007070386985264291,
+                "unobserved": 1.0673202872863853e-17,
+                "upper": 0.10386025049247558
+              },
+              "audited_score": 0.8330833917313549,
+              "controllers": {
+                "left": [
+                  [
+                    0.0,
+                    1
+                  ],
+                  [
+                    1.5707963267948966,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    -2.3700714470939466,
+                    1
+                  ],
+                  [
+                    2.3700714470939466,
+                    1
+                  ]
+                ]
+              },
+              "extra": 4096,
+              "status": "accept",
+              "total": 8192,
+              "total_with_audit": 20480,
+              "training_lower": 0.05574164921526531,
+              "validated_gain": true
+            },
+            "keep_z": {
+              "audit": {
+                "estimate": 0.08308541747965048,
+                "lower": 0.06230828804620775,
+                "sampling": 0.013706471775856401,
+                "systematic": 0.0070706576575863215,
+                "unobserved": 1.0707237026667039e-17,
+                "upper": 0.10386254691309321
+              },
+              "audited_score": 0.8330854174796505,
+              "controllers": {
+                "left": [
+                  [
+                    0.0,
+                    1
+                  ],
+                  [
+                    1.5707963267948966,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    -2.3669652965863257,
+                    1
+                  ],
+                  [
+                    2.3669652965863257,
+                    1
+                  ]
+                ]
+              },
+              "extra": 2048,
+              "status": "accept",
+              "total": 6144,
+              "total_with_audit": 18432,
+              "training_lower": 0.05476981621921467,
+              "validated_gain": true
+            },
+            "reuse": {
+              "audit": {
+                "estimate": 0.08126294879303386,
+                "lower": 0.060532133797229395,
+                "sampling": 0.013706471775856405,
+                "systematic": 0.0070243432199480526,
+                "unobserved": 9.510607107702365e-18,
+                "upper": 0.10199376378883833
+              },
+              "audited_score": 0.8312629487930339,
+              "controllers": {
+                "left": [
+                  [
+                    0.0,
+                    1
+                  ],
+                  [
+                    1.5707963267948966,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    -2.4712174905079927,
+                    1
+                  ],
+                  [
+                    2.4712174905079927,
+                    1
+                  ]
+                ]
+              },
+              "extra": 0,
+              "status": "accept",
+              "total": 4096,
+              "total_with_audit": 16384,
+              "training_lower": 0.027968823145427757,
+              "validated_gain": true
+            }
+          },
+          "prior": 4096,
+          "session": "fez-25-37-8dd900"
+        },
+        {
+          "acquisition": null,
+          "device": "ibm_fez",
+          "held": 12288,
+          "offline_status": "accept",
+          "paired": {
+            "fresh": {
+              "estimate": -0.0022430687284967082,
+              "lower": -0.004704227463858591,
+              "sampling": 0.0016245422983462295,
+              "systematic": 0.0008366164370156521,
+              "unobserved": 1.3567298279786651e-18,
+              "upper": 0.00021809000686517487
+            },
+            "keep_z": {
+              "estimate": -0.002241423586659356,
+              "lower": -0.0045912869659286565,
+              "sampling": 0.00155116516075189,
+              "systematic": 0.0007986982185174096,
+              "unobserved": 1.298528662708417e-18,
+              "upper": 0.00010843979260994523
+            }
+          },
+          "policies": {
+            "fresh": {
+              "audit": {
+                "estimate": 0.07903943480018549,
+                "lower": 0.0582618952124636,
+                "sampling": 0.013706471775856405,
+                "systematic": 0.0070710678118654745,
+                "unobserved": 1.0824450702943668e-17,
+                "upper": 0.09981697438790738
+              },
+              "audited_score": 0.8290394348001855,
+              "controllers": {
+                "left": [
+                  [
+                    0.0,
+                    1
+                  ],
+                  [
+                    1.5707963267948966,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    -2.356194490192345,
+                    1
+                  ],
+                  [
+                    2.356194490192345,
+                    1
+                  ]
+                ]
+              },
+              "extra": 4096,
+              "status": "accept",
+              "total": 8192,
+              "total_with_audit": 20480,
+              "training_lower": 0.050548558298054325,
+              "validated_gain": true
+            },
+            "keep_z": {
+              "audit": {
+                "estimate": 0.07903778965834807,
+                "lower": 0.05826035173855447,
+                "sampling": 0.013706471775856405,
+                "systematic": 0.0070709661439371865,
+                "unobserved": 1.076624953767342e-17,
+                "upper": 0.09981522757814167
+              },
+              "audited_score": 0.8290377896583481,
+              "controllers": {
+                "left": [
+                  [
+                    0.0,
+                    1
+                  ],
+                  [
+                    1.5707963267948966,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    -2.3615569617790615,
+                    1
+                  ],
+                  [
+                    2.3615569617790615,
+                    1
+                  ]
+                ]
+              },
+              "extra": 2048,
+              "status": "accept",
+              "total": 6144,
+              "total_with_audit": 18432,
+              "training_lower": 0.05217329105574037,
+              "validated_gain": true
+            },
+            "reuse": {
+              "audit": {
+                "estimate": 0.07679636607168872,
+                "lower": 0.05606849322928474,
+                "sampling": 0.013706471775856401,
+                "systematic": 0.007021401066547562,
+                "unobserved": 9.467720874965002e-18,
+                "upper": 0.09752423891409269
+              },
+              "audited_score": 0.8267963660716887,
+              "controllers": {
+                "left": [
+                  [
+                    0.0,
+                    1
+                  ],
+                  [
+                    1.5707963267948966,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    -2.4747877154425586,
+                    1
+                  ],
+                  [
+                    2.4747877154425586,
+                    1
+                  ]
+                ]
+              },
+              "extra": 0,
+              "status": "accept",
+              "total": 4096,
+              "total_with_audit": 16384,
+              "training_lower": 0.023365706989760038,
+              "validated_gain": true
+            }
+          },
+          "prior": 4096,
+          "session": "fez-34-35-8dd900"
+        },
+        {
+          "acquisition": {
+            "basis": "XX",
+            "gap": 1.6534155988789934e-09,
+            "guaranteed_width": 0.07399794492748198,
+            "initial_width": 0.11180934147349064,
+            "price": 2048,
+            "realized_width": 0.05279853622308861,
+            "repeat": 0,
+            "status": "better"
+          },
+          "device": "ibm_fez",
+          "held": 12288,
+          "offline_status": "hold",
+          "paired": {
+            "fresh": {
+              "estimate": -7.419516122678105e-05,
+              "lower": -0.0007937844307632105,
+              "sampling": 0.00047475663162224876,
+              "systematic": 0.00024483263791416686,
+              "unobserved": 1.3877787807814457e-17,
+              "upper": 0.0006453941083096484
+            },
+            "keep_z": {
+              "estimate": -6.783271151926027e-05,
+              "lower": -0.0003088055425060112,
+              "sampling": 0.00015900493771661803,
+              "systematic": 8.196789327007737e-05,
+              "unobserved": 5.551115123125783e-17,
+              "upper": 0.00017314011946749065
+            }
+          },
+          "policies": {
+            "fresh": {
+              "audit": {
+                "estimate": 0.07166599048705669,
+                "lower": 0.05088879829513604,
+                "sampling": 0.013706471775856405,
+                "systematic": 0.007070720416064216,
+                "unobserved": 2.7755575615628914e-17,
+                "upper": 0.09244318267897733
+              },
+              "audited_score": 0.8216659904870567,
+              "controllers": {
+                "left": [
+                  [
+                    1.5707963267948966,
+                    1
+                  ],
+                  [
+                    0.0,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    -2.3462819135697,
+                    1
+                  ],
+                  [
+                    -0.795310740020093,
+                    1
+                  ]
+                ]
+              },
+              "extra": 4096,
+              "status": "accept",
+              "total": 8192,
+              "total_with_audit": 20480,
+              "training_lower": 0.0386729485939426,
+              "validated_gain": true
+            },
+            "keep_z": {
+              "audit": {
+                "estimate": 0.07165962803734915,
+                "lower": 0.05088592685696081,
+                "sampling": 0.013706471775856405,
+                "systematic": 0.007067229404531897,
+                "unobserved": 4.163336342344337e-17,
+                "upper": 0.0924333292177375
+              },
+              "audited_score": 0.8216596280373492,
+              "controllers": {
+                "left": [
+                  [
+                    1.5707963267948966,
+                    1
+                  ],
+                  [
+                    0.0,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    -2.3232435603343773,
+                    1
+                  ],
+                  [
+                    -0.8183490932554158,
+                    1
+                  ]
+                ]
+              },
+              "extra": 2048,
+              "status": "accept",
+              "total": 6144,
+              "total_with_audit": 18432,
+              "training_lower": 0.032370790952731154,
+              "validated_gain": true
+            },
+            "reuse": {
+              "audit": {
+                "estimate": 0.07159179532582993,
+                "lower": 0.05082127210058879,
+                "sampling": 0.013706471775856405,
+                "systematic": 0.007064051449384726,
+                "unobserved": 1.3877787807814457e-17,
+                "upper": 0.09236231855107108
+              },
+              "audited_score": 0.8215917953258299,
+              "controllers": {
+                "left": [
+                  [
+                    1.5707963267948966,
+                    1
+                  ],
+                  [
+                    0.0,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    -2.311642775542443,
+                    1
+                  ],
+                  [
+                    -0.8299498780473502,
+                    1
+                  ]
+                ]
+              },
+              "extra": 2048,
+              "status": "accept",
+              "total": 6144,
+              "total_with_audit": 18432,
+              "training_lower": 0.035933123789819,
+              "validated_gain": true
+            }
+          },
+          "prior": 4096,
+          "session": "fez-37-45-8dd900"
+        },
+        {
+          "acquisition": {
+            "basis": "XX",
+            "gap": 1.6543368758226151e-09,
+            "guaranteed_width": 0.08321143819265799,
+            "initial_width": 0.18345177902687534,
+            "price": 2048,
+            "realized_width": 0.0721691347993339,
+            "repeat": 0,
+            "status": "unresolved"
+          },
+          "device": "ibm_torino",
+          "held": 12288,
+          "offline_status": "hold",
+          "paired": {
+            "fresh": {
+              "estimate": 0.0,
+              "lower": 0.0,
+              "sampling": 0.0,
+              "systematic": 0.0,
+              "unobserved": 0.0,
+              "upper": 0.0
+            },
+            "keep_z": {
+              "estimate": 0.0,
+              "lower": 0.0,
+              "sampling": 0.0,
+              "systematic": 0.0,
+              "unobserved": 0.0,
+              "upper": 0.0
+            }
+          },
+          "policies": {
+            "fresh": {
+              "audit": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "sampling": 0.0,
+                "systematic": 0.0,
+                "unobserved": 0.0,
+                "upper": 0.0
+              },
+              "audited_score": 0.75,
+              "controllers": {
+                "left": [
+                  [
+                    null,
+                    1
+                  ],
+                  [
+                    null,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    null,
+                    1
+                  ],
+                  [
+                    null,
+                    1
+                  ]
+                ]
+              },
+              "extra": 4096,
+              "status": "hold",
+              "total": 8192,
+              "total_with_audit": 20480,
+              "training_lower": -0.04381123685584218,
+              "validated_gain": false
+            },
+            "keep_z": {
+              "audit": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "sampling": 0.0,
+                "systematic": 0.0,
+                "unobserved": 0.0,
+                "upper": 0.0
+              },
+              "audited_score": 0.75,
+              "controllers": {
+                "left": [
+                  [
+                    null,
+                    1
+                  ],
+                  [
+                    null,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    null,
+                    1
+                  ],
+                  [
+                    null,
+                    1
+                  ]
+                ]
+              },
+              "extra": 2048,
+              "status": "hold",
+              "total": 6144,
+              "total_with_audit": 18432,
+              "training_lower": -0.03764467728599036,
+              "validated_gain": false
+            },
+            "reuse": {
+              "audit": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "sampling": 0.0,
+                "systematic": 0.0,
+                "unobserved": 0.0,
+                "upper": 0.0
+              },
+              "audited_score": 0.75,
+              "controllers": {
+                "left": [
+                  [
+                    null,
+                    1
+                  ],
+                  [
+                    null,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    null,
+                    1
+                  ],
+                  [
+                    null,
+                    1
+                  ]
+                ]
+              },
+              "extra": 2048,
+              "status": "hold",
+              "total": 6144,
+              "total_with_audit": 18432,
+              "training_lower": -0.03268205313113923,
+              "validated_gain": false
+            }
+          },
+          "prior": 4096,
+          "session": "torino-0-1-34ba8d"
+        },
+        {
+          "acquisition": {
+            "basis": "XX",
+            "gap": 1.6541381459012072e-09,
+            "guaranteed_width": 0.08122399399382675,
+            "initial_width": 0.16427972634620402,
+            "price": 2048,
+            "realized_width": 0.06784972961702501,
+            "repeat": 0,
+            "status": "unresolved"
+          },
+          "device": "ibm_torino",
+          "held": 12288,
+          "offline_status": "hold",
+          "paired": {
+            "fresh": {
+              "estimate": 0.0,
+              "lower": 0.0,
+              "sampling": 0.0,
+              "systematic": 0.0,
+              "unobserved": 0.0,
+              "upper": 0.0
+            },
+            "keep_z": {
+              "estimate": 0.0,
+              "lower": 0.0,
+              "sampling": 0.0,
+              "systematic": 0.0,
+              "unobserved": 0.0,
+              "upper": 0.0
+            }
+          },
+          "policies": {
+            "fresh": {
+              "audit": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "sampling": 0.0,
+                "systematic": 0.0,
+                "unobserved": 0.0,
+                "upper": 0.0
+              },
+              "audited_score": 0.75,
+              "controllers": {
+                "left": [
+                  [
+                    null,
+                    1
+                  ],
+                  [
+                    null,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    null,
+                    1
+                  ],
+                  [
+                    null,
+                    1
+                  ]
+                ]
+              },
+              "extra": 4096,
+              "status": "hold",
+              "total": 8192,
+              "total_with_audit": 20480,
+              "training_lower": -0.021456943925751343,
+              "validated_gain": false
+            },
+            "keep_z": {
+              "audit": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "sampling": 0.0,
+                "systematic": 0.0,
+                "unobserved": 0.0,
+                "upper": 0.0
+              },
+              "audited_score": 0.75,
+              "controllers": {
+                "left": [
+                  [
+                    null,
+                    1
+                  ],
+                  [
+                    null,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    null,
+                    1
+                  ],
+                  [
+                    null,
+                    1
+                  ]
+                ]
+              },
+              "extra": 2048,
+              "status": "hold",
+              "total": 6144,
+              "total_with_audit": 18432,
+              "training_lower": -0.018546584794699644,
+              "validated_gain": false
+            },
+            "reuse": {
+              "audit": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "sampling": 0.0,
+                "systematic": 0.0,
+                "unobserved": 0.0,
+                "upper": 0.0
+              },
+              "audited_score": 0.75,
+              "controllers": {
+                "left": [
+                  [
+                    null,
+                    1
+                  ],
+                  [
+                    null,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    null,
+                    1
+                  ],
+                  [
+                    null,
+                    1
+                  ]
+                ]
+              },
+              "extra": 2048,
+              "status": "hold",
+              "total": 6144,
+              "total_with_audit": 18432,
+              "training_lower": -0.013844414457147292,
+              "validated_gain": false
+            }
+          },
+          "prior": 4096,
+          "session": "torino-112-124-181797"
+        },
+        {
+          "acquisition": null,
+          "device": "ibm_torino",
+          "held": 12288,
+          "offline_status": "accept",
+          "paired": {
+            "fresh": {
+              "estimate": -0.003381002056400819,
+              "lower": -0.0066553290033054486,
+              "sampling": 0.002161490800746324,
+              "systematic": 0.001112836146158287,
+              "unobserved": 1.857962116394661e-17,
+              "upper": -0.00010667510949618954
+            },
+            "keep_z": {
+              "estimate": -0.003368202066316432,
+              "lower": -0.0067058101733182725,
+              "sampling": 0.0022031927643342874,
+              "systematic": 0.001134415342667534,
+              "unobserved": 1.857962116394661e-17,
+              "upper": -3.059395931459194e-05
+            }
+          },
+          "policies": {
+            "fresh": {
+              "audit": {
+                "estimate": 0.06877703575795524,
+                "lower": 0.04800031721275993,
+                "sampling": 0.013706471775856401,
+                "systematic": 0.007070246769338884,
+                "unobserved": 2.7755575615628914e-17,
+                "upper": 0.08955375430315055
+              },
+              "audited_score": 0.8187770357579552,
+              "controllers": {
+                "left": [
+                  [
+                    1.5707963267948966,
+                    1
+                  ],
+                  [
+                    0.0,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    -2.3409553829517757,
+                    1
+                  ],
+                  [
+                    -0.8006372706380176,
+                    1
+                  ]
+                ]
+              },
+              "extra": 4096,
+              "status": "accept",
+              "total": 8192,
+              "total_with_audit": 20480,
+              "training_lower": 0.041586533873421816,
+              "validated_gain": true
+            },
+            "keep_z": {
+              "audit": {
+                "estimate": 0.06876423576787083,
+                "lower": 0.04798787903616139,
+                "sampling": 0.013706471775856405,
+                "systematic": 0.007069884955853007,
+                "unobserved": 2.7755575615628914e-17,
+                "upper": 0.08954059249958027
+              },
+              "audited_score": 0.8187642357678708,
+              "controllers": {
+                "left": [
+                  [
+                    1.5707963267948966,
+                    1
+                  ],
+                  [
+                    0.0,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    -2.3379031935979238,
+                    1
+                  ],
+                  [
+                    -0.8036894599918695,
+                    1
+                  ]
+                ]
+              },
+              "extra": 2048,
+              "status": "accept",
+              "total": 6144,
+              "total_with_audit": 18432,
+              "training_lower": 0.04072718062648201,
+              "validated_gain": true
+            },
+            "reuse": {
+              "audit": {
+                "estimate": 0.06539603370155445,
+                "lower": 0.04469029003176843,
+                "sampling": 0.013706471775856401,
+                "systematic": 0.0069992718939296105,
+                "unobserved": 9.175954451682303e-18,
+                "upper": 0.08610177737134046
+              },
+              "audited_score": 0.8153960337015544,
+              "controllers": {
+                "left": [
+                  [
+                    0.0,
+                    1
+                  ],
+                  [
+                    1.5707963267948966,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    -2.4988178048430303,
+                    1
+                  ],
+                  [
+                    2.4988178048430303,
+                    1
+                  ]
+                ]
+              },
+              "extra": 0,
+              "status": "accept",
+              "total": 4096,
+              "total_with_audit": 16384,
+              "training_lower": 0.002088683209181874,
+              "validated_gain": true
+            }
+          },
+          "prior": 4096,
+          "session": "torino-12-13-92689d"
+        },
+        {
+          "acquisition": null,
+          "device": "ibm_torino",
+          "held": 12288,
+          "offline_status": "accept",
+          "paired": {
+            "fresh": {
+              "estimate": -0.003286806459584988,
+              "lower": -0.0061811072317265675,
+              "sampling": 0.001910921438783362,
+              "systematic": 0.0009833793333582164,
+              "unobserved": 1.611714794909288e-18,
+              "upper": -0.0003925056874434082
+            },
+            "keep_z": {
+              "estimate": -0.003287576787604784,
+              "lower": -0.006261091613678417,
+              "sampling": 0.001963132647786536,
+              "systematic": 0.0010103821782870737,
+              "unobserved": 2.3082246581201014e-17,
+              "upper": -0.00031406196153115117
+            }
+          },
+          "policies": {
+            "fresh": {
+              "audit": {
+                "estimate": 0.07639185272173626,
+                "lower": 0.055614315199734476,
+                "sampling": 0.013706471775856401,
+                "systematic": 0.007071065746145379,
+                "unobserved": 1.0816173568295843e-17,
+                "upper": 0.09716939024373805
+              },
+              "audited_score": 0.8263918527217362,
+              "controllers": {
+                "left": [
+                  [
+                    0.0,
+                    1
+                  ],
+                  [
+                    1.5707963267948966,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    0.7846337852817621,
+                    1
+                  ],
+                  [
+                    -0.7846337852817621,
+                    1
+                  ]
+                ]
+              },
+              "extra": 4096,
+              "status": "accept",
+              "total": 8192,
+              "total_with_audit": 20480,
+              "training_lower": 0.05031908615680242,
+              "validated_gain": true
+            },
+            "keep_z": {
+              "audit": {
+                "estimate": 0.07639262304975603,
+                "lower": 0.05561511644639707,
+                "sampling": 0.013706471775856405,
+                "systematic": 0.007071034827502534,
+                "unobserved": 1.3877787807814457e-17,
+                "upper": 0.09717012965311497
+              },
+              "audited_score": 0.826392623049756,
+              "controllers": {
+                "left": [
+                  [
+                    1.5707963267948966,
+                    1
+                  ],
+                  [
+                    0.0,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    0.7884525690575911,
+                    1
+                  ],
+                  [
+                    2.353140084532202,
+                    1
+                  ]
+                ]
+              },
+              "extra": 2048,
+              "status": "accept",
+              "total": 6144,
+              "total_with_audit": 18432,
+              "training_lower": 0.04917702744621455,
+              "validated_gain": true
+            },
+            "reuse": {
+              "audit": {
+                "estimate": 0.07310504626215125,
+                "lower": 0.05239698141018123,
+                "sampling": 0.013706471775856405,
+                "systematic": 0.0070015930761136045,
+                "unobserved": 9.204458773386555e-18,
+                "upper": 0.09381311111412127
+              },
+              "audited_score": 0.8231050462621512,
+              "controllers": {
+                "left": [
+                  [
+                    0.0,
+                    1
+                  ],
+                  [
+                    1.5707963267948966,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    0.6451031686758099,
+                    1
+                  ],
+                  [
+                    -0.6451031686758099,
+                    1
+                  ]
+                ]
+              },
+              "extra": 0,
+              "status": "accept",
+              "total": 4096,
+              "total_with_audit": 16384,
+              "training_lower": 0.013946161453896933,
+              "validated_gain": true
+            }
+          },
+          "prior": 4096,
+          "session": "torino-12-18-181797"
+        },
+        {
+          "acquisition": {
+            "basis": "XX",
+            "gap": 1.653646330979086e-09,
+            "guaranteed_width": 0.07630527550765615,
+            "initial_width": 0.12266237201195412,
+            "price": 2048,
+            "realized_width": 0.05781396382092846,
+            "repeat": 0,
+            "status": "better"
+          },
+          "device": "ibm_torino",
+          "held": 12288,
+          "offline_status": "hold",
+          "paired": {
+            "fresh": {
+              "estimate": -0.00013856662332873727,
+              "lower": -0.0009453437513281466,
+              "sampling": 0.0005322523840533146,
+              "systematic": 0.000274524743946053,
+              "unobserved": 4.163336342344337e-17,
+              "upper": 0.000668210504670672
+            },
+            "keep_z": {
+              "estimate": -0.00010176244859598374,
+              "lower": -0.00038801655733738244,
+              "sampling": 0.00018887139223465834,
+              "systematic": 9.738271650674036e-05,
+              "unobserved": 0.0,
+              "upper": 0.00018449166014541496
+            }
+          },
+          "policies": {
+            "fresh": {
+              "audit": {
+                "estimate": 0.05470211059040786,
+                "lower": 0.03392457946698908,
+                "sampling": 0.013706471775856405,
+                "systematic": 0.007071059347562349,
+                "unobserved": 2.7755575615628914e-17,
+                "upper": 0.07547964171382664
+              },
+              "audited_score": 0.8047021105904079,
+              "controllers": {
+                "left": [
+                  [
+                    1.5707963267948966,
+                    1
+                  ],
+                  [
+                    0.0,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    -2.35464721292784,
+                    1
+                  ],
+                  [
+                    -0.7869454406619533,
+                    1
+                  ]
+                ]
+              },
+              "extra": 4096,
+              "status": "accept",
+              "total": 8192,
+              "total_with_audit": 20480,
+              "training_lower": 0.02418635294400684,
+              "validated_gain": true
+            },
+            "keep_z": {
+              "audit": {
+                "estimate": 0.05466530641567513,
+                "lower": 0.03389026867400059,
+                "sampling": 0.013706471775856405,
+                "systematic": 0.007068565965818121,
+                "unobserved": 1.3877787807814457e-17,
+                "upper": 0.07544034415734967
+              },
+              "audited_score": 0.8046653064156751,
+              "controllers": {
+                "left": [
+                  [
+                    1.5707963267948966,
+                    1
+                  ],
+                  [
+                    0.0,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    -2.32959241030393,
+                    1
+                  ],
+                  [
+                    -0.8120002432858634,
+                    1
+                  ]
+                ]
+              },
+              "extra": 2048,
+              "status": "accept",
+              "total": 6144,
+              "total_with_audit": 18432,
+              "training_lower": 0.017587404748593993,
+              "validated_gain": true
+            },
+            "reuse": {
+              "audit": {
+                "estimate": 0.054563543967079076,
+                "lower": 0.03379176898702726,
+                "sampling": 0.013706471775856405,
+                "systematic": 0.0070653032041954,
+                "unobserved": 1.3877787807814457e-17,
+                "upper": 0.07533531894713089
+              },
+              "audited_score": 0.8045635439670791,
+              "controllers": {
+                "left": [
+                  [
+                    1.5707963267948966,
+                    1
+                  ],
+                  [
+                    0.0,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    -2.3158125777074097,
+                    1
+                  ],
+                  [
+                    -0.8257800758823836,
+                    1
+                  ]
+                ]
+              },
+              "extra": 2048,
+              "status": "accept",
+              "total": 6144,
+              "total_with_audit": 18432,
+              "training_lower": 0.021559686379927723,
+              "validated_gain": true
+            }
+          },
+          "prior": 4096,
+          "session": "torino-12-18-92689d"
+        },
+        {
+          "acquisition": {
+            "basis": "XX",
+            "gap": 1.6533316243849683e-09,
+            "guaranteed_width": 0.07315847155526292,
+            "initial_width": 0.10779447644294124,
+            "price": 2048,
+            "realized_width": 0.05454115673455845,
+            "repeat": 0,
+            "status": "better"
+          },
+          "device": "ibm_torino",
+          "held": 12288,
+          "offline_status": "hold",
+          "paired": {
+            "fresh": {
+              "estimate": -1.0810348576007888e-05,
+              "lower": -0.00011881823066485579,
+              "sampling": 7.125113008836379e-05,
+              "systematic": 3.675675200047024e-05,
+              "unobserved": 1.3877787807814457e-17,
+              "upper": 9.719753351284001e-05
+            },
+            "keep_z": {
+              "estimate": -1.0037404267259058e-05,
+              "lower": -0.00029470476642923785,
+              "sampling": 0.00018778905755498807,
+              "systematic": 9.68783046069599e-05,
+              "unobserved": 3.084235992018412e-17,
+              "upper": 0.00027462995789471974
+            }
+          },
+          "policies": {
+            "fresh": {
+              "audit": {
+                "estimate": 0.06683784612529842,
+                "lower": 0.046060410294741144,
+                "sampling": 0.013706471775856405,
+                "systematic": 0.007070964054700815,
+                "unobserved": 5.551115123125783e-17,
+                "upper": 0.08761528195585569
+              },
+              "audited_score": 0.8168378461252984,
+              "controllers": {
+                "left": [
+                  [
+                    1.5707963267948966,
+                    1
+                  ],
+                  [
+                    0.0,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    0.7908154532791322,
+                    1
+                  ],
+                  [
+                    2.3507772003106613,
+                    1
+                  ]
+                ]
+              },
+              "extra": 4096,
+              "status": "accept",
+              "total": 8192,
+              "total_with_audit": 20480,
+              "training_lower": 0.02398013568364843,
+              "validated_gain": true
+            },
+            "keep_z": {
+              "audit": {
+                "estimate": 0.06683707318098969,
+                "lower": 0.046059567246359776,
+                "sampling": 0.013706471775856405,
+                "systematic": 0.007071034158773497,
+                "unobserved": 1.0791003503259251e-17,
+                "upper": 0.08761457911561961
+              },
+              "audited_score": 0.8168370731809897,
+              "controllers": {
+                "left": [
+                  [
+                    0.0,
+                    1
+                  ],
+                  [
+                    1.5707963267948966,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    0.7823129503791227,
+                    1
+                  ],
+                  [
+                    -0.7823129503791227,
+                    1
+                  ]
+                ]
+              },
+              "extra": 2048,
+              "status": "accept",
+              "total": 6144,
+              "total_with_audit": 18432,
+              "training_lower": 0.02631414672556659,
+              "validated_gain": true
+            },
+            "reuse": {
+              "audit": {
+                "estimate": 0.06682703577672244,
+                "lower": 0.04604989461192054,
+                "sampling": 0.013706471775856405,
+                "systematic": 0.007070669388945452,
+                "unobserved": 4.163336342344337e-17,
+                "upper": 0.08760417694152434
+              },
+              "audited_score": 0.8168270357767224,
+              "controllers": {
+                "left": [
+                  [
+                    1.5707963267948966,
+                    1
+                  ],
+                  [
+                    0.0,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    0.7960138158832606,
+                    1
+                  ],
+                  [
+                    2.3455788377065327,
+                    1
+                  ]
+                ]
+              },
+              "extra": 2048,
+              "status": "accept",
+              "total": 6144,
+              "total_with_audit": 18432,
+              "training_lower": 0.03015507771420456,
+              "validated_gain": true
+            }
+          },
+          "prior": 4096,
+          "session": "torino-2-3-34ba8d"
+        },
+        {
+          "acquisition": {
+            "basis": "XX",
+            "gap": 1.653382403210557e-09,
+            "guaranteed_width": 0.07366687000419206,
+            "initial_width": 0.11382896181615171,
+            "price": 2048,
+            "realized_width": 0.05637460699057195,
+            "repeat": 0,
+            "status": "better"
+          },
+          "device": "ibm_torino",
+          "held": 12288,
+          "offline_status": "hold",
+          "paired": {
+            "fresh": {
+              "estimate": 5.670085629011848e-08,
+              "lower": -0.0001938701163074112,
+              "sampling": 0.00012792947258480743,
+              "systematic": 6.599734457887696e-05,
+              "unobserved": 1.6938349967845585e-17,
+              "upper": 0.00019398351801999143
+            },
+            "keep_z": {
+              "estimate": 5.473242237579454e-05,
+              "lower": -0.0002548507333603364,
+              "sampling": 0.0002042272784638923,
+              "systematic": 0.00010535587727223849,
+              "unobserved": 1.6258886509272444e-19,
+              "upper": 0.0003643155781119255
+            }
+          },
+          "policies": {
+            "fresh": {
+              "audit": {
+                "estimate": 0.05366138091818329,
+                "lower": 0.03288410686357336,
+                "sampling": 0.013706471775856405,
+                "systematic": 0.007070802278753491,
+                "unobserved": 2.7755575615628914e-17,
+                "upper": 0.07443865497279321
+              },
+              "audited_score": 0.8036613809181833,
+              "controllers": {
+                "left": [
+                  [
+                    1.5707963267948966,
+                    1
+                  ],
+                  [
+                    0.0,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    0.7940644530131074,
+                    1
+                  ],
+                  [
+                    2.347528200576686,
+                    1
+                  ]
+                ]
+              },
+              "extra": 4096,
+              "status": "accept",
+              "total": 8192,
+              "total_with_audit": 20480,
+              "training_lower": 0.013913476968172023,
+              "validated_gain": true
+            },
+            "keep_z": {
+              "audit": {
+                "estimate": 0.05360670519666377,
+                "lower": 0.03283002241266244,
+                "sampling": 0.013706471775856405,
+                "systematic": 0.007070211008144918,
+                "unobserved": 1.0654636782690604e-17,
+                "upper": 0.0743833879806651
+              },
+              "audited_score": 0.8036067051966638,
+              "controllers": {
+                "left": [
+                  [
+                    0.0,
+                    1
+                  ],
+                  [
+                    1.5707963267948966,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    0.7698307107277512,
+                    1
+                  ],
+                  [
+                    -0.7698307107277512,
+                    1
+                  ]
+                ]
+              },
+              "extra": 2048,
+              "status": "accept",
+              "total": 6144,
+              "total_with_audit": 18432,
+              "training_lower": 0.02043325419054054,
+              "validated_gain": true
+            },
+            "reuse": {
+              "audit": {
+                "estimate": 0.053661437619039576,
+                "lower": 0.032883899605430734,
+                "sampling": 0.013706471775856405,
+                "systematic": 0.007071066237752426,
+                "unobserved": 1.0817225647783329e-17,
+                "upper": 0.07443897563264842
+              },
+              "audited_score": 0.8036614376190396,
+              "controllers": {
+                "left": [
+                  [
+                    0.0,
+                    1
+                  ],
+                  [
+                    1.5707963267948966,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    0.7847309105059284,
+                    1
+                  ],
+                  [
+                    -0.7847309105059284,
+                    1
+                  ]
+                ]
+              },
+              "extra": 2048,
+              "status": "accept",
+              "total": 6144,
+              "total_with_audit": 18432,
+              "training_lower": 0.024427224558222327,
+              "validated_gain": true
+            }
+          },
+          "prior": 4096,
+          "session": "torino-23-24-181797"
+        },
+        {
+          "acquisition": null,
+          "device": "ibm_torino",
+          "held": 12288,
+          "offline_status": "accept",
+          "paired": {
+            "fresh": {
+              "estimate": -0.003228930318354823,
+              "lower": -0.00604741798324648,
+              "sampling": 0.0018627589717113992,
+              "systematic": 0.0009557286931802567,
+              "unobserved": 1.61667010532017e-18,
+              "upper": -0.00041044265346316553
+            },
+            "keep_z": {
+              "estimate": -0.0030665365545306435,
+              "lower": -0.0053648271301383,
+              "sampling": 0.0015196759646750586,
+              "systematic": 0.0007786146109325965,
+              "unobserved": 1.3322027185067078e-18,
+              "upper": -0.0007682459789229872
+            }
+          },
+          "policies": {
+            "fresh": {
+              "audit": {
+                "estimate": 0.062006515559659414,
+                "lower": 0.04123371709652861,
+                "sampling": 0.013706471775856405,
+                "systematic": 0.007066326687274392,
+                "unobserved": 1.0420872722723323e-17,
+                "upper": 0.08277931402279022
+              },
+              "audited_score": 0.8120065155596594,
+              "controllers": {
+                "left": [
+                  [
+                    0.0,
+                    1
+                  ],
+                  [
+                    1.5707963267948966,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    -2.392816101590592,
+                    1
+                  ],
+                  [
+                    2.392816101590592,
+                    1
+                  ]
+                ]
+              },
+              "extra": 4096,
+              "status": "accept",
+              "total": 8192,
+              "total_with_audit": 20480,
+              "training_lower": 0.020029769733265146,
+              "validated_gain": true
+            },
+            "keep_z": {
+              "audit": {
+                "estimate": 0.061844121795835205,
+                "lower": 0.04108003744974588,
+                "sampling": 0.013706471775856405,
+                "systematic": 0.0070576125702329065,
+                "unobserved": 1.013640533590986e-17,
+                "upper": 0.08260820614192453
+              },
+              "audited_score": 0.8118441217958352,
+              "controllers": {
+                "left": [
+                  [
+                    0.0,
+                    1
+                  ],
+                  [
+                    1.5707963267948966,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    -2.4178947706619356,
+                    1
+                  ],
+                  [
+                    2.4178947706619356,
+                    1
+                  ]
+                ]
+              },
+              "extra": 2048,
+              "status": "accept",
+              "total": 6144,
+              "total_with_audit": 18432,
+              "training_lower": 0.027607867352339166,
+              "validated_gain": true
+            },
+            "reuse": {
+              "audit": {
+                "estimate": 0.05877758524130461,
+                "lower": 0.03810514714279911,
+                "sampling": 0.013706471775856405,
+                "systematic": 0.006965966322649079,
+                "unobserved": 8.804202617403153e-18,
+                "upper": 0.0794500233398101
+              },
+              "audited_score": 0.8087775852413046,
+              "controllers": {
+                "left": [
+                  [
+                    0.0,
+                    1
+                  ],
+                  [
+                    1.5707963267948966,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    -2.5288245157977016,
+                    1
+                  ],
+                  [
+                    2.5288245157977016,
+                    1
+                  ]
+                ]
+              },
+              "extra": 0,
+              "status": "accept",
+              "total": 4096,
+              "total_with_audit": 16384,
+              "training_lower": 0.004295635037845691,
+              "validated_gain": true
+            }
+          },
+          "prior": 4096,
+          "session": "torino-39-40-92689d"
+        },
+        {
+          "acquisition": null,
+          "device": "ibm_torino",
+          "held": 12288,
+          "offline_status": "accept",
+          "paired": {
+            "fresh": {
+              "estimate": -0.0025787969889277604,
+              "lower": -0.005053175832178875,
+              "sampling": 0.001633605779089803,
+              "systematic": 0.0008407730641613103,
+              "unobserved": 1.375714923541749e-18,
+              "upper": -0.00010441814567664544
+            },
+            "keep_z": {
+              "estimate": -0.0025649510471689903,
+              "lower": -0.004944300662481238,
+              "sampling": 0.00157095225845429,
+              "systematic": 0.0008083973568579561,
+              "unobserved": 1.3255872784959537e-18,
+              "upper": -0.00018560143185674272
+            }
+          },
+          "policies": {
+            "fresh": {
+              "audit": {
+                "estimate": 0.07488896442368409,
+                "lower": 0.054111720395643714,
+                "sampling": 0.013706471775856405,
+                "systematic": 0.007070772252183959,
+                "unobserved": 1.0725029887031051e-17,
+                "upper": 0.09566620845172447
+              },
+              "audited_score": 0.8248889644236841,
+              "controllers": {
+                "left": [
+                  [
+                    0.0,
+                    1
+                  ],
+                  [
+                    1.5707963267948966,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    0.7762549974033952,
+                    1
+                  ],
+                  [
+                    -0.7762549974033952,
+                    1
+                  ]
+                ]
+              },
+              "extra": 4096,
+              "status": "accept",
+              "total": 8192,
+              "total_with_audit": 20480,
+              "training_lower": 0.04467122230534837,
+              "validated_gain": true
+            },
+            "keep_z": {
+              "audit": {
+                "estimate": 0.07487511848192535,
+                "lower": 0.05409824460935982,
+                "sampling": 0.013706471775856401,
+                "systematic": 0.007070402096709116,
+                "unobserved": 1.0674902241985256e-17,
+                "upper": 0.09565199235449087
+              },
+              "audited_score": 0.8248751184819254,
+              "controllers": {
+                "left": [
+                  [
+                    0.0,
+                    1
+                  ],
+                  [
+                    1.5707963267948966,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    0.7716760777270745,
+                    1
+                  ],
+                  [
+                    -0.7716760777270745,
+                    1
+                  ]
+                ]
+              },
+              "extra": 2048,
+              "status": "accept",
+              "total": 6144,
+              "total_with_audit": 18432,
+              "training_lower": 0.04605494527245135,
+              "validated_gain": true
+            },
+            "reuse": {
+              "audit": {
+                "estimate": 0.07231016743475638,
+                "lower": 0.05159083553047963,
+                "sampling": 0.013706471775856401,
+                "systematic": 0.007012860128420342,
+                "unobserved": 9.349314963489302e-18,
+                "upper": 0.09302949933903312
+              },
+              "audited_score": 0.8223101674347564,
+              "controllers": {
+                "left": [
+                  [
+                    0.0,
+                    1
+                  ],
+                  [
+                    1.5707963267948966,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    0.656999345841048,
+                    1
+                  ],
+                  [
+                    -0.656999345841048,
+                    1
+                  ]
+                ]
+              },
+              "extra": 0,
+              "status": "accept",
+              "total": 4096,
+              "total_with_audit": 16384,
+              "training_lower": 0.017981248394690286,
+              "validated_gain": true
+            }
+          },
+          "prior": 4096,
+          "session": "torino-80-92-181797"
+        },
+        {
+          "acquisition": null,
+          "device": "ibm_torino",
+          "held": 12288,
+          "offline_status": "accept",
+          "paired": {
+            "fresh": {
+              "estimate": -0.002819141464443786,
+              "lower": -0.0058709833648481185,
+              "sampling": 0.002014275338056354,
+              "systematic": 0.0010375665623479596,
+              "unobserved": 1.8410562525350714e-17,
+              "upper": 0.00023270043596054562
+            },
+            "keep_z": {
+              "estimate": -0.002823485675787777,
+              "lower": -0.0053210541351489645,
+              "sampling": 0.0016489078842280257,
+              "systematic": 0.0008486605751331605,
+              "unobserved": 1.3883541167886926e-18,
+              "upper": -0.00032591721642658954
+            }
+          },
+          "policies": {
+            "fresh": {
+              "audit": {
+                "estimate": 0.07158850410635109,
+                "lower": 0.05081215327612068,
+                "sampling": 0.013706471775856405,
+                "systematic": 0.007069879054373975,
+                "unobserved": 2.7755575615628914e-17,
+                "upper": 0.0923648549365815
+              },
+              "audited_score": 0.8215885041063511,
+              "controllers": {
+                "left": [
+                  [
+                    1.5707963267948966,
+                    1
+                  ],
+                  [
+                    0.0,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    -2.3378576198281,
+                    1
+                  ],
+                  [
+                    -0.8037350337616933,
+                    1
+                  ]
+                ]
+              },
+              "extra": 4096,
+              "status": "accept",
+              "total": 8192,
+              "total_with_audit": 20480,
+              "training_lower": 0.03544723099293157,
+              "validated_gain": true
+            },
+            "keep_z": {
+              "audit": {
+                "estimate": 0.07159284831769508,
+                "lower": 0.05081555698534082,
+                "sampling": 0.013706471775856405,
+                "systematic": 0.007070819556497847,
+                "unobserved": 1.0733367207066892e-17,
+                "upper": 0.09237013965004934
+              },
+              "audited_score": 0.8215928483176951,
+              "controllers": {
+                "left": [
+                  [
+                    0.0,
+                    1
+                  ],
+                  [
+                    1.5707963267948966,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    -2.3645740863903506,
+                    1
+                  ],
+                  [
+                    2.3645740863903506,
+                    1
+                  ]
+                ]
+              },
+              "extra": 2048,
+              "status": "accept",
+              "total": 6144,
+              "total_with_audit": 18432,
+              "training_lower": 0.04309948229477473,
+              "validated_gain": true
+            },
+            "reuse": {
+              "audit": {
+                "estimate": 0.06876936264190725,
+                "lower": 0.04805035246995064,
+                "sampling": 0.013706471775856405,
+                "systematic": 0.0070125383961001965,
+                "unobserved": 9.3450130902782e-18,
+                "upper": 0.08948837281386386
+              },
+              "audited_score": 0.8187693626419073,
+              "controllers": {
+                "left": [
+                  [
+                    0.0,
+                    1
+                  ],
+                  [
+                    1.5707963267948966,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    -2.4849481589128666,
+                    1
+                  ],
+                  [
+                    2.4849481589128666,
+                    1
+                  ]
+                ]
+              },
+              "extra": 0,
+              "status": "accept",
+              "total": 4096,
+              "total_with_audit": 16384,
+              "training_lower": 0.013851150627495257,
+              "validated_gain": true
+            }
+          },
+          "prior": 4096,
+          "session": "torino-80-92-92689d"
+        },
+        {
+          "acquisition": {
+            "basis": "XX",
+            "gap": 1.6544973446830369e-09,
+            "guaranteed_width": 0.08481603457069492,
+            "initial_width": 0.19680822277387777,
+            "price": 2048,
+            "realized_width": 0.0719915965673723,
+            "repeat": 0,
+            "status": "unresolved"
+          },
+          "device": "ibm_torino",
+          "held": 12288,
+          "offline_status": "hold",
+          "paired": {
+            "fresh": {
+              "estimate": 0.0,
+              "lower": 0.0,
+              "sampling": 0.0,
+              "systematic": 0.0,
+              "unobserved": 0.0,
+              "upper": 0.0
+            },
+            "keep_z": {
+              "estimate": 0.0,
+              "lower": 0.0,
+              "sampling": 0.0,
+              "systematic": 0.0,
+              "unobserved": 0.0,
+              "upper": 0.0
+            }
+          },
+          "policies": {
+            "fresh": {
+              "audit": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "sampling": 0.0,
+                "systematic": 0.0,
+                "unobserved": 0.0,
+                "upper": 0.0
+              },
+              "audited_score": 0.75,
+              "controllers": {
+                "left": [
+                  [
+                    null,
+                    1
+                  ],
+                  [
+                    null,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    null,
+                    1
+                  ],
+                  [
+                    null,
+                    1
+                  ]
+                ]
+              },
+              "extra": 4096,
+              "status": "hold",
+              "total": 8192,
+              "total_with_audit": 20480,
+              "training_lower": -0.03742792150788804,
+              "validated_gain": false
+            },
+            "keep_z": {
+              "audit": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "sampling": 0.0,
+                "systematic": 0.0,
+                "unobserved": 0.0,
+                "upper": 0.0
+              },
+              "audited_score": 0.75,
+              "controllers": {
+                "left": [
+                  [
+                    null,
+                    1
+                  ],
+                  [
+                    null,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    null,
+                    1
+                  ],
+                  [
+                    null,
+                    1
+                  ]
+                ]
+              },
+              "extra": 2048,
+              "status": "hold",
+              "total": 6144,
+              "total_with_audit": 18432,
+              "training_lower": -0.034756601825914474,
+              "validated_gain": false
+            },
+            "reuse": {
+              "audit": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "sampling": 0.0,
+                "systematic": 0.0,
+                "unobserved": 0.0,
+                "upper": 0.0
+              },
+              "audited_score": 0.75,
+              "controllers": {
+                "left": [
+                  [
+                    null,
+                    1
+                  ],
+                  [
+                    null,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    null,
+                    1
+                  ],
+                  [
+                    null,
+                    1
+                  ]
+                ]
+              },
+              "extra": 2048,
+              "status": "hold",
+              "total": 6144,
+              "total_with_audit": 18432,
+              "training_lower": -0.029729960413527767,
+              "validated_gain": false
+            }
+          },
+          "prior": 4096,
+          "session": "torino-87-88-181797"
+        },
+        {
+          "acquisition": {
+            "basis": "XX",
+            "gap": 1.6546062575617526e-09,
+            "guaranteed_width": 0.08590478523712736,
+            "initial_width": 0.2060258465934453,
+            "price": 2048,
+            "realized_width": 0.07231299521261553,
+            "repeat": 0,
+            "status": "unresolved"
+          },
+          "device": "ibm_torino",
+          "held": 12288,
+          "offline_status": "hold",
+          "paired": {
+            "fresh": {
+              "estimate": 0.0,
+              "lower": 0.0,
+              "sampling": 0.0,
+              "systematic": 0.0,
+              "unobserved": 0.0,
+              "upper": 0.0
+            },
+            "keep_z": {
+              "estimate": 0.0,
+              "lower": 0.0,
+              "sampling": 0.0,
+              "systematic": 0.0,
+              "unobserved": 0.0,
+              "upper": 0.0
+            }
+          },
+          "policies": {
+            "fresh": {
+              "audit": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "sampling": 0.0,
+                "systematic": 0.0,
+                "unobserved": 0.0,
+                "upper": 0.0
+              },
+              "audited_score": 0.75,
+              "controllers": {
+                "left": [
+                  [
+                    null,
+                    1
+                  ],
+                  [
+                    null,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    null,
+                    1
+                  ],
+                  [
+                    null,
+                    1
+                  ]
+                ]
+              },
+              "extra": 4096,
+              "status": "hold",
+              "total": 8192,
+              "total_with_audit": 20480,
+              "training_lower": -0.03845766017425489,
+              "validated_gain": false
+            },
+            "keep_z": {
+              "audit": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "sampling": 0.0,
+                "systematic": 0.0,
+                "unobserved": 0.0,
+                "upper": 0.0
+              },
+              "audited_score": 0.75,
+              "controllers": {
+                "left": [
+                  [
+                    null,
+                    1
+                  ],
+                  [
+                    null,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    null,
+                    1
+                  ],
+                  [
+                    null,
+                    1
+                  ]
+                ]
+              },
+              "extra": 2048,
+              "status": "hold",
+              "total": 6144,
+              "total_with_audit": 18432,
+              "training_lower": -0.035264978264245656,
+              "validated_gain": false
+            },
+            "reuse": {
+              "audit": {
+                "estimate": 0.0,
+                "lower": 0.0,
+                "sampling": 0.0,
+                "systematic": 0.0,
+                "unobserved": 0.0,
+                "upper": 0.0
+              },
+              "audited_score": 0.75,
+              "controllers": {
+                "left": [
+                  [
+                    null,
+                    1
+                  ],
+                  [
+                    null,
+                    1
+                  ]
+                ],
+                "right": [
+                  [
+                    null,
+                    1
+                  ],
+                  [
+                    null,
+                    1
+                  ]
+                ]
+              },
+              "extra": 2048,
+              "status": "hold",
+              "total": 6144,
+              "total_with_audit": 18432,
+              "training_lower": -0.030198384058272798,
+              "validated_gain": false
+            }
+          },
+          "prior": 4096,
+          "session": "torino-87-88-92689d"
+        }
+      ],
+      "summary": {
+        "batches": 8,
+        "offline_accepted": 8,
+        "paired": {
+          "fresh": {
+            "largest_upper": 0.000668210504670672,
+            "mean": -0.0013392136825222764,
+            "within_one_percentage_point": 16,
+            "worst_lower": -0.0066553290033054486
+          },
+          "keep_z": {
+            "largest_upper": 0.0005554676778541509,
+            "mean": -0.0013214274704659234,
+            "within_one_percentage_point": 16,
+            "worst_lower": -0.0067058101733182725
+          }
+        },
+        "results": {
+          "fresh": {
+            "acquired": 65536,
+            "approved": 12,
+            "mean_projection": 0.8028710916632594,
+            "total": 131072,
+            "total_with_audit": 327680,
+            "validated": 12
+          },
+          "keep_z": {
+            "acquired": 32768,
+            "approved": 12,
+            "mean_projection": 0.802853305451203,
+            "total": 98304,
+            "total_with_audit": 294912,
+            "validated": 12
+          },
+          "reuse": {
+            "acquired": 16384,
+            "approved": 12,
+            "mean_projection": 0.8015318779807371,
+            "total": 81920,
+            "total_with_audit": 278528,
+            "validated": 12
+          }
+        },
+        "sources": 16
+      }
+    }
+  ],
+  "format": "blackout.replay/2",
+  "fresh_physical_queries": 0,
+  "kind": "hardware archive projection",
+  "menu": [
+    {
+      "archive": 24576,
+      "audit": 24576,
+      "best_classical": "3/4",
+      "decision": "accept",
+      "projected": 0.8119710286458333,
+      "source": "fez",
+      "task": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          -1
+        ]
+      ]
+    },
+    {
+      "archive": 24576,
+      "audit": 24576,
+      "best_classical": "73/77",
+      "decision": "accept",
+      "projected": 0.9544355384199135,
+      "source": "fez",
+      "task": [
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          4,
+          -4,
+          0
+        ],
+        [
+          0,
+          0,
+          60
+        ]
+      ]
+    },
+    {
+      "archive": 24576,
+      "audit": 24576,
+      "best_classical": "3/4",
+      "decision": "classical",
+      "projected": 0.75,
+      "source": "torino",
+      "task": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          -1
+        ]
+      ]
+    },
+    {
+      "archive": 24576,
+      "audit": 24576,
+      "best_classical": "73/77",
+      "decision": "classical",
+      "projected": 0.948051948051948,
+      "source": "torino",
+      "task": [
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          4,
+          -4,
+          0
+        ],
+        [
+          0,
+          0,
+          60
+        ]
+      ]
+    },
+    {
+      "archive": 1048576,
+      "audit": null,
+      "best_classical": "3/4",
+      "decision": "accept",
+      "projected": null,
+      "source": "zurich",
+      "task": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          -1
+        ]
+      ]
+    },
+    {
+      "archive": 1048576,
+      "audit": null,
+      "best_classical": "73/77",
+      "decision": "fallback",
+      "projected": null,
+      "source": "zurich",
+      "task": [
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          4,
+          -4,
+          0
+        ],
+        [
+          0,
+          0,
+          60
+        ]
+      ]
+    }
+  ]
+}

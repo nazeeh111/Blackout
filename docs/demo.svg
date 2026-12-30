@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="298" viewBox="0 0 840 298" role="img" aria-labelledby="fez-title fez-caption">
+<title id="fez-title">One reserved measurement batch resolves the policy choice</title>
+<desc id="fez-caption">IBM Fez archive replay. Before XX, the lower bound is below the classical limit. After the extra batch, both endpoints are positive. The rival is held fixed.</desc>
+<rect width="840" height="298" fill="#f5f5f5"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#2d3142">
+<text x="28" y="38" font-size="23" font-weight="700">Gain over the classical policy</text>
+<text x="812" y="37" text-anchor="end" fill="#4f5d75" font-size="17">IBM Fez · archive replay</text>
+<text x="28" y="63" font-size="16" fill="#4f5d75">Bounds for the same rival, in percentage points</text>
+<path d="M226 86 V252" stroke="#d5d9dd" stroke-width="1"/>
+<text x="226" y="277" font-size="16" text-anchor="middle" fill="#4f5d75">−2</text>
+<path d="M316 86 V252" stroke="#2d3142" stroke-width="2"/>
+<text x="316" y="277" font-size="16" text-anchor="middle" fill="#4f5d75">0</text>
+<path d="M406 86 V252" stroke="#d5d9dd" stroke-width="1"/>
+<text x="406" y="277" font-size="16" text-anchor="middle" fill="#4f5d75">+2</text>
+<path d="M496 86 V252" stroke="#d5d9dd" stroke-width="1"/>
+<text x="496" y="277" font-size="16" text-anchor="middle" fill="#4f5d75">+4</text>
+<path d="M586 86 V252" stroke="#d5d9dd" stroke-width="1"/>
+<text x="586" y="277" font-size="16" text-anchor="middle" fill="#4f5d75">+6</text>
+<path d="M676 86 V252" stroke="#d5d9dd" stroke-width="1"/>
+<text x="676" y="277" font-size="16" text-anchor="middle" fill="#4f5d75">+8</text>
+<path d="M766 86 V252" stroke="#d5d9dd" stroke-width="1"/>
+<text x="766" y="277" font-size="16" text-anchor="middle" fill="#4f5d75">+10</text>
+<text x="28" y="136" font-size="19" font-weight="700">YY and ZZ</text>
+<text x="28" y="159" font-size="16" fill="#4f5d75">4,096 shots</text>
+<path d="M283.507 144 H723.050" fill="none" stroke="#4f5d75" stroke-width="4"/>
+<circle cx="283.507" cy="144" r="7" stroke-width="3" stroke="#4f5d75" fill="#f5f5f5"/>
+<rect x="253.507" y="102" width="60" height="24" fill="#f5f5f5"/>
+<text x="283.507" y="120" font-size="18" font-weight="700" text-anchor="middle" fill="#4f5d75">−0.72</text>
+<circle cx="723.050" cy="144" r="7" stroke-width="3" stroke="#4f5d75" fill="#f5f5f5"/>
+<rect x="693.050" y="102" width="60" height="24" fill="#f5f5f5"/>
+<text x="723.050" y="120" font-size="18" font-weight="700" text-anchor="middle" fill="#4f5d75">+9.05</text>
+<text x="28" y="216" font-size="19" font-weight="700">After adding XX</text>
+<text x="28" y="239" font-size="16" fill="#4f5d75">6,144 shots</text>
+<path d="M508.242 224 H682.196" fill="none" stroke="#af391b" stroke-width="4"/>
+<circle cx="508.242" cy="224" r="7" stroke-width="3" stroke="#af391b" fill="#af391b"/>
+<rect x="478.242" y="182" width="60" height="24" fill="#f5f5f5"/>
+<text x="508.242" y="200" font-size="18" font-weight="700" text-anchor="middle" fill="#af391b">+4.27</text>
+<circle cx="682.196" cy="224" r="7" stroke-width="3" stroke="#af391b" fill="#af391b"/>
+<rect x="652.196" y="182" width="60" height="24" fill="#f5f5f5"/>
+<text x="682.196" y="200" font-size="18" font-weight="700" text-anchor="middle" fill="#af391b">+8.14</text>
+</g>
+</svg>

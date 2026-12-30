@@ -1,0 +1,72 @@
+name: Tests
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ['3.11', '3.13']
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Build and install the wheel
+        run: |
+          python -m pip install build 'ruff>=0.15,<0.17'
+          python -m build
+          python -m pip install dist/*.whl
+          python -m pip check
+      - name: Test the installed package
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+        run: |
+          ruff check src tests examples benchmarks scripts
+          python -B -m unittest discover -s tests
+          python -ISB scripts/check_replay.py results/replay.json
+          python -ISB scripts/check_results.py
+      - name: Run outside the source tree
+        run: |
+          cd "$RUNNER_TEMP"
+          blackout demo --out demo
+          blackout verify demo/comparison.json demo/forecast.json demo/torino.json
+          blackout verify demo/controllers demo/retasked
+          blackout learn --engine refine --out learned
+          blackout-verify demo/forecast.json
+
+  integrations:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      BLACKOUT_SDK_TESTS: required
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MPLBACKEND: Agg
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.12'
+      - name: Install optional CPU dependencies
+        run: |
+          python -m pip install 'torch>=2.3' --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install '.[pennylane,qiskit,data]'
+          python -m pip check
+      - name: Exercise actual SDKs and HDF5 ingestion without a device
+        run: |
+          python -B -m unittest discover -s tests -p 'test_adapters.py' -v
+          python -B examples/circuits.py
+          python -B examples/pytorch_training.py

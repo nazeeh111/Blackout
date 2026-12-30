@@ -1,0 +1,287 @@
+{
+  "kind": "archived control projection",
+  "fresh_hardware_queries": 0,
+  "calibration": "unreported",
+  "references": [
+    "no adjustment in analyser frame",
+    "ideal pi/4 alignment"
+  ],
+  "results": [
+    {
+      "device": "fez",
+      "bias": 0.0,
+      "angles": [
+        0.7027640753612477
+      ],
+      "evaluations": 117,
+      "rejected": 36,
+      "train_shots": 24576,
+      "audit_shots": 24576,
+      "comparisons": [
+        {
+          "status": "better",
+          "lower": 0.10333383190871964,
+          "upper": 0.15010079517194266,
+          "source": "ibm-fez-blocked_static-f8261218bf-nominal",
+          "gain": {
+            "offset": 0.0,
+            "words": [
+              "I",
+              "X0 X1",
+              "X0 Z1",
+              "Y0 Y1",
+              "Z0 X1",
+              "Z0 Z1"
+            ],
+            "coefficients": [
+              [
+                0.0,
+                0.059235349605756965,
+                -0.1615823262611423,
+                0.0,
+                0.1615823262611423,
+                0.059235349605756965
+              ]
+            ],
+            "approximation": 1.3855583347321954e-13
+          }
+        },
+        {
+          "status": "unresolved",
+          "lower": -0.004509141742113052,
+          "upper": 0.0016684204787344558,
+          "source": "ibm-fez-blocked_static-f8261218bf-nominal",
+          "gain": {
+            "offset": 0.0,
+            "words": [
+              "I",
+              "X0 X1",
+              "X0 Z1",
+              "Y0 Y1",
+              "Z0 X1",
+              "Z0 Z1"
+            ],
+            "coefficients": [
+              [
+                0.0,
+                -0.013987955097606142,
+                0.015194369035494565,
+                0.0,
+                -0.015194369035494565,
+                -0.013987955097606142
+              ]
+            ],
+            "approximation": 2.7711166694643907e-13
+          }
+        }
+      ]
+    },
+    {
+      "device": "fez",
+      "bias": 0.02,
+      "angles": [
+        0.6713523626373392
+      ],
+      "evaluations": 171,
+      "rejected": 83,
+      "train_shots": 24576,
+      "audit_shots": 24576,
+      "comparisons": [
+        {
+          "status": "better",
+          "lower": 0.09478705502346092,
+          "upper": 0.15599565378099983,
+          "source": "ibm-fez-blocked_static-f8261218bf-nominal",
+          "gain": {
+            "offset": 0.0,
+            "words": [
+              "I",
+              "X0 X1",
+              "X0 Z1",
+              "Y0 Y1",
+              "Z0 X1",
+              "Z0 Z1"
+            ],
+            "coefficients": [
+              [
+                0.0,
+                0.05425471221749145,
+                -0.155511357498232,
+                0.0,
+                0.155511357498232,
+                0.05425471221749145
+              ]
+            ],
+            "approximation": 1.3855583347321954e-13
+          }
+        },
+        {
+          "status": "unresolved",
+          "lower": -0.008614283133330274,
+          "upper": 0.003121643593488557,
+          "source": "ibm-fez-blocked_static-f8261218bf-nominal",
+          "gain": {
+            "offset": 0.0,
+            "words": [
+              "I",
+              "X0 X1",
+              "X0 Z1",
+              "Y0 Y1",
+              "Z0 X1",
+              "Z0 Z1"
+            ],
+            "coefficients": [
+              [
+                0.0,
+                -0.018968592485871655,
+                0.021265337798404865,
+                0.0,
+                -0.021265337798404865,
+                -0.018968592485871655
+              ]
+            ],
+            "approximation": 2.7711166694643907e-13
+          }
+        }
+      ]
+    },
+    {
+      "device": "torino",
+      "bias": 0.0,
+      "angles": [
+        0.8211883546692337
+      ],
+      "evaluations": 88,
+      "rejected": 21,
+      "train_shots": 24576,
+      "audit_shots": 24576,
+      "comparisons": [
+        {
+          "status": "better",
+          "lower": 0.101214429352818,
+          "upper": 0.16318521375983816,
+          "source": "ibm-torino-blocked_static-9af80c6ac5-nominal",
+          "gain": {
+            "offset": 0.0,
+            "words": [
+              "I",
+              "X0 X1",
+              "X0 Z1",
+              "Y0 Y1",
+              "Z0 X1",
+              "Z0 Z1"
+            ],
+            "coefficients": [
+              [
+                0.0,
+                0.07966203369509403,
+                -0.18298900850900504,
+                0.0,
+                0.18298900850900504,
+                0.07966203369509403
+              ]
+            ],
+            "approximation": 1.3855583347321954e-13
+          }
+        },
+        {
+          "status": "better",
+          "lower": 0.00010801747656470166,
+          "upper": 0.003145688612535462,
+          "source": "ibm-torino-blocked_static-9af80c6ac5-nominal",
+          "gain": {
+            "offset": 0.0,
+            "words": [
+              "I",
+              "X0 X1",
+              "X0 Z1",
+              "Y0 Y1",
+              "Z0 X1",
+              "Z0 Z1"
+            ],
+            "coefficients": [
+              [
+                0.0,
+                0.006438728991730924,
+                -0.006212313212368176,
+                0.0,
+                0.006212313212368176,
+                0.006438728991730924
+              ]
+            ],
+            "approximation": 2.7711166694643907e-13
+          }
+        }
+      ]
+    },
+    {
+      "device": "torino",
+      "bias": 0.02,
+      "angles": [
+        0.7769280241814545
+      ],
+      "evaluations": 98,
+      "rejected": 30,
+      "train_shots": 24576,
+      "audit_shots": 24576,
+      "comparisons": [
+        {
+          "status": "better",
+          "lower": 0.0911399064511794,
+          "upper": 0.16911507979017765,
+          "source": "ibm-torino-blocked_static-9af80c6ac5-nominal",
+          "gain": {
+            "offset": 0.0,
+            "words": [
+              "I",
+              "X0 X1",
+              "X0 Z1",
+              "Y0 Y1",
+              "Z0 X1",
+              "Z0 Z1"
+            ],
+            "coefficients": [
+              [
+                0.0,
+                0.07173234061794839,
+                -0.175273048750927,
+                0.0,
+                0.175273048750927,
+                0.07173234061794839
+              ]
+            ],
+            "approximation": 1.3855583347321954e-13
+          }
+        },
+        {
+          "status": "unresolved",
+          "lower": -0.0009244453518452593,
+          "upper": 3.3494632136671006e-05,
+          "source": "ibm-torino-blocked_static-9af80c6ac5-nominal",
+          "gain": {
+            "offset": 0.0,
+            "words": [
+              "I",
+              "X0 X1",
+              "X0 Z1",
+              "Y0 Y1",
+              "Z0 X1",
+              "Z0 Z1"
+            ],
+            "coefficients": [
+              [
+                0.0,
+                -0.0014909640854147144,
+                0.0015036465457098636,
+                0.0,
+                -0.0015036465457098636,
+                -0.0014909640854147144
+              ]
+            ],
+            "approximation": 2.7711166694643907e-13
+          }
+        }
+      ]
+    }
+  ]
+}

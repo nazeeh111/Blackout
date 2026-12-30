@@ -1,0 +1,85 @@
+{
+  "cases": [
+    {
+      "calibration_shots": 0,
+      "lower_yy": -1.0,
+      "measurement_shots": 4000,
+      "mode": "product",
+      "plus": null,
+      "predecessor_lower": 0.001000250062515629,
+      "sensitivity": 1.0,
+      "total": 4000,
+      "upper_variance": 0.001
+    },
+    {
+      "calibration_shots": 0,
+      "lower_yy": -1.0,
+      "measurement_shots": 4000,
+      "mode": "bell",
+      "plus": null,
+      "predecessor_lower": 0.001000250062515629,
+      "sensitivity": 1.0,
+      "total": 4000,
+      "upper_variance": 0.001
+    },
+    {
+      "calibration_shots": 0,
+      "lower_yy": -1.0,
+      "measurement_shots": 4322,
+      "mode": "bell",
+      "plus": null,
+      "predecessor_lower": 0.0010000762878706773,
+      "sensitivity": 0.95,
+      "total": 4322,
+      "upper_variance": 0.0009998448958558994
+    },
+    {
+      "calibration_shots": 256,
+      "lower_yy": -0.1896783911731433,
+      "measurement_shots": 2616,
+      "mode": "bell",
+      "plus": 128,
+      "predecessor_lower": 0.0010001489142562236,
+      "sensitivity": 0.95,
+      "total": 2872,
+      "upper_variance": 0.000999766594334872
+    },
+    {
+      "calibration_shots": 256,
+      "lower_yy": 0.6071966088268567,
+      "measurement_shots": 938,
+      "mode": "bell",
+      "plus": 230,
+      "predecessor_lower": 0.0010008087853069973,
+      "sensitivity": 0.95,
+      "total": 1194,
+      "upper_variance": 0.0009997418249815101
+    },
+    {
+      "calibration_shots": 256,
+      "lower_yy": 0.6071966088268567,
+      "measurement_shots": 1731,
+      "mode": "bell",
+      "plus": 230,
+      "predecessor_lower": 0.0010002292474054029,
+      "sensitivity": 0.78,
+      "total": 1987,
+      "upper_variance": 0.0009996514142179937
+    },
+    {
+      "calibration_shots": 1024,
+      "lower_yy": 0.7020358044134284,
+      "measurement_shots": 739,
+      "mode": "bell",
+      "plus": 920,
+      "predecessor_lower": 0.001000130579186821,
+      "sensitivity": 0.95,
+      "total": 1763,
+      "upper_variance": 0.0009987772225167441
+    }
+  ],
+  "contrast": "ZZ + XX",
+  "fresh_hardware_queries": 0,
+  "kind": "fixed design and illustrative calibration outcomes",
+  "target_variance": 0.00100001
+}

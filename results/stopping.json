@@ -1,0 +1,59 @@
+{
+  "fresh_hardware_queries": 0,
+  "kind": "CPU simulation with noisy audit",
+  "limits": [
+    64,
+    256,
+    1024,
+    4096
+  ],
+  "paired": {
+    "mean": 0.00035927117866415187,
+    "se": 0.00019656997948520606
+  },
+  "retrain": {
+    "actual": 0.7976137994779857,
+    "average": {
+      "audited": 154530.0,
+      "calibration": 2546.0,
+      "cpu": 0.13030620833333337,
+      "lost": 271.4270833333333,
+      "measurements": 135344.0,
+      "queries": 159.125,
+      "total": 137890.0
+    },
+    "harmful": 0,
+    "held": 0.797232126926945,
+    "mean_regret": 0.0026683058716444378,
+    "passed": true,
+    "stops": {
+      "adopt": 284,
+      "cap": 409,
+      "classical": 363
+    },
+    "within_target": 0.9583333333333334
+  },
+  "reuse": {
+    "actual": 0.7980172992053506,
+    "average": {
+      "audited": 32122.0,
+      "calibration": 250.0,
+      "cpu": 0.03042218749999996,
+      "lost": 31.03125,
+      "measurements": 15232.0,
+      "queries": 15.625,
+      "total": 15482.0
+    },
+    "harmful": 0,
+    "held": 0.7975913981056091,
+    "mean_regret": 0.0022648061442795153,
+    "passed": true,
+    "stops": {
+      "adopt": 310,
+      "cap": 362,
+      "classical": 384
+    },
+    "within_target": 0.9895833333333334
+  },
+  "wall_seconds": 565.0572826659918
+}

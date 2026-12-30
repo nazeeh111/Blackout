@@ -1,0 +1,650 @@
+{
+  "files": [
+    {
+      "blocks": 60,
+      "file": "bell_counts_ibm_fez_psi_minus.csv",
+      "git_blob": "8dd900a379b89fbd39a810cb5dc4a74775e98a6b",
+      "sha256": "e98ca212e457f226d5abe2357d5c0761b077e96d19c7b6799d7c7c25dbcb1dd2"
+    },
+    {
+      "blocks": 75,
+      "file": "bell_counts_torino.csv",
+      "git_blob": "181797735009393b3875d494ad6e512e5518b999",
+      "sha256": "4a98d2238b90337e370acd8c6c0369cda536d90c580cad0befabdfcc7e95b63b"
+    },
+    {
+      "blocks": 30,
+      "file": "bell_counts_torino_old.csv",
+      "git_blob": "34ba8d01f3dc891f29977e7a0e5f6fbf2eca6243",
+      "sha256": "f06e16a8478ca5d592eebfb8c988ce7d0dbe5759af796e71a53254b3e4bcdb0c"
+    },
+    {
+      "blocks": 150,
+      "file": "psi_minus_bell_counts_torino_new.csv",
+      "git_blob": "92689d929d5714f2e1f27fae60afeb385e3ee79a",
+      "sha256": "e4dee3766ee9d735b36bae1b842691f3de3dafa2d0e16d5ffbbc909cb45047f8"
+    }
+  ],
+  "revision": "9a9f0f62118006b32767882374d22331c58180e8",
+  "sessions": {
+    "fez-140-141-8dd900": {
+      "device": "ibm_fez",
+      "equal": {
+        "XX": [
+          44,
+          50,
+          60,
+          46,
+          47
+        ],
+        "YY": [
+          72,
+          81,
+          91,
+          69,
+          65
+        ],
+        "ZZ": [
+          67,
+          66,
+          66,
+          64,
+          69
+        ]
+      },
+      "file": "bell_counts_ibm_fez_psi_minus.csv",
+      "pair": [
+        140,
+        141
+      ],
+      "prepared": "psi_minus"
+    },
+    "fez-25-37-8dd900": {
+      "device": "ibm_fez",
+      "equal": {
+        "XX": [
+          68,
+          69,
+          70,
+          74,
+          64
+        ],
+        "YY": [
+          94,
+          60,
+          73,
+          75,
+          68
+        ],
+        "ZZ": [
+          54,
+          50,
+          43,
+          49,
+          56
+        ]
+      },
+      "file": "bell_counts_ibm_fez_psi_minus.csv",
+      "pair": [
+        25,
+        37
+      ],
+      "prepared": "psi_minus"
+    },
+    "fez-34-35-8dd900": {
+      "device": "ibm_fez",
+      "equal": {
+        "XX": [
+          70,
+          74,
+          74,
+          77,
+          67
+        ],
+        "YY": [
+          96,
+          90,
+          108,
+          93,
+          105
+        ],
+        "ZZ": [
+          63,
+          70,
+          71,
+          65,
+          72
+        ]
+      },
+      "file": "bell_counts_ibm_fez_psi_minus.csv",
+      "pair": [
+        34,
+        35
+      ],
+      "prepared": "psi_minus"
+    },
+    "fez-37-45-8dd900": {
+      "device": "ibm_fez",
+      "equal": {
+        "XX": [
+          90,
+          68,
+          73,
+          61,
+          86
+        ],
+        "YY": [
+          135,
+          114,
+          116,
+          119,
+          129
+        ],
+        "ZZ": [
+          133,
+          103,
+          119,
+          111,
+          105
+        ]
+      },
+      "file": "bell_counts_ibm_fez_psi_minus.csv",
+      "pair": [
+        37,
+        45
+      ],
+      "prepared": "psi_minus"
+    },
+    "torino-0-1-34ba8d": {
+      "device": "ibm_torino",
+      "equal": {
+        "XX": [
+          1761,
+          1759,
+          1749,
+          1747,
+          1764
+        ],
+        "YY": [
+          362,
+          333,
+          385,
+          368,
+          358
+        ],
+        "ZZ": [
+          1769,
+          1737,
+          1797,
+          1765,
+          1750
+        ]
+      },
+      "file": "bell_counts_torino_old.csv",
+      "pair": [
+        0,
+        1
+      ],
+      "prepared": "phi_plus"
+    },
+    "torino-112-124-181797": {
+      "device": "ibm_torino",
+      "equal": {
+        "XX": [
+          1820,
+          1863,
+          1858,
+          1858,
+          1876
+        ],
+        "YY": [
+          268,
+          258,
+          243,
+          254,
+          275
+        ],
+        "ZZ": [
+          1807,
+          1792,
+          1789,
+          1795,
+          1798
+        ]
+      },
+      "file": "bell_counts_torino.csv",
+      "pair": [
+        112,
+        124
+      ],
+      "prepared": "phi_plus"
+    },
+    "torino-12-13-92689d": {
+      "device": "ibm_torino",
+      "equal": {
+        "XX": [
+          80,
+          73,
+          89,
+          81,
+          122
+        ],
+        "XY": [
+          901,
+          964,
+          953,
+          949,
+          950
+        ],
+        "XZ": [
+          1021,
+          995,
+          1029,
+          1027,
+          1007
+        ],
+        "YY": [
+          112,
+          134,
+          114,
+          112,
+          147
+        ],
+        "YZ": [
+          996,
+          1018,
+          1061,
+          992,
+          1014
+        ],
+        "ZZ": [
+          104,
+          100,
+          99,
+          106,
+          107
+        ]
+      },
+      "file": "psi_minus_bell_counts_torino_new.csv",
+      "pair": [
+        12,
+        13
+      ],
+      "prepared": "psi_minus"
+    },
+    "torino-12-18-181797": {
+      "device": "ibm_torino",
+      "equal": {
+        "XX": [
+          1977,
+          1972,
+          1983,
+          1976,
+          1954
+        ],
+        "YY": [
+          117,
+          124,
+          118,
+          115,
+          105
+        ],
+        "ZZ": [
+          1973,
+          1978,
+          1983,
+          1968,
+          1952
+        ]
+      },
+      "file": "bell_counts_torino.csv",
+      "pair": [
+        12,
+        18
+      ],
+      "prepared": "phi_plus"
+    },
+    "torino-12-18-92689d": {
+      "device": "ibm_torino",
+      "equal": {
+        "XX": [
+          129,
+          145,
+          146,
+          136,
+          118
+        ],
+        "XY": [
+          962,
+          961,
+          995,
+          911,
+          928
+        ],
+        "XZ": [
+          1026,
+          1011,
+          1027,
+          1061,
+          994
+        ],
+        "YY": [
+          145,
+          170,
+          165,
+          153,
+          132
+        ],
+        "YZ": [
+          918,
+          966,
+          952,
+          952,
+          982
+        ],
+        "ZZ": [
+          163,
+          131,
+          147,
+          152,
+          150
+        ]
+      },
+      "file": "psi_minus_bell_counts_torino_new.csv",
+      "pair": [
+        12,
+        18
+      ],
+      "prepared": "psi_minus"
+    },
+    "torino-2-3-34ba8d": {
+      "device": "ibm_torino",
+      "equal": {
+        "XX": [
+          1921,
+          1931,
+          1938,
+          1930,
+          1961
+        ],
+        "YY": [
+          139,
+          135,
+          113,
+          128,
+          158
+        ],
+        "ZZ": [
+          1925,
+          1914,
+          1949,
+          1924,
+          1948
+        ]
+      },
+      "file": "bell_counts_torino_old.csv",
+      "pair": [
+        2,
+        3
+      ],
+      "prepared": "phi_plus"
+    },
+    "torino-23-24-181797": {
+      "device": "ibm_torino",
+      "equal": {
+        "XX": [
+          1899,
+          1902,
+          1926,
+          1878,
+          1917
+        ],
+        "YY": [
+          187,
+          160,
+          180,
+          162,
+          140
+        ],
+        "ZZ": [
+          1919,
+          1888,
+          1882,
+          1912,
+          1906
+        ]
+      },
+      "file": "bell_counts_torino.csv",
+      "pair": [
+        23,
+        24
+      ],
+      "prepared": "phi_plus"
+    },
+    "torino-39-40-92689d": {
+      "device": "ibm_torino",
+      "equal": {
+        "XX": [
+          164,
+          147,
+          141,
+          163,
+          135
+        ],
+        "XY": [
+          1030,
+          1000,
+          970,
+          1041,
+          1010
+        ],
+        "XZ": [
+          1001,
+          1053,
+          1057,
+          1006,
+          1068
+        ],
+        "YY": [
+          149,
+          159,
+          172,
+          160,
+          160
+        ],
+        "YZ": [
+          1047,
+          1065,
+          1108,
+          1080,
+          1088
+        ],
+        "ZZ": [
+          84,
+          117,
+          101,
+          90,
+          94
+        ]
+      },
+      "file": "psi_minus_bell_counts_torino_new.csv",
+      "pair": [
+        39,
+        40
+      ],
+      "prepared": "psi_minus"
+    },
+    "torino-80-92-181797": {
+      "device": "ibm_torino",
+      "equal": {
+        "XX": [
+          1959,
+          1958,
+          1972,
+          1981,
+          1936
+        ],
+        "YY": [
+          105,
+          93,
+          100,
+          112,
+          114
+        ],
+        "ZZ": [
+          1977,
+          1971,
+          1961,
+          1966,
+          1974
+        ]
+      },
+      "file": "bell_counts_torino.csv",
+      "pair": [
+        80,
+        92
+      ],
+      "prepared": "phi_plus"
+    },
+    "torino-80-92-92689d": {
+      "device": "ibm_torino",
+      "equal": {
+        "XX": [
+          92,
+          101,
+          101,
+          81,
+          83
+        ],
+        "XY": [
+          1085,
+          1068,
+          1081,
+          1056,
+          1041
+        ],
+        "XZ": [
+          1026,
+          979,
+          986,
+          1027,
+          998
+        ],
+        "YY": [
+          103,
+          109,
+          102,
+          127,
+          91
+        ],
+        "YZ": [
+          1015,
+          971,
+          965,
+          1007,
+          1005
+        ],
+        "ZZ": [
+          81,
+          116,
+          95,
+          98,
+          97
+        ]
+      },
+      "file": "psi_minus_bell_counts_torino_new.csv",
+      "pair": [
+        80,
+        92
+      ],
+      "prepared": "psi_minus"
+    },
+    "torino-87-88-181797": {
+      "device": "ibm_torino",
+      "equal": {
+        "XX": [
+          1807,
+          1810,
+          1822,
+          1835,
+          1799
+        ],
+        "YY": [
+          366,
+          322,
+          386,
+          385,
+          363
+        ],
+        "ZZ": [
+          1735,
+          1720,
+          1721,
+          1688,
+          1712
+        ]
+      },
+      "file": "bell_counts_torino.csv",
+      "pair": [
+        87,
+        88
+      ],
+      "prepared": "phi_plus"
+    },
+    "torino-87-88-92689d": {
+      "device": "ibm_torino",
+      "equal": {
+        "XX": [
+          223,
+          218,
+          225,
+          229,
+          239
+        ],
+        "XY": [
+          1039,
+          980,
+          1013,
+          1023,
+          1031
+        ],
+        "XZ": [
+          961,
+          960,
+          992,
+          1022,
+          964
+        ],
+        "YY": [
+          356,
+          351,
+          353,
+          312,
+          332
+        ],
+        "YZ": [
+          1008,
+          999,
+          1018,
+          1013,
+          982
+        ],
+        "ZZ": [
+          338,
+          357,
+          338,
+          351,
+          324
+        ]
+      },
+      "file": "psi_minus_bell_counts_torino_new.csv",
+      "pair": [
+        87,
+        88
+      ],
+      "prepared": "psi_minus"
+    }
+  },
+  "shots": 2048,
+  "source": "ramkrip/qubitbellchsh"
+}
