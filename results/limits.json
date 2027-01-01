@@ -1,0 +1,3914 @@
+{
+  "alpha": 0.0125,
+  "audit_shots": 4096,
+  "format": "blackout.joint-study/1",
+  "miss": 0.1,
+  "prices": [
+    {
+      "affordable": true,
+      "batch": {
+        "alpha": 0.0125,
+        "calibration_shots": 0,
+        "circuit": {
+          "format": "blackout.circuit/2",
+          "ops": [
+            [
+              "cx",
+              0,
+              1
+            ],
+            [
+              "h",
+              0
+            ]
+          ],
+          "wires": 2
+        },
+        "coin": null,
+        "columns": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "format": "blackout.joint-batch/1",
+        "ledger": "80635ef96a87b56d40aac13d756f0ede6cd7a894fa55694679e994651e4e1a58",
+        "pairs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "query": "d2d260a4c818ff9b96227b2b11154c7f117fb534221e2400d290b686c2359de6",
+        "round": 1,
+        "rule": {
+          "critical": 4,
+          "floor": 1e-08,
+          "left": 636318153653,
+          "right": 636318153657,
+          "tie": 3295077263273091072
+        },
+        "sampling": null,
+        "sha256": "c75e485b28fe1e2e1a12785d9d287bb6dfbc057cee2fc069bc6244a472838603",
+        "shots": 37,
+        "source": "nominal",
+        "stake": null,
+        "terms": [
+          [
+            "X0 X1",
+            0.5
+          ],
+          [
+            "Z0 Z1",
+            -0.5
+          ]
+        ],
+        "threshold": 0.0,
+        "tv": 0.0,
+        "wires": 2
+      },
+      "cap": 1000000,
+      "comparison": {
+        "costs": {
+          "acquisitions": 0,
+          "additional": 0,
+          "archive": 0,
+          "calibration": 0,
+          "measurements": 0,
+          "queries": 0,
+          "remaining": 1000000,
+          "rows_with_loss": 0,
+          "total": 0
+        },
+        "format": "blackout.comparison/2",
+        "inner_width": 1.9999999998,
+        "ledger": "80635ef96a87b56d40aac13d756f0ede6cd7a894fa55694679e994651e4e1a58",
+        "lower": -1.0000000001707106,
+        "missing": [
+          "X0 X1",
+          "Z0 Z1"
+        ],
+        "proof": {
+          "alpha": 0.05,
+          "center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "constraints": [],
+          "contract": {
+            "anytime": true,
+            "archive_bias": 0.0,
+            "archive_calibration": 0,
+            "archive_lost": 0,
+            "batches": [],
+            "origin": "simulation",
+            "tv": 0.0
+          },
+          "wires": 2,
+          "witness": {
+            "bounds": [
+              -1.0000000001707106,
+              1.0000000001707106
+            ],
+            "coefficients": [
+              [],
+              []
+            ],
+            "inner": 1.9999999998,
+            "iterations": 8,
+            "price": 0.0,
+            "score": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "states": [
+              [
+                0.9999999999,
+                -0.9999999999,
+                0.9999999999
+              ],
+              [
+                -0.9999999999,
+                0.9999999999,
+                0.9999999999
+              ]
+            ]
+          },
+          "words": [
+            "X0 X1",
+            "Z0 Z1",
+            "Y0 Y1"
+          ]
+        },
+        "question": {
+          "anchors": [],
+          "approximation": 0.0,
+          "margin": 0.0,
+          "offset": 0.0,
+          "terms": [
+            [
+              "X0 X1",
+              0.5
+            ],
+            [
+              "Z0 Z1",
+              -0.5
+            ]
+          ]
+        },
+        "rank": 2,
+        "source": "nominal",
+        "status": "unresolved",
+        "upper": 1.0000000001707106
+      },
+      "condition": "assumed",
+      "disagreement": 0.2,
+      "exponent": null,
+      "format": "blackout.joint/1",
+      "gain": 0.2,
+      "local": {
+        "critical": 173,
+        "prior": 173,
+        "shots": 307,
+        "tie": 6554199331723549232
+      },
+      "miss": 0.1,
+      "predecessor": [
+        4,
+        623904170424
+      ]
+    },
+    {
+      "affordable": true,
+      "batch": {
+        "alpha": 0.0125,
+        "calibration_shots": 0,
+        "circuit": {
+          "format": "blackout.circuit/2",
+          "ops": [
+            [
+              "cx",
+              0,
+              1
+            ],
+            [
+              "h",
+              0
+            ]
+          ],
+          "wires": 2
+        },
+        "coin": null,
+        "columns": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "format": "blackout.joint-batch/1",
+        "ledger": "80635ef96a87b56d40aac13d756f0ede6cd7a894fa55694679e994651e4e1a58",
+        "pairs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "query": "d2d260a4c818ff9b96227b2b11154c7f117fb534221e2400d290b686c2359de6",
+        "round": 1,
+        "rule": {
+          "critical": 4,
+          "floor": 1e-08,
+          "left": 305782719138,
+          "right": 305782719142,
+          "tie": 5097726815483959296
+        },
+        "sampling": null,
+        "sha256": "17c0498537e4daf04e05a79044480bf5df12f2122a2fef1121c1262fa283f06c",
+        "shots": 75,
+        "source": "nominal",
+        "stake": null,
+        "terms": [
+          [
+            "X0 X1",
+            0.5
+          ],
+          [
+            "Z0 Z1",
+            -0.5
+          ]
+        ],
+        "threshold": 0.0,
+        "tv": 0.0,
+        "wires": 2
+      },
+      "cap": 1000000,
+      "comparison": {
+        "costs": {
+          "acquisitions": 0,
+          "additional": 0,
+          "archive": 0,
+          "calibration": 0,
+          "measurements": 0,
+          "queries": 0,
+          "remaining": 1000000,
+          "rows_with_loss": 0,
+          "total": 0
+        },
+        "format": "blackout.comparison/2",
+        "inner_width": 1.9999999998,
+        "ledger": "80635ef96a87b56d40aac13d756f0ede6cd7a894fa55694679e994651e4e1a58",
+        "lower": -1.0000000001707106,
+        "missing": [
+          "X0 X1",
+          "Z0 Z1"
+        ],
+        "proof": {
+          "alpha": 0.05,
+          "center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "constraints": [],
+          "contract": {
+            "anytime": true,
+            "archive_bias": 0.0,
+            "archive_calibration": 0,
+            "archive_lost": 0,
+            "batches": [],
+            "origin": "simulation",
+            "tv": 0.0
+          },
+          "wires": 2,
+          "witness": {
+            "bounds": [
+              -1.0000000001707106,
+              1.0000000001707106
+            ],
+            "coefficients": [
+              [],
+              []
+            ],
+            "inner": 1.9999999998,
+            "iterations": 8,
+            "price": 0.0,
+            "score": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "states": [
+              [
+                0.9999999999,
+                -0.9999999999,
+                0.9999999999
+              ],
+              [
+                -0.9999999999,
+                0.9999999999,
+                0.9999999999
+              ]
+            ]
+          },
+          "words": [
+            "X0 X1",
+            "Z0 Z1",
+            "Y0 Y1"
+          ]
+        },
+        "question": {
+          "anchors": [],
+          "approximation": 0.0,
+          "margin": 0.0,
+          "offset": 0.0,
+          "terms": [
+            [
+              "X0 X1",
+              0.5
+            ],
+            [
+              "Z0 Z1",
+              -0.5
+            ]
+          ]
+        },
+        "rank": 2,
+        "source": "nominal",
+        "status": "unresolved",
+        "upper": 1.0000000001707106
+      },
+      "condition": "assumed",
+      "disagreement": 0.1,
+      "exponent": null,
+      "format": "blackout.joint/1",
+      "gain": 0.1,
+      "local": {
+        "critical": 658,
+        "prior": 658,
+        "shots": 1238,
+        "tie": 1366112848178856778
+      },
+      "miss": 0.1,
+      "predecessor": [
+        4,
+        303489922057
+      ]
+    },
+    {
+      "affordable": true,
+      "batch": {
+        "alpha": 0.0125,
+        "calibration_shots": 0,
+        "circuit": {
+          "format": "blackout.circuit/2",
+          "ops": [
+            [
+              "cx",
+              0,
+              1
+            ],
+            [
+              "h",
+              0
+            ]
+          ],
+          "wires": 2
+        },
+        "coin": null,
+        "columns": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "format": "blackout.joint-batch/1",
+        "ledger": "80635ef96a87b56d40aac13d756f0ede6cd7a894fa55694679e994651e4e1a58",
+        "pairs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "query": "d2d260a4c818ff9b96227b2b11154c7f117fb534221e2400d290b686c2359de6",
+        "round": 1,
+        "rule": {
+          "critical": 4,
+          "floor": 1e-08,
+          "left": 120225543352,
+          "right": 120225543356,
+          "tie": 5402393187910690816
+        },
+        "sampling": null,
+        "sha256": "8809e91d0f41e18f29ed31d99ba0a1047c8877f905353308f614f83dfb10daed",
+        "shots": 190,
+        "source": "nominal",
+        "stake": null,
+        "terms": [
+          [
+            "X0 X1",
+            0.5
+          ],
+          [
+            "Z0 Z1",
+            -0.5
+          ]
+        ],
+        "threshold": 0.0,
+        "tv": 0.0,
+        "wires": 2
+      },
+      "cap": 1000000,
+      "comparison": {
+        "costs": {
+          "acquisitions": 0,
+          "additional": 0,
+          "archive": 0,
+          "calibration": 0,
+          "measurements": 0,
+          "queries": 0,
+          "remaining": 1000000,
+          "rows_with_loss": 0,
+          "total": 0
+        },
+        "format": "blackout.comparison/2",
+        "inner_width": 1.9999999998,
+        "ledger": "80635ef96a87b56d40aac13d756f0ede6cd7a894fa55694679e994651e4e1a58",
+        "lower": -1.0000000001707106,
+        "missing": [
+          "X0 X1",
+          "Z0 Z1"
+        ],
+        "proof": {
+          "alpha": 0.05,
+          "center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "constraints": [],
+          "contract": {
+            "anytime": true,
+            "archive_bias": 0.0,
+            "archive_calibration": 0,
+            "archive_lost": 0,
+            "batches": [],
+            "origin": "simulation",
+            "tv": 0.0
+          },
+          "wires": 2,
+          "witness": {
+            "bounds": [
+              -1.0000000001707106,
+              1.0000000001707106
+            ],
+            "coefficients": [
+              [],
+              []
+            ],
+            "inner": 1.9999999998,
+            "iterations": 8,
+            "price": 0.0,
+            "score": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "states": [
+              [
+                0.9999999999,
+                -0.9999999999,
+                0.9999999999
+              ],
+              [
+                -0.9999999999,
+                0.9999999999,
+                0.9999999999
+              ]
+            ]
+          },
+          "words": [
+            "X0 X1",
+            "Z0 Z1",
+            "Y0 Y1"
+          ]
+        },
+        "question": {
+          "anchors": [],
+          "approximation": 0.0,
+          "margin": 0.0,
+          "offset": 0.0,
+          "terms": [
+            [
+              "X0 X1",
+              0.5
+            ],
+            [
+              "Z0 Z1",
+              -0.5
+            ]
+          ]
+        },
+        "rank": 2,
+        "source": "nominal",
+        "status": "unresolved",
+        "upper": 1.0000000001707106
+      },
+      "condition": "assumed",
+      "disagreement": 0.04,
+      "exponent": null,
+      "format": "blackout.joint/1",
+      "gain": 0.04,
+      "local": {
+        "critical": 3976,
+        "prior": 3975,
+        "shots": 7754,
+        "tie": 15035726725222054632
+      },
+      "miss": 0.1,
+      "predecessor": [
+        4,
+        119848503457
+      ]
+    },
+    {
+      "affordable": true,
+      "batch": {
+        "alpha": 0.0125,
+        "calibration_shots": 0,
+        "circuit": {
+          "format": "blackout.circuit/2",
+          "ops": [
+            [
+              "cx",
+              0,
+              1
+            ],
+            [
+              "h",
+              0
+            ]
+          ],
+          "wires": 2
+        },
+        "coin": null,
+        "columns": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "format": "blackout.joint-batch/1",
+        "ledger": "80635ef96a87b56d40aac13d756f0ede6cd7a894fa55694679e994651e4e1a58",
+        "pairs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "query": "d2d260a4c818ff9b96227b2b11154c7f117fb534221e2400d290b686c2359de6",
+        "round": 1,
+        "rule": {
+          "critical": 4,
+          "floor": 1e-08,
+          "left": 59717164583,
+          "right": 59717164587,
+          "tie": 5703207429176639488
+        },
+        "sampling": null,
+        "sha256": "2386c83a78b3bae9fed24c1c751f652decfad1d2dd52735390710db08b0be89a",
+        "shots": 381,
+        "source": "nominal",
+        "stake": null,
+        "terms": [
+          [
+            "X0 X1",
+            0.5
+          ],
+          [
+            "Z0 Z1",
+            -0.5
+          ]
+        ],
+        "threshold": 0.0,
+        "tv": 0.0,
+        "wires": 2
+      },
+      "cap": 1000000,
+      "comparison": {
+        "costs": {
+          "acquisitions": 0,
+          "additional": 0,
+          "archive": 0,
+          "calibration": 0,
+          "measurements": 0,
+          "queries": 0,
+          "remaining": 1000000,
+          "rows_with_loss": 0,
+          "total": 0
+        },
+        "format": "blackout.comparison/2",
+        "inner_width": 1.9999999998,
+        "ledger": "80635ef96a87b56d40aac13d756f0ede6cd7a894fa55694679e994651e4e1a58",
+        "lower": -1.0000000001707106,
+        "missing": [
+          "X0 X1",
+          "Z0 Z1"
+        ],
+        "proof": {
+          "alpha": 0.05,
+          "center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "constraints": [],
+          "contract": {
+            "anytime": true,
+            "archive_bias": 0.0,
+            "archive_calibration": 0,
+            "archive_lost": 0,
+            "batches": [],
+            "origin": "simulation",
+            "tv": 0.0
+          },
+          "wires": 2,
+          "witness": {
+            "bounds": [
+              -1.0000000001707106,
+              1.0000000001707106
+            ],
+            "coefficients": [
+              [],
+              []
+            ],
+            "inner": 1.9999999998,
+            "iterations": 8,
+            "price": 0.0,
+            "score": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "states": [
+              [
+                0.9999999999,
+                -0.9999999999,
+                0.9999999999
+              ],
+              [
+                -0.9999999999,
+                0.9999999999,
+                0.9999999999
+              ]
+            ]
+          },
+          "words": [
+            "X0 X1",
+            "Z0 Z1",
+            "Y0 Y1"
+          ]
+        },
+        "question": {
+          "anchors": [],
+          "approximation": 0.0,
+          "margin": 0.0,
+          "offset": 0.0,
+          "terms": [
+            [
+              "X0 X1",
+              0.5
+            ],
+            [
+              "Z0 Z1",
+              -0.5
+            ]
+          ]
+        },
+        "rank": 2,
+        "source": "nominal",
+        "status": "unresolved",
+        "upper": 1.0000000001707106
+      },
+      "condition": "assumed",
+      "disagreement": 0.02,
+      "exponent": null,
+      "format": "blackout.joint/1",
+      "gain": 0.02,
+      "local": {
+        "critical": 15709,
+        "prior": 15709,
+        "shots": 31024,
+        "tie": 1931931366083085874
+      },
+      "miss": 0.1,
+      "predecessor": [
+        4,
+        59627484036
+      ]
+    },
+    {
+      "affordable": true,
+      "batch": {
+        "alpha": 0.0125,
+        "calibration_shots": 0,
+        "circuit": {
+          "format": "blackout.circuit/2",
+          "ops": [
+            [
+              "cx",
+              0,
+              1
+            ],
+            [
+              "h",
+              0
+            ]
+          ],
+          "wires": 2
+        },
+        "coin": null,
+        "columns": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "format": "blackout.joint-batch/1",
+        "ledger": "80635ef96a87b56d40aac13d756f0ede6cd7a894fa55694679e994651e4e1a58",
+        "pairs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "query": "d2d260a4c818ff9b96227b2b11154c7f117fb534221e2400d290b686c2359de6",
+        "round": 1,
+        "rule": {
+          "critical": 4,
+          "floor": 1e-08,
+          "left": 29762622536,
+          "right": 29762622540,
+          "tie": 5850101027690027008
+        },
+        "sampling": null,
+        "sha256": "7e3f84926ab137ef25678ff13aab517849461172a85e3682cef1c9694cfb09c0",
+        "shots": 763,
+        "source": "nominal",
+        "stake": null,
+        "terms": [
+          [
+            "X0 X1",
+            0.5
+          ],
+          [
+            "Z0 Z1",
+            -0.5
+          ]
+        ],
+        "threshold": 0.0,
+        "tv": 0.0,
+        "wires": 2
+      },
+      "cap": 1000000,
+      "comparison": {
+        "costs": {
+          "acquisitions": 0,
+          "additional": 0,
+          "archive": 0,
+          "calibration": 0,
+          "measurements": 0,
+          "queries": 0,
+          "remaining": 1000000,
+          "rows_with_loss": 0,
+          "total": 0
+        },
+        "format": "blackout.comparison/2",
+        "inner_width": 1.9999999998,
+        "ledger": "80635ef96a87b56d40aac13d756f0ede6cd7a894fa55694679e994651e4e1a58",
+        "lower": -1.0000000001707106,
+        "missing": [
+          "X0 X1",
+          "Z0 Z1"
+        ],
+        "proof": {
+          "alpha": 0.05,
+          "center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "constraints": [],
+          "contract": {
+            "anytime": true,
+            "archive_bias": 0.0,
+            "archive_calibration": 0,
+            "archive_lost": 0,
+            "batches": [],
+            "origin": "simulation",
+            "tv": 0.0
+          },
+          "wires": 2,
+          "witness": {
+            "bounds": [
+              -1.0000000001707106,
+              1.0000000001707106
+            ],
+            "coefficients": [
+              [],
+              []
+            ],
+            "inner": 1.9999999998,
+            "iterations": 8,
+            "price": 0.0,
+            "score": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "states": [
+              [
+                0.9999999999,
+                -0.9999999999,
+                0.9999999999
+              ],
+              [
+                -0.9999999999,
+                0.9999999999,
+                0.9999999999
+              ]
+            ]
+          },
+          "words": [
+            "X0 X1",
+            "Z0 Z1",
+            "Y0 Y1"
+          ]
+        },
+        "question": {
+          "anchors": [],
+          "approximation": 0.0,
+          "margin": 0.0,
+          "offset": 0.0,
+          "terms": [
+            [
+              "X0 X1",
+              0.5
+            ],
+            [
+              "Z0 Z1",
+              -0.5
+            ]
+          ]
+        },
+        "rank": 2,
+        "source": "nominal",
+        "status": "unresolved",
+        "upper": 1.0000000001707106
+      },
+      "condition": "assumed",
+      "disagreement": 0.01,
+      "exponent": null,
+      "format": "blackout.joint/1",
+      "gain": 0.01,
+      "local": {
+        "critical": 62449,
+        "prior": 62449,
+        "shots": 124109,
+        "tie": 3449754436379389828
+      },
+      "miss": 0.1,
+      "predecessor": [
+        4,
+        29740744008
+      ]
+    },
+    {
+      "affordable": true,
+      "batch": {
+        "alpha": 0.0125,
+        "calibration_shots": 0,
+        "circuit": {
+          "format": "blackout.circuit/2",
+          "ops": [
+            [
+              "cx",
+              0,
+              1
+            ],
+            [
+              "h",
+              0
+            ]
+          ],
+          "wires": 2
+        },
+        "coin": null,
+        "columns": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "format": "blackout.joint-batch/1",
+        "ledger": "80635ef96a87b56d40aac13d756f0ede6cd7a894fa55694679e994651e4e1a58",
+        "pairs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "query": "d2d260a4c818ff9b96227b2b11154c7f117fb534221e2400d290b686c2359de6",
+        "round": 1,
+        "rule": {
+          "critical": 4,
+          "floor": 1e-08,
+          "left": 14857672628,
+          "right": 14857672632,
+          "tie": 5922699022656325632
+        },
+        "sampling": null,
+        "sha256": "933f9c413f38a6b0055cfdcfbf442857b064109dfb4c2b8a8e5fe736892395e0",
+        "shots": 1527,
+        "source": "nominal",
+        "stake": null,
+        "terms": [
+          [
+            "X0 X1",
+            0.5
+          ],
+          [
+            "Z0 Z1",
+            -0.5
+          ]
+        ],
+        "threshold": 0.0,
+        "tv": 0.0,
+        "wires": 2
+      },
+      "cap": 1000000,
+      "comparison": {
+        "costs": {
+          "acquisitions": 0,
+          "additional": 0,
+          "archive": 0,
+          "calibration": 0,
+          "measurements": 0,
+          "queries": 0,
+          "remaining": 1000000,
+          "rows_with_loss": 0,
+          "total": 0
+        },
+        "format": "blackout.comparison/2",
+        "inner_width": 1.9999999998,
+        "ledger": "80635ef96a87b56d40aac13d756f0ede6cd7a894fa55694679e994651e4e1a58",
+        "lower": -1.0000000001707106,
+        "missing": [
+          "X0 X1",
+          "Z0 Z1"
+        ],
+        "proof": {
+          "alpha": 0.05,
+          "center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "constraints": [],
+          "contract": {
+            "anytime": true,
+            "archive_bias": 0.0,
+            "archive_calibration": 0,
+            "archive_lost": 0,
+            "batches": [],
+            "origin": "simulation",
+            "tv": 0.0
+          },
+          "wires": 2,
+          "witness": {
+            "bounds": [
+              -1.0000000001707106,
+              1.0000000001707106
+            ],
+            "coefficients": [
+              [],
+              []
+            ],
+            "inner": 1.9999999998,
+            "iterations": 8,
+            "price": 0.0,
+            "score": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "states": [
+              [
+                0.9999999999,
+                -0.9999999999,
+                0.9999999999
+              ],
+              [
+                -0.9999999999,
+                0.9999999999,
+                0.9999999999
+              ]
+            ]
+          },
+          "words": [
+            "X0 X1",
+            "Z0 Z1",
+            "Y0 Y1"
+          ]
+        },
+        "question": {
+          "anchors": [],
+          "approximation": 0.0,
+          "margin": 0.0,
+          "offset": 0.0,
+          "terms": [
+            [
+              "X0 X1",
+              0.5
+            ],
+            [
+              "Z0 Z1",
+              -0.5
+            ]
+          ]
+        },
+        "rank": 2,
+        "source": "nominal",
+        "status": "unresolved",
+        "upper": 1.0000000001707106
+      },
+      "condition": "assumed",
+      "disagreement": 0.005,
+      "exponent": null,
+      "format": "blackout.joint/1",
+      "gain": 0.005,
+      "local": {
+        "critical": 249012,
+        "prior": 249012,
+        "shots": 496445,
+        "tie": 6760091075328533938
+      },
+      "miss": 0.1,
+      "predecessor": [
+        4,
+        14852268854
+      ]
+    },
+    {
+      "affordable": true,
+      "batch": {
+        "alpha": 0.0125,
+        "calibration_shots": 0,
+        "circuit": {
+          "format": "blackout.circuit/2",
+          "ops": [
+            [
+              "cx",
+              0,
+              1
+            ],
+            [
+              "h",
+              0
+            ]
+          ],
+          "wires": 2
+        },
+        "coin": null,
+        "columns": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "format": "blackout.joint-batch/1",
+        "ledger": "80635ef96a87b56d40aac13d756f0ede6cd7a894fa55694679e994651e4e1a58",
+        "pairs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "query": "d2d260a4c818ff9b96227b2b11154c7f117fb534221e2400d290b686c2359de6",
+        "round": 1,
+        "rule": null,
+        "sampling": null,
+        "sha256": "5895abe4f6847dc73acf7fd2ad9b382c4c92d38c63d5b9b2f6bb78c966493926",
+        "shots": 1332,
+        "source": "nominal",
+        "stake": 0.9999989999999965,
+        "terms": [
+          [
+            "X0 X1",
+            0.5
+          ],
+          [
+            "Z0 Z1",
+            -0.5
+          ]
+        ],
+        "threshold": 0.0,
+        "tv": 0.0,
+        "wires": 2
+      },
+      "cap": 1000000,
+      "comparison": {
+        "costs": {
+          "acquisitions": 0,
+          "additional": 0,
+          "archive": 0,
+          "calibration": 0,
+          "measurements": 0,
+          "queries": 0,
+          "remaining": 1000000,
+          "rows_with_loss": 0,
+          "total": 0
+        },
+        "format": "blackout.comparison/2",
+        "inner_width": 1.9999999998,
+        "ledger": "80635ef96a87b56d40aac13d756f0ede6cd7a894fa55694679e994651e4e1a58",
+        "lower": -1.0000000001707106,
+        "missing": [
+          "X0 X1",
+          "Z0 Z1"
+        ],
+        "proof": {
+          "alpha": 0.05,
+          "center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "constraints": [],
+          "contract": {
+            "anytime": true,
+            "archive_bias": 0.0,
+            "archive_calibration": 0,
+            "archive_lost": 0,
+            "batches": [],
+            "origin": "simulation",
+            "tv": 0.0
+          },
+          "wires": 2,
+          "witness": {
+            "bounds": [
+              -1.0000000001707106,
+              1.0000000001707106
+            ],
+            "coefficients": [
+              [],
+              []
+            ],
+            "inner": 1.9999999998,
+            "iterations": 8,
+            "price": 0.0,
+            "score": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "states": [
+              [
+                0.9999999999,
+                -0.9999999999,
+                0.9999999999
+              ],
+              [
+                -0.9999999999,
+                0.9999999999,
+                0.9999999999
+              ]
+            ]
+          },
+          "words": [
+            "X0 X1",
+            "Z0 Z1",
+            "Y0 Y1"
+          ]
+        },
+        "question": {
+          "anchors": [],
+          "approximation": 0.0,
+          "margin": 0.0,
+          "offset": 0.0,
+          "terms": [
+            [
+              "X0 X1",
+              0.5
+            ],
+            [
+              "Z0 Z1",
+              -0.5
+            ]
+          ]
+        },
+        "rank": 2,
+        "source": "nominal",
+        "status": "unresolved",
+        "upper": 1.0000000001707106
+      },
+      "condition": "assumed",
+      "disagreement": 0.01,
+      "exponent": 1.0744610389479394,
+      "format": "blackout.joint/1",
+      "gain": 0.01,
+      "local": {
+        "critical": 62449,
+        "prior": 62449,
+        "shots": 124109,
+        "tie": 3449754436379389828
+      },
+      "miss": 0.1,
+      "predecessor": null
+    },
+    {
+      "affordable": true,
+      "batch": {
+        "alpha": 0.0125,
+        "calibration_shots": 0,
+        "circuit": {
+          "format": "blackout.circuit/2",
+          "ops": [
+            [
+              "cx",
+              0,
+              1
+            ],
+            [
+              "h",
+              0
+            ]
+          ],
+          "wires": 2
+        },
+        "coin": null,
+        "columns": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "format": "blackout.joint-batch/1",
+        "ledger": "80635ef96a87b56d40aac13d756f0ede6cd7a894fa55694679e994651e4e1a58",
+        "pairs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "query": "d2d260a4c818ff9b96227b2b11154c7f117fb534221e2400d290b686c2359de6",
+        "round": 1,
+        "rule": null,
+        "sampling": null,
+        "sha256": "863fee0341b5b87f5cc210fe4b2ab1617cade8db598513396b1602639207af54",
+        "shots": 12909,
+        "source": "nominal",
+        "stake": 0.11583531305102338,
+        "terms": [
+          [
+            "X0 X1",
+            0.5
+          ],
+          [
+            "Z0 Z1",
+            -0.5
+          ]
+        ],
+        "threshold": 0.0,
+        "tv": 0.0,
+        "wires": 2
+      },
+      "cap": 1000000,
+      "comparison": {
+        "costs": {
+          "acquisitions": 0,
+          "additional": 0,
+          "archive": 0,
+          "calibration": 0,
+          "measurements": 0,
+          "queries": 0,
+          "remaining": 1000000,
+          "rows_with_loss": 0,
+          "total": 0
+        },
+        "format": "blackout.comparison/2",
+        "inner_width": 1.9999999998,
+        "ledger": "80635ef96a87b56d40aac13d756f0ede6cd7a894fa55694679e994651e4e1a58",
+        "lower": -1.0000000001707106,
+        "missing": [
+          "X0 X1",
+          "Z0 Z1"
+        ],
+        "proof": {
+          "alpha": 0.05,
+          "center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "constraints": [],
+          "contract": {
+            "anytime": true,
+            "archive_bias": 0.0,
+            "archive_calibration": 0,
+            "archive_lost": 0,
+            "batches": [],
+            "origin": "simulation",
+            "tv": 0.0
+          },
+          "wires": 2,
+          "witness": {
+            "bounds": [
+              -1.0000000001707106,
+              1.0000000001707106
+            ],
+            "coefficients": [
+              [],
+              []
+            ],
+            "inner": 1.9999999998,
+            "iterations": 8,
+            "price": 0.0,
+            "score": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "states": [
+              [
+                0.9999999999,
+                -0.9999999999,
+                0.9999999999
+              ],
+              [
+                -0.9999999999,
+                0.9999999999,
+                0.9999999999
+              ]
+            ]
+          },
+          "words": [
+            "X0 X1",
+            "Z0 Z1",
+            "Y0 Y1"
+          ]
+        },
+        "question": {
+          "anchors": [],
+          "approximation": 0.0,
+          "margin": 0.0,
+          "offset": 0.0,
+          "terms": [
+            [
+              "X0 X1",
+              0.5
+            ],
+            [
+              "Z0 Z1",
+              -0.5
+            ]
+          ]
+        },
+        "rank": 2,
+        "source": "nominal",
+        "status": "unresolved",
+        "upper": 1.0000000001707106
+      },
+      "condition": "assumed",
+      "disagreement": 0.05,
+      "exponent": 0.7423231169791089,
+      "format": "blackout.joint/1",
+      "gain": 0.01,
+      "local": {
+        "critical": 62449,
+        "prior": 62449,
+        "shots": 124109,
+        "tie": 3449754436379389828
+      },
+      "miss": 0.1,
+      "predecessor": null
+    },
+    {
+      "affordable": true,
+      "batch": {
+        "alpha": 0.0125,
+        "calibration_shots": 0,
+        "circuit": {
+          "format": "blackout.circuit/2",
+          "ops": [
+            [
+              "cx",
+              0,
+              1
+            ],
+            [
+              "h",
+              0
+            ]
+          ],
+          "wires": 2
+        },
+        "coin": null,
+        "columns": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "format": "blackout.joint-batch/1",
+        "ledger": "80635ef96a87b56d40aac13d756f0ede6cd7a894fa55694679e994651e4e1a58",
+        "pairs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "query": "d2d260a4c818ff9b96227b2b11154c7f117fb534221e2400d290b686c2359de6",
+        "round": 1,
+        "rule": null,
+        "sampling": null,
+        "sha256": "dbe35bcfeba63eeb85fe035c9a7243d2d91882fd257866810da3bf3b21cc3706",
+        "shots": 52123,
+        "source": "nominal",
+        "stake": 0.028713373159543476,
+        "terms": [
+          [
+            "X0 X1",
+            0.5
+          ],
+          [
+            "Z0 Z1",
+            -0.5
+          ]
+        ],
+        "threshold": 0.0,
+        "tv": 0.0,
+        "wires": 2
+      },
+      "cap": 1000000,
+      "comparison": {
+        "costs": {
+          "acquisitions": 0,
+          "additional": 0,
+          "archive": 0,
+          "calibration": 0,
+          "measurements": 0,
+          "queries": 0,
+          "remaining": 1000000,
+          "rows_with_loss": 0,
+          "total": 0
+        },
+        "format": "blackout.comparison/2",
+        "inner_width": 1.9999999998,
+        "ledger": "80635ef96a87b56d40aac13d756f0ede6cd7a894fa55694679e994651e4e1a58",
+        "lower": -1.0000000001707106,
+        "missing": [
+          "X0 X1",
+          "Z0 Z1"
+        ],
+        "proof": {
+          "alpha": 0.05,
+          "center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "constraints": [],
+          "contract": {
+            "anytime": true,
+            "archive_bias": 0.0,
+            "archive_calibration": 0,
+            "archive_lost": 0,
+            "batches": [],
+            "origin": "simulation",
+            "tv": 0.0
+          },
+          "wires": 2,
+          "witness": {
+            "bounds": [
+              -1.0000000001707106,
+              1.0000000001707106
+            ],
+            "coefficients": [
+              [],
+              []
+            ],
+            "inner": 1.9999999998,
+            "iterations": 8,
+            "price": 0.0,
+            "score": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "states": [
+              [
+                0.9999999999,
+                -0.9999999999,
+                0.9999999999
+              ],
+              [
+                -0.9999999999,
+                0.9999999999,
+                0.9999999999
+              ]
+            ]
+          },
+          "words": [
+            "X0 X1",
+            "Z0 Z1",
+            "Y0 Y1"
+          ]
+        },
+        "question": {
+          "anchors": [],
+          "approximation": 0.0,
+          "margin": 0.0,
+          "offset": 0.0,
+          "terms": [
+            [
+              "X0 X1",
+              0.5
+            ],
+            [
+              "Z0 Z1",
+              -0.5
+            ]
+          ]
+        },
+        "rank": 2,
+        "source": "nominal",
+        "status": "unresolved",
+        "upper": 1.0000000001707106
+      },
+      "condition": "assumed",
+      "disagreement": 0.2,
+      "exponent": 0.7423231169791089,
+      "format": "blackout.joint/1",
+      "gain": 0.01,
+      "local": {
+        "critical": 62449,
+        "prior": 62449,
+        "shots": 124109,
+        "tie": 3449754436379389828
+      },
+      "miss": 0.1,
+      "predecessor": null
+    },
+    {
+      "affordable": true,
+      "batch": {
+        "alpha": 0.0125,
+        "calibration_shots": 0,
+        "circuit": {
+          "format": "blackout.circuit/2",
+          "ops": [
+            [
+              "cx",
+              0,
+              1
+            ],
+            [
+              "h",
+              0
+            ]
+          ],
+          "wires": 2
+        },
+        "coin": null,
+        "columns": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "format": "blackout.joint-batch/1",
+        "ledger": "80635ef96a87b56d40aac13d756f0ede6cd7a894fa55694679e994651e4e1a58",
+        "pairs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "query": "d2d260a4c818ff9b96227b2b11154c7f117fb534221e2400d290b686c2359de6",
+        "round": 1,
+        "rule": null,
+        "sampling": null,
+        "sha256": "7bbaeb2707c1e9cfe2ce767e7baefccb5166f1522fc93c37100f4698cf37cec5",
+        "shots": 260779,
+        "source": "nominal",
+        "stake": 0.005739591836632864,
+        "terms": [
+          [
+            "X0 X1",
+            0.5
+          ],
+          [
+            "Z0 Z1",
+            -0.5
+          ]
+        ],
+        "threshold": 0.0,
+        "tv": 0.0,
+        "wires": 2
+      },
+      "cap": 1000000,
+      "comparison": {
+        "costs": {
+          "acquisitions": 0,
+          "additional": 0,
+          "archive": 0,
+          "calibration": 0,
+          "measurements": 0,
+          "queries": 0,
+          "remaining": 1000000,
+          "rows_with_loss": 0,
+          "total": 0
+        },
+        "format": "blackout.comparison/2",
+        "inner_width": 1.9999999998,
+        "ledger": "80635ef96a87b56d40aac13d756f0ede6cd7a894fa55694679e994651e4e1a58",
+        "lower": -1.0000000001707106,
+        "missing": [
+          "X0 X1",
+          "Z0 Z1"
+        ],
+        "proof": {
+          "alpha": 0.05,
+          "center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "constraints": [],
+          "contract": {
+            "anytime": true,
+            "archive_bias": 0.0,
+            "archive_calibration": 0,
+            "archive_lost": 0,
+            "batches": [],
+            "origin": "simulation",
+            "tv": 0.0
+          },
+          "wires": 2,
+          "witness": {
+            "bounds": [
+              -1.0000000001707106,
+              1.0000000001707106
+            ],
+            "coefficients": [
+              [],
+              []
+            ],
+            "inner": 1.9999999998,
+            "iterations": 8,
+            "price": 0.0,
+            "score": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "states": [
+              [
+                0.9999999999,
+                -0.9999999999,
+                0.9999999999
+              ],
+              [
+                -0.9999999999,
+                0.9999999999,
+                0.9999999999
+              ]
+            ]
+          },
+          "words": [
+            "X0 X1",
+            "Z0 Z1",
+            "Y0 Y1"
+          ]
+        },
+        "question": {
+          "anchors": [],
+          "approximation": 0.0,
+          "margin": 0.0,
+          "offset": 0.0,
+          "terms": [
+            [
+              "X0 X1",
+              0.5
+            ],
+            [
+              "Z0 Z1",
+              -0.5
+            ]
+          ]
+        },
+        "rank": 2,
+        "source": "nominal",
+        "status": "unresolved",
+        "upper": 1.0000000001707106
+      },
+      "condition": "assumed",
+      "disagreement": 1.0,
+      "exponent": 0.7423231169791089,
+      "format": "blackout.joint/1",
+      "gain": 0.01,
+      "local": {
+        "critical": 62449,
+        "prior": 62449,
+        "shots": 124109,
+        "tie": 3449754436379389828
+      },
+      "miss": 0.1,
+      "predecessor": null
+    }
+  ],
+  "records": [
+    {
+      "audit": 0.0048828125,
+      "family": "positive",
+      "gain": 0.01,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 42,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 20480
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 636900
+    },
+    {
+      "audit": 0.00732421875,
+      "family": "positive",
+      "gain": 0.01,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 82,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 40960
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 636901
+    },
+    {
+      "audit": 0.01220703125,
+      "family": "positive",
+      "gain": 0.01,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 408,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 207872
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 636902
+    },
+    {
+      "audit": 0.00341796875,
+      "family": "positive",
+      "gain": 0.01,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 70,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 34816
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 636903
+    },
+    {
+      "audit": -0.00244140625,
+      "family": "positive",
+      "gain": 0.01,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 104,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 52224
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 636904
+    },
+    {
+      "audit": 0.01708984375,
+      "family": "positive",
+      "gain": 0.01,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 176,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 89088
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 636905
+    },
+    {
+      "audit": 0.02734375,
+      "family": "positive",
+      "gain": 0.01,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 108,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 54272
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 636906
+    },
+    {
+      "audit": 0.01025390625,
+      "family": "positive",
+      "gain": 0.01,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 88,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 44032
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 636907
+    },
+    {
+      "audit": 0.00537109375,
+      "family": "positive",
+      "gain": 0.01,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 160,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 80896
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 636908
+    },
+    {
+      "audit": 0.00830078125,
+      "family": "positive",
+      "gain": 0.01,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 204,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 103424
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 636909
+    },
+    {
+      "audit": 0.01123046875,
+      "family": "positive",
+      "gain": 0.01,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 342,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 174080
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 636910
+    },
+    {
+      "audit": -0.001953125,
+      "family": "positive",
+      "gain": 0.01,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 334,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 169984
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 636911
+    },
+    {
+      "audit": 0.01220703125,
+      "family": "positive",
+      "gain": 0.01,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 240,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 121856
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 636912
+    },
+    {
+      "audit": 0.0107421875,
+      "family": "positive",
+      "gain": 0.01,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 92,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 46080
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 636913
+    },
+    {
+      "audit": -0.0107421875,
+      "family": "positive",
+      "gain": 0.01,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 202,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 102400
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 636914
+    },
+    {
+      "audit": 0.02099609375,
+      "family": "positive",
+      "gain": 0.01,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 76,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 37888
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 636915
+    },
+    {
+      "audit": -0.01806640625,
+      "family": "positive",
+      "gain": 0.01,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 286,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 145408
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 636916
+    },
+    {
+      "audit": 0.0234375,
+      "family": "positive",
+      "gain": 0.01,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 210,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 106496
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 636917
+    },
+    {
+      "audit": 0.04248046875,
+      "family": "positive",
+      "gain": 0.01,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 98,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 49152
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 636918
+    },
+    {
+      "audit": -0.00830078125,
+      "family": "positive",
+      "gain": 0.01,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 72,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 35840
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 636919
+    },
+    {
+      "audit": 0.0107421875,
+      "family": "positive",
+      "gain": 0.01,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 80,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 39936
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 636920
+    },
+    {
+      "audit": 0.01513671875,
+      "family": "positive",
+      "gain": 0.01,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 212,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 107520
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 636921
+    },
+    {
+      "audit": 0.013671875,
+      "family": "positive",
+      "gain": 0.01,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 182,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 92160
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 636922
+    },
+    {
+      "audit": 0.00439453125,
+      "family": "positive",
+      "gain": 0.01,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 48,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 23552
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 636923
+    },
+    {
+      "audit": 0.00244140625,
+      "family": "positive",
+      "gain": 0.01,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 276,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 140288
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 636924
+    },
+    {
+      "audit": 0.0302734375,
+      "family": "positive",
+      "gain": 0.01,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 76,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 37888
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 636925
+    },
+    {
+      "audit": -0.001953125,
+      "family": "positive",
+      "gain": 0.01,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 88,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 44032
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 636926
+    },
+    {
+      "audit": 0.0078125,
+      "family": "positive",
+      "gain": 0.01,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 138,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 69632
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 636927
+    },
+    {
+      "audit": -0.0205078125,
+      "family": "positive",
+      "gain": 0.01,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 148,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 74752
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 636928
+    },
+    {
+      "audit": 0.0224609375,
+      "family": "positive",
+      "gain": 0.01,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 108,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 54272
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 636929
+    },
+    {
+      "audit": 0.013671875,
+      "family": "positive",
+      "gain": 0.01,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 64,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 31744
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 636930
+    },
+    {
+      "audit": 0.01123046875,
+      "family": "positive",
+      "gain": 0.01,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 62,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 30720
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 636931
+    },
+    {
+      "audit": -0.00732421875,
+      "family": "null",
+      "gain": 0.0,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 44,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 21504
+        }
+      },
+      "mismatch": 0.00677,
+      "seed": 636932
+    },
+    {
+      "audit": -0.0029296875,
+      "family": "null",
+      "gain": 0.0,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 122,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 61440
+        }
+      },
+      "mismatch": 0.00677,
+      "seed": 636933
+    },
+    {
+      "audit": -0.0126953125,
+      "family": "null",
+      "gain": 0.0,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 28,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 13312
+        }
+      },
+      "mismatch": 0.00677,
+      "seed": 636934
+    },
+    {
+      "audit": 0.02734375,
+      "family": "null",
+      "gain": 0.0,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 102,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 51200
+        }
+      },
+      "mismatch": 0.00677,
+      "seed": 636935
+    },
+    {
+      "audit": -0.0107421875,
+      "family": "null",
+      "gain": 0.0,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 36,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 17408
+        }
+      },
+      "mismatch": 0.00677,
+      "seed": 636936
+    },
+    {
+      "audit": 0.0205078125,
+      "family": "null",
+      "gain": 0.0,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 44,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 21504
+        }
+      },
+      "mismatch": 0.00677,
+      "seed": 636937
+    },
+    {
+      "audit": 0.03515625,
+      "family": "null",
+      "gain": 0.0,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 28,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 13312
+        }
+      },
+      "mismatch": 0.00677,
+      "seed": 636938
+    },
+    {
+      "audit": 0.02685546875,
+      "family": "null",
+      "gain": 0.0,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 148,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 74752
+        }
+      },
+      "mismatch": 0.00677,
+      "seed": 636939
+    },
+    {
+      "audit": -0.013671875,
+      "family": "null",
+      "gain": 0.0,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 102,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 51200
+        }
+      },
+      "mismatch": 0.00677,
+      "seed": 636940
+    },
+    {
+      "audit": 0.0166015625,
+      "family": "null",
+      "gain": 0.0,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 56,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 27648
+        }
+      },
+      "mismatch": 0.00677,
+      "seed": 636941
+    },
+    {
+      "audit": 0.00830078125,
+      "family": "null",
+      "gain": 0.0,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 126,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 63488
+        }
+      },
+      "mismatch": 0.00677,
+      "seed": 636942
+    },
+    {
+      "audit": 0.01220703125,
+      "family": "null",
+      "gain": 0.0,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 54,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 26624
+        }
+      },
+      "mismatch": 0.00677,
+      "seed": 636943
+    },
+    {
+      "audit": 0.00390625,
+      "family": "null",
+      "gain": 0.0,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 324,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 164864
+        }
+      },
+      "mismatch": 0.00677,
+      "seed": 636944
+    },
+    {
+      "audit": -0.02099609375,
+      "family": "null",
+      "gain": 0.0,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 72,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 35840
+        }
+      },
+      "mismatch": 0.00677,
+      "seed": 636945
+    },
+    {
+      "audit": 0.01318359375,
+      "family": "null",
+      "gain": 0.0,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 74,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 36864
+        }
+      },
+      "mismatch": 0.00677,
+      "seed": 636946
+    },
+    {
+      "audit": -0.0107421875,
+      "family": "null",
+      "gain": 0.0,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 30,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 14336
+        }
+      },
+      "mismatch": 0.00677,
+      "seed": 636947
+    },
+    {
+      "audit": 0.00341796875,
+      "family": "null",
+      "gain": 0.0,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 26,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 12288
+        }
+      },
+      "mismatch": 0.00677,
+      "seed": 636948
+    },
+    {
+      "audit": -0.017578125,
+      "family": "null",
+      "gain": 0.0,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 116,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 58368
+        }
+      },
+      "mismatch": 0.00677,
+      "seed": 636949
+    },
+    {
+      "audit": -0.0068359375,
+      "family": "null",
+      "gain": 0.0,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 110,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 55296
+        }
+      },
+      "mismatch": 0.00677,
+      "seed": 636950
+    },
+    {
+      "audit": -0.0078125,
+      "family": "null",
+      "gain": 0.0,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 52,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 25600
+        }
+      },
+      "mismatch": 0.00677,
+      "seed": 636951
+    },
+    {
+      "audit": 0.013671875,
+      "family": "null",
+      "gain": 0.0,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 108,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 54272
+        }
+      },
+      "mismatch": 0.00677,
+      "seed": 636952
+    },
+    {
+      "audit": 0.00048828125,
+      "family": "null",
+      "gain": 0.0,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 146,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 73728
+        }
+      },
+      "mismatch": 0.00677,
+      "seed": 636953
+    },
+    {
+      "audit": -0.01806640625,
+      "family": "null",
+      "gain": 0.0,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 38,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 18432
+        }
+      },
+      "mismatch": 0.00677,
+      "seed": 636954
+    },
+    {
+      "audit": -0.03564453125,
+      "family": "null",
+      "gain": 0.0,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 70,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 34816
+        }
+      },
+      "mismatch": 0.00677,
+      "seed": 636955
+    },
+    {
+      "audit": 0.01220703125,
+      "family": "null",
+      "gain": 0.0,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 60,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 29696
+        }
+      },
+      "mismatch": 0.00677,
+      "seed": 636956
+    },
+    {
+      "audit": 0.00390625,
+      "family": "null",
+      "gain": 0.0,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 76,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 37888
+        }
+      },
+      "mismatch": 0.00677,
+      "seed": 636957
+    },
+    {
+      "audit": -0.01025390625,
+      "family": "null",
+      "gain": 0.0,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 168,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 84992
+        }
+      },
+      "mismatch": 0.00677,
+      "seed": 636958
+    },
+    {
+      "audit": 0.00634765625,
+      "family": "null",
+      "gain": 0.0,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 70,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 34816
+        }
+      },
+      "mismatch": 0.00677,
+      "seed": 636959
+    },
+    {
+      "audit": 0.01806640625,
+      "family": "null",
+      "gain": 0.0,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 56,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 27648
+        }
+      },
+      "mismatch": 0.00677,
+      "seed": 636960
+    },
+    {
+      "audit": 0.00390625,
+      "family": "null",
+      "gain": 0.0,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 50,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 24576
+        }
+      },
+      "mismatch": 0.00677,
+      "seed": 636961
+    },
+    {
+      "audit": -0.00244140625,
+      "family": "null",
+      "gain": 0.0,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 60,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 29696
+        }
+      },
+      "mismatch": 0.00677,
+      "seed": 636962
+    },
+    {
+      "audit": -0.0126953125,
+      "family": "null",
+      "gain": 0.0,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 42,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 20480
+        }
+      },
+      "mismatch": 0.00677,
+      "seed": 636963
+    },
+    {
+      "audit": -0.0048828125,
+      "family": "wrong_forecast",
+      "gain": 0.01,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 192,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 97280
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 636964
+    },
+    {
+      "audit": 0.00048828125,
+      "family": "wrong_forecast",
+      "gain": 0.01,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 116,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 58368
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 636965
+    },
+    {
+      "audit": -0.00390625,
+      "family": "wrong_forecast",
+      "gain": 0.01,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 98,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 49152
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 636966
+    },
+    {
+      "audit": 0.013671875,
+      "family": "wrong_forecast",
+      "gain": 0.01,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 144,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 72704
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 636967
+    },
+    {
+      "audit": -0.00732421875,
+      "family": "wrong_forecast",
+      "gain": 0.01,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 386,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 196608
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 636968
+    },
+    {
+      "audit": 0.0107421875,
+      "family": "wrong_forecast",
+      "gain": 0.01,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 222,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 112640
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 636969
+    },
+    {
+      "audit": 0.001953125,
+      "family": "wrong_forecast",
+      "gain": 0.01,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 90,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 45056
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 636970
+    },
+    {
+      "audit": 0.03125,
+      "family": "wrong_forecast",
+      "gain": 0.01,
+      "methods": {
+        "fixed": {
+          "calls": 4,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 124109
+        },
+        "joint": {
+          "calls": 3,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 763
+        },
+        "local_sequential": {
+          "calls": 154,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 77824
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 636971
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "cases": [
+    {
+      "calibration_added": 0,
+      "external_attempts": 36864,
+      "joint": 2040,
+      "local": 129432,
+      "prices": {
+        "joint": 3084.0,
+        "local": 129480.0
+      },
+      "rate": 0.01708021389109038,
+      "selected": "joint",
+      "source": "ibm_phoenix-dbl92nl8mdtc73d5mqmg",
+      "status": "priced",
+      "tv": 0.0
+    },
+    {
+      "calibration_added": 0,
+      "external_attempts": 36864,
+      "joint": 3611,
+      "local": 202237,
+      "prices": {
+        "joint": 5440.5,
+        "local": 202285.0
+      },
+      "rate": 0.01758021389109038,
+      "selected": "joint",
+      "source": "ibm_phoenix-dbl92nl8mdtc73d5mqmg",
+      "status": "priced",
+      "tv": 0.0005
+    },
+    {
+      "calibration_added": 0,
+      "external_attempts": 36864,
+      "joint": 7098,
+      "local": 359534,
+      "prices": {
+        "joint": 10671.0,
+        "local": 359582.0
+      },
+      "rate": 0.01808021389109038,
+      "selected": "joint",
+      "source": "ibm_phoenix-dbl92nl8mdtc73d5mqmg",
+      "status": "priced",
+      "tv": 0.001
+    },
+    {
+      "calibration_added": 0,
+      "external_attempts": 36864,
+      "joint": 74933,
+      "local": null,
+      "prices": {
+        "joint": 112423.5,
+        "local": null
+      },
+      "rate": 0.01908021389109038,
+      "selected": "joint",
+      "source": "ibm_phoenix-dbl92nl8mdtc73d5mqmg",
+      "status": "priced",
+      "tv": 0.002
+    },
+    {
+      "calibration_added": 0,
+      "external_attempts": 36864,
+      "joint": null,
+      "local": null,
+      "prices": {
+        "joint": null,
+        "local": null
+      },
+      "rate": null,
+      "selected": null,
+      "source": "ibm_phoenix-dbl92nl8mdtc73d5mqmg",
+      "status": "unpriced",
+      "tv": 0.0025
+    }
+  ],
+  "format": "blackout.paired-replay/1"
+}

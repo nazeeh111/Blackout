@@ -1,0 +1,723 @@
+{
+  "format": "blackout.phoenix/1",
+  "pair": {
+    "additional": 0,
+    "archive": 36864,
+    "quotes": [
+      {
+        "decision": "unresolved",
+        "disagreement": 0.01708021389109038,
+        "interval": [
+          -0.014867645290723453,
+          0.01005782105946604
+        ],
+        "sufficient": 4043,
+        "tv": 0.0
+      },
+      {
+        "decision": "unresolved",
+        "disagreement": 0.017180213891090368,
+        "interval": [
+          -0.0150622288703288,
+          0.010257821059467122
+        ],
+        "sufficient": 4468,
+        "tv": 0.0001
+      },
+      {
+        "decision": "unresolved",
+        "disagreement": 0.01758021389109038,
+        "interval": [
+          -0.015717759625822857,
+          0.011282364967657815
+        ],
+        "sufficient": 6887,
+        "tv": 0.0005
+      },
+      {
+        "decision": "unresolved",
+        "disagreement": 0.01808021389109038,
+        "interval": [
+          -0.016281565443269298,
+          0.012456415970374645
+        ],
+        "sufficient": 13215,
+        "tv": 0.001
+      },
+      {
+        "decision": "unresolved",
+        "disagreement": 0.01908021389109038,
+        "interval": [
+          -0.01728157576239685,
+          0.013883823486067079
+        ],
+        "sufficient": 135686,
+        "tv": 0.002
+      },
+      {
+        "decision": "unresolved",
+        "disagreement": null,
+        "interval": [
+          -0.017781576060955602,
+          0.014383823486066783
+        ],
+        "sufficient": null,
+        "tv": 0.0025
+      }
+    ],
+    "source": "ibm_phoenix-dbl92nl8mdtc73d5mqmg"
+  },
+  "teleportation": {
+    "alpha": 0.05,
+    "audit_shots": 24576,
+    "frame_from_xz": {
+      "matches_textbook": true,
+      "test_shots": 8192,
+      "test_y": 0.9486083984375,
+      "training_shots": 4096
+    },
+    "protected_mix": {
+      "X": [
+        0.2750101393995552,
+        0.3673232825247105
+      ],
+      "Y": [
+        0.27363514137711914,
+        0.38372463292977477
+      ],
+      "Z": [
+        0.2704622481640603,
+        0.36573685423199487
+      ]
+    },
+    "test_source": "ibm_phoenix-dbkcg0t6p51s73cmc3vg",
+    "tests": [
+      {
+        "accuracy": 0.49698893229166663,
+        "against": "frame",
+        "bits": 0,
+        "decision": "worse",
+        "gain_interval": [
+          -0.22116293160467732,
+          -0.10899657360365594
+        ],
+        "method": "constant_message",
+        "mix": [
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333
+        ],
+        "oracle_frame": 0.6620686848958333,
+        "oracle_readout": 0.7325032552083333,
+        "policy": {
+          "actions": [
+            [
+              0,
+              1,
+              1
+            ]
+          ],
+          "encoding": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "mode": "readout"
+        },
+        "rival_bits": 1,
+        "task": "balanced"
+      },
+      {
+        "accuracy": 0.650390625,
+        "against": "frame",
+        "bits": 1,
+        "decision": "unresolved",
+        "gain_interval": [
+          -0.06776123889634394,
+          0.04440511910467742
+        ],
+        "method": "one_frame",
+        "mix": [
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333
+        ],
+        "oracle_frame": 0.6620686848958333,
+        "oracle_readout": 0.7325032552083333,
+        "policy": {
+          "actions": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0
+            ]
+          ],
+          "encoding": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "mode": "frame"
+        },
+        "rival_bits": 1,
+        "task": "balanced"
+      },
+      {
+        "accuracy": 0.7303873697916666,
+        "against": "frame",
+        "bits": 1,
+        "decision": "better",
+        "gain_interval": [
+          0.01223550589532269,
+          0.12440186389634406
+        ],
+        "method": "one_readout",
+        "mix": [
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333
+        ],
+        "oracle_frame": 0.6620686848958333,
+        "oracle_readout": 0.7325032552083333,
+        "policy": {
+          "actions": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "encoding": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "mode": "readout"
+        },
+        "rival_bits": 1,
+        "task": "balanced"
+      },
+      {
+        "accuracy": 0.7303873697916666,
+        "against": "frame",
+        "bits": 1,
+        "decision": "better",
+        "gain_interval": [
+          0.01223550589532269,
+          0.12440186389634406
+        ],
+        "method": "one_hand",
+        "mix": [
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333
+        ],
+        "oracle_frame": 0.6620686848958333,
+        "oracle_readout": 0.7325032552083333,
+        "policy": {
+          "actions": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "encoding": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "mode": "readout"
+        },
+        "rival_bits": 1,
+        "task": "balanced"
+      },
+      {
+        "accuracy": 0.9608154296875,
+        "against": "frame",
+        "bits": 2,
+        "decision": "better",
+        "gain_interval": [
+          0.24266356579115606,
+          0.35482992379217737
+        ],
+        "method": "two_frame",
+        "mix": [
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333
+        ],
+        "oracle_frame": 0.6620686848958333,
+        "oracle_readout": 0.7325032552083333,
+        "policy": {
+          "actions": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              1
+            ]
+          ],
+          "encoding": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "mode": "frame"
+        },
+        "rival_bits": 1,
+        "task": "balanced"
+      },
+      {
+        "accuracy": 0.9608154296875,
+        "against": "frame",
+        "bits": 2,
+        "decision": "better",
+        "gain_interval": [
+          0.24266356579115606,
+          0.35482992379217737
+        ],
+        "method": "two_hand",
+        "mix": [
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333
+        ],
+        "oracle_frame": 0.6620686848958333,
+        "oracle_readout": 0.7325032552083333,
+        "policy": {
+          "actions": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              1
+            ]
+          ],
+          "encoding": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "mode": "frame"
+        },
+        "rival_bits": 1,
+        "task": "balanced"
+      },
+      {
+        "accuracy": 0.9608154296875,
+        "against": "frame",
+        "bits": 2,
+        "decision": "better",
+        "gain_interval": [
+          0.24266356579115606,
+          0.35482992379217737
+        ],
+        "method": "two_readout",
+        "mix": [
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333
+        ],
+        "oracle_frame": 0.6620686848958333,
+        "oracle_readout": 0.7325032552083333,
+        "policy": {
+          "actions": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              1
+            ]
+          ],
+          "encoding": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "mode": "readout"
+        },
+        "rival_bits": 1,
+        "task": "balanced"
+      },
+      {
+        "accuracy": 0.50277099609375,
+        "against": "frame",
+        "bits": 0,
+        "decision": "worse",
+        "gain_interval": [
+          -0.4291544680630108,
+          -0.3169881100619894
+        ],
+        "method": "constant_message",
+        "mix": [
+          0.1,
+          0.1,
+          0.8
+        ],
+        "oracle_frame": 0.8758422851562501,
+        "oracle_readout": 0.87628173828125,
+        "policy": {
+          "actions": [
+            [
+              0,
+              1,
+              1
+            ]
+          ],
+          "encoding": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "mode": "readout"
+        },
+        "rival_bits": 1,
+        "task": "frequent_z"
+      },
+      {
+        "accuracy": 0.8740966796875,
+        "against": "frame",
+        "bits": 1,
+        "decision": "unresolved",
+        "gain_interval": [
+          -0.057828784469260715,
+          0.05433757353176067
+        ],
+        "method": "one_frame",
+        "mix": [
+          0.1,
+          0.1,
+          0.8
+        ],
+        "oracle_frame": 0.8758422851562501,
+        "oracle_readout": 0.87628173828125,
+        "policy": {
+          "actions": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ]
+          ],
+          "encoding": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "mode": "frame"
+        },
+        "rival_bits": 1,
+        "task": "frequent_z"
+      },
+      {
+        "accuracy": 0.87386474609375,
+        "against": "frame",
+        "bits": 1,
+        "decision": "unresolved",
+        "gain_interval": [
+          -0.05806071806301078,
+          0.054105639938010604
+        ],
+        "method": "one_readout",
+        "mix": [
+          0.1,
+          0.1,
+          0.8
+        ],
+        "oracle_frame": 0.8758422851562501,
+        "oracle_readout": 0.87628173828125,
+        "policy": {
+          "actions": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              3,
+              1,
+              1
+            ]
+          ],
+          "encoding": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "mode": "readout"
+        },
+        "rival_bits": 1,
+        "task": "frequent_z"
+      },
+      {
+        "accuracy": 0.7352294921875,
+        "against": "frame",
+        "bits": 1,
+        "decision": "worse",
+        "gain_interval": [
+          -0.19669597196926078,
+          -0.08452961396823937
+        ],
+        "method": "one_hand",
+        "mix": [
+          0.1,
+          0.1,
+          0.8
+        ],
+        "oracle_frame": 0.8758422851562501,
+        "oracle_readout": 0.87628173828125,
+        "policy": {
+          "actions": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "encoding": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "mode": "readout"
+        },
+        "rival_bits": 1,
+        "task": "frequent_z"
+      },
+      {
+        "accuracy": 0.96619873046875,
+        "against": "frame",
+        "bits": 2,
+        "decision": "better",
+        "gain_interval": [
+          0.034273266311989285,
+          0.1464396243130107
+        ],
+        "method": "two_frame",
+        "mix": [
+          0.1,
+          0.1,
+          0.8
+        ],
+        "oracle_frame": 0.8758422851562501,
+        "oracle_readout": 0.87628173828125,
+        "policy": {
+          "actions": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              1
+            ]
+          ],
+          "encoding": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "mode": "frame"
+        },
+        "rival_bits": 1,
+        "task": "frequent_z"
+      },
+      {
+        "accuracy": 0.96619873046875,
+        "against": "frame",
+        "bits": 2,
+        "decision": "better",
+        "gain_interval": [
+          0.034273266311989285,
+          0.1464396243130107
+        ],
+        "method": "two_hand",
+        "mix": [
+          0.1,
+          0.1,
+          0.8
+        ],
+        "oracle_frame": 0.8758422851562501,
+        "oracle_readout": 0.87628173828125,
+        "policy": {
+          "actions": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              1
+            ]
+          ],
+          "encoding": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "mode": "frame"
+        },
+        "rival_bits": 1,
+        "task": "frequent_z"
+      },
+      {
+        "accuracy": 0.96619873046875,
+        "against": "frame",
+        "bits": 2,
+        "decision": "better",
+        "gain_interval": [
+          0.034273266311989285,
+          0.1464396243130107
+        ],
+        "method": "two_readout",
+        "mix": [
+          0.1,
+          0.1,
+          0.8
+        ],
+        "oracle_frame": 0.8758422851562501,
+        "oracle_readout": 0.87628173828125,
+        "policy": {
+          "actions": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              1
+            ]
+          ],
+          "encoding": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "mode": "readout"
+        },
+        "rival_bits": 1,
+        "task": "frequent_z"
+      }
+    ],
+    "training_shots": 6144,
+    "training_source": "ibm_phoenix-dbkcb6gnceqs73aljkfg"
+  }
+}

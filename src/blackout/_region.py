@@ -40,15 +40,12 @@ class _Readout:
         # dimensions. The row permutation of outcomes can differ.
         sets = {}
         for i, p in enumerate(profiles):
-            sets.setdefault(len(p.indices), []).append(i)
-        for ids in sets.values():
-            self.groups.append(
-                (
-                    np.array(ids)[:, None],
-                    np.array([profiles[i].indices for i in ids]),
-                    np.stack([profiles[i].characters for i in ids]),
-                )
-            )
+            tables = p.groups if hasattr(p, "groups") else ((p.indices, p.characters),)
+            for indices, matrix in tables:
+                sets.setdefault(len(indices), []).append((i, indices, matrix))
+        for rows in sets.values():
+            ids, indices, matrices = zip(*rows, strict=True)
+            self.groups.append((np.array(ids)[:, None], np.array(indices), np.stack(matrices)))
 
     def prox(self, v, step):
         from ._algebra import _simplex
@@ -56,6 +53,11 @@ class _Readout:
         out = np.zeros_like(v)
         for ids, idx, m in self.groups:
             x = v[ids, idx]
+            if idx.shape[1] == 1:
+                # A single sign has span 2|q|, so the prox is just
+                # soft thresholding. Avoid two probability-simplex sorts.
+                out[ids, idx] = np.sign(x) * np.maximum(0.0, abs(x) - 2 * step)
+                continue
             y = (m @ x[..., None])[..., 0]
             t = step * m.shape[1]
             shrink = y - _simplex(y, t) + _simplex(-y, t)
@@ -67,14 +69,16 @@ class _Readout:
         out = np.zeros(len(z))
         for ids, idx, m in self.groups:
             v = (m @ z[ids, idx, None])[..., 0]
-            out[ids[:, 0]] = 0.5 * np.mean(abs(v), axis=-1)
+            # The dual of the sum of local spans constrains every
+            # marginal TV separately. There is no joint TV assertion.
+            np.maximum.at(out, ids[:, 0], 0.5 * np.mean(abs(v), axis=-1))
         return out
 
     def spans(self, q):
         out = np.zeros(len(q))
         for ids, idx, m in self.groups:
             v = (m @ q[ids, idx, None])[..., 0]
-            out[ids[:, 0]] = np.ptp(v, axis=-1)
+            np.add.at(out, ids[:, 0], np.ptp(v, axis=-1))
         return out
 
 
@@ -118,16 +122,76 @@ class Region:
                 if np.all(np.abs(v - self.mid) < self.rad - 1e-10):
                     return z
                 z = self.space.project(z + (err @ self.a) / lipschitz) * (1 - 1e-10)
+        # Nearly pure states can approach the intersection too slowly.
+        # Accelerate squared-distance-to-box minimization with projection.
+        # Test the projected iterate itself, never the extrapolated point.
+        previous = z
+        pad = 1e-5 * self.rad
+        for k in range(1, 241):
+            y = z + (k - 1) / (k + 2) * (z - previous)
+            v = self.a @ y
+            err = np.clip(v, self.lo + pad, self.hi - pad) - v
+            previous, z = z, self.space.project(y + (err @ self.a) / lipschitz) * (1 - 1e-10)
+            if np.all(abs(self.a @ z - self.mid) < self.rad - 1e-10):
+                return z
+        return self._commuting_center(z)
+
+    def _commuting_center(self, z):
+        """For small commuting cones, seek a strict interior by a phase-I LP.
+
+        Very small observation errors produce long, thin intersections.
+        A barrier on the common slack avoids falsely treating slow alternating
+        projections as evidence against those observations. Only the checked
+        original inequalities can authorize a state.
+        """
+        space = self.space
+        if getattr(space, "pairs", None) != 0 or space.size > 127 or not hasattr(space, "operators"):
+            return None
+        # The sector constraints are 1 + character dot z >= 0.
+        matrix = np.vstack((self.a, -self.a, -space.operators.real.T))
+        right = np.r_[self.hi, -self.lo, np.ones(space.sectors)]
+        a = np.column_stack((matrix, np.ones(len(matrix))))
+        y = np.r_[z, float((right - matrix @ z).min()) - 0.01]
+        for stage in range(15):
+            weight = 0.01 * (0.15**stage)
+            for _ in range(12):
+                slack = right - a @ y
+                if np.min(right - matrix @ y[:-1]) > 2e-10:
+                    return y[:-1]
+                if np.min(slack) <= 0:
+                    return None
+                derivative = a / slack[:, None]
+                grad = derivative.sum(axis=0)
+                grad[-1] -= 1 / weight
+                try:
+                    step = np.linalg.solve(derivative.T @ derivative, -grad)
+                except np.linalg.LinAlgError:
+                    return None
+                slope = float(step @ grad)
+                if not np.isfinite(slope) or slope >= -1e-9:
+                    break
+                ratio = derivative @ step
+                size = min(1.0, 0.98 / max(1e-16, float(ratio.max())))
+                for _ in range(30):
+                    change = -size * step[-1] / weight - np.log1p(-size * ratio).sum()
+                    if change <= 0.1 * size * slope:
+                        break
+                    size *= 0.5
+                else:
+                    break
+                y = y + size * step
         return None
 
     def _inner(self, z, menu, price, h):
         """Contract candidate states toward a common feasible center."""
         diff = z[:, 0] - z[:, 1]
         mass = np.ones(len(z))
-        if len(self.lo):
-            v = z @ self.a.T
+        if self.lo.size:
+            v = z @ self.a.swapaxes(-1, -2)
             if self.center is not None:
-                center = self.a @ self.center
+                center = (
+                    self.a @ self.center if self.a.ndim == 2 else self.center @ self.a.swapaxes(-1, -2)
+                )
                 distance = v - center
                 limits = np.where(distance >= 0, self.hi - center, center - self.lo)
                 mass = np.minimum(mass, np.min(limits / np.maximum(1e-16, abs(distance)), axis=(1, 2)))
@@ -142,14 +206,18 @@ class Region:
             pair = z
         else:
             pair = self.center + mass[:, None, None] * (z - self.center)
-        return np.where(mass > 0.0, mass * (diff @ h), -np.inf), pair
+        gain = diff @ h if h.ndim == 1 else np.sum(diff * h, axis=1)
+        return np.where(mass > 0.0, mass * gain, -np.inf), pair
 
     def _outer(self, signs, w, q):
         residual = signs - w @ self.a
         residual[:, 0] -= q
         residual[:, 1] += q
         endpoints = self.space.maximum(residual)
-        endpoints += w @ self.mid + abs(w) @ self.rad
+        if self.a.ndim == 2:
+            endpoints += w @ self.mid + abs(w) @ self.rad
+        else:
+            endpoints += np.sum(w * self.mid + abs(w) * self.rad, axis=-1)
         # Allow for ordinary double precision in the linear combination and
         # eigensolver. The independent audit checks its own residuals.
         endpoints += 1.0e-10 * (1 + abs(residual).sum(axis=-1) + abs(w).sum(axis=-1))
@@ -167,11 +235,15 @@ class Region:
             )
         scale = np.hypot.reduce(h)
         h /= scale
+        return self._saddle(h, scale, profiles, price, iters, atol)
+
+    def _saddle(self, h, scales, profiles, price, iters, atol):
         count = max(1, len(profiles))
-        signs = np.broadcast_to(np.stack([h, -h]), (count, 2, len(h)))
+        scales = np.broadcast_to(scales, (count,))
+        signs = np.broadcast_to(np.stack([h, -h], axis=-2), (count, 2, self.space.size))
         menu = _Readout(profiles)
-        w = np.zeros((count, 2, len(self.mid)))
-        q = np.zeros((count, len(h)))
+        w = np.zeros((count, 2, self.mid.shape[-1]))
+        q = np.zeros((count, self.space.size))
         z = np.zeros_like(signs)
         w_bar, q_bar = w, q
         step = 0.98 / np.sqrt(max(1.0, self.norm2 + 2 * bool(profiles)))
@@ -188,7 +260,7 @@ class Region:
             residual[:, 0] -= q_bar
             residual[:, 1] += q_bar
             z = self.space.project(z + step * residual)
-            v = w + step * (z @ self.a.T - self.mid)
+            v = w + step * (z @ self.a.swapaxes(-1, -2) - self.mid)
             next_w = np.sign(v) * np.maximum(abs(v) - step * self.rad, 0.0)
             w_bar = 2 * next_w - w
             w = next_w
@@ -221,6 +293,7 @@ class Region:
         prices = menu.spans(best_q) * price
         out = []
         for i in range(count):
+            scale = scales[i]
             ok = np.isfinite(best_inner[i]) and best_inner[i] >= 0
             upper, negative = map(float, best_levels[i] * scale)
             out.append(
@@ -235,3 +308,44 @@ class Region:
                 )
             )
         return out
+
+
+class ParallelRegions(Region):
+    """Independent local optimization problems with the same operator basis.
+
+    Keep every region's center, interval rows and objective separate.
+    Padding adds vacuous zero rows. A shared step satisfies the most
+    restrictive stability condition among the packed problems.
+    """
+
+    def __init__(self, regions, counts):
+        self.space = regions[0].space
+        self.sizes = [len(r.lo) for r in regions]
+        self.counts = counts
+        self.norm2 = max(r.norm2 for r in regions)
+        self.center = np.repeat(np.stack([r.center for r in regions]), counts, axis=0)[:, None, :]
+        n, k = sum(counts), max(self.sizes)
+        self.a = np.zeros((n, k, self.space.size))
+        self.lo = np.full((n, 1, k), -1.0)
+        self.hi = np.ones_like(self.lo)
+        offset = 0
+        for r, size, reps in zip(regions, self.sizes, counts, strict=True):
+            ids = slice(offset, offset + reps)
+            self.a[ids, :size] = r.a
+            self.lo[ids, 0, :size] = r.lo
+            self.hi[ids, 0, :size] = r.hi
+            offset += reps
+        self.mid = (self.lo + self.hi) / 2
+        self.rad = (self.hi - self.lo) / 2
+
+    def solve_all(self, targets, profiles, risk, steps):
+        from dataclasses import replace
+
+        h = np.repeat(np.stack(targets), self.counts, axis=0)
+        scales = np.hypot.reduce(h, axis=1)
+        menu = [p for choices in profiles for p in choices]
+        results = self._saddle(h / scales[:, None], scales, menu, risk, steps, 5e-6)
+        pos = 0
+        for width, num in zip(self.sizes, self.counts, strict=True):
+            yield [replace(x, weights=x.weights[:, :width]) for x in results[pos : pos + num]]
+            pos += num

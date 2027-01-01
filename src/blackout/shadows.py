@@ -167,6 +167,27 @@ class Shadows:
             rows=self.n,
         )
 
+    def _chronological(self):
+        """The recorded intervals must not contradict a claimed time order."""
+        last = {}
+        for key, start, stop in self._origins:
+            if start < last.get(key, 0):
+                return False
+            last[key] = stop
+        return True
+
+    def _origins_for(self, start, stop):
+        """Preserve acquisition identities and offsets when projecting a row range."""
+        intervals = []
+        cursor = 0
+        for key, x, y in self._origins:
+            lo = max(0, start - cursor)
+            hi = min(y - x, stop - cursor)
+            if hi > lo:
+                intervals.append((key, x + lo, x + hi))
+            cursor += y - x
+        return tuple(intervals)
+
     def split(self, at):
         """A chronological split, charging the original calibration only once."""
         if not self.ordered:
@@ -186,15 +207,7 @@ class Shadows:
                 bias_bound=self.bias_bound,
                 schedule=self.schedule,
             )
-            origins = []
-            cursor = 0
-            for key, x, y in self._origins:
-                lo = max(0, a - cursor)
-                hi = min(y - x, b - cursor)
-                if hi > lo:
-                    origins.append((key, x + lo, x + hi))
-                cursor += y - x
-            out._origins = tuple(origins)
+            out._origins = self._origins_for(a, b)
             return out
 
         return part(0, at, self.calibration_shots), part(at, self.n, 0)
@@ -225,6 +238,8 @@ class Shadows:
             schedule="fixed" if self.schedule == other.schedule == "fixed" else "adaptive",
         )
         out._origins = self._origins + other._origins
+        if not out._chronological():
+            raise ValueError("Known shot intervals cannot be appended in reverse order")
         return out
 
     def save(self, path):
@@ -260,7 +275,8 @@ class Shadows:
                 intervals.append((key, start, stop))
             archive._origins = tuple(intervals)
             if (
-                archive.bits.shape != (n, k)
+                not archive._chronological()
+                or archive.bits.shape != (n, k)
                 or sum(b - a for _, a, b in intervals) != n
                 or archive.digest != str(log["digest"])
             ):

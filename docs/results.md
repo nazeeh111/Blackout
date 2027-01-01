@@ -1,10 +1,14 @@
 # What did the saved measurements buy?
 
+These are the original Blackout 2.0 studies, retained for reproducibility. See [current experiments](experiments.md) for measurement scheduling, independent circuit tests, random access, feedback and additional hardware replays.
+
 Blackout is a research implementation. The original target was a tenfold to hundredfold reduction in physical measurements at equal performance. **No such general hardware result has been established.** There were zero new QPU submissions. The tables below separate hardware-record replay, independent CPU trials, numerical scaling and fixed-design calculations.
 
 [Run the checks](verification.md) · [Read the protocol](../benchmarks/protocol.md) · [Inspect the source records](data.md)
 
 ## 1. A change of measurement policy on archived IBM records
+
+![The lower gain bound for the same Fez policy moves from −0.72 to +4.27 percentage points after 2,048 additional archived XX trials.](demo.svg)
 
 Start with 2,048 YY and 2,048 ZZ measurements from each source. Train two isolated controllers whose task uses X and Z. The archive does not include a single X trial yet. Physical constraints sometimes settle the comparison anyway. When it is unresolved, permit one matched archived batch of 2,048 shots. Refit and evaluate the returned policy using separate XX and ZZ repeats. The per-source classical optimum is exactly 75%.
 

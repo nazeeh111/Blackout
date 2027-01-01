@@ -26,6 +26,9 @@ jobs:
         run: |
           python -m pip install build 'ruff>=0.15,<0.17'
           python -m build
+          if [[ '${{ matrix.python }}' == '3.11' ]]; then
+            python -m pip install 'numpy==1.26.4'
+          fi
           python -m pip install dist/*.whl
           python -m pip check
       - name: Test the installed package
@@ -36,14 +39,33 @@ jobs:
           python -B -m unittest discover -s tests
           python -ISB scripts/check_replay.py results/replay.json
           python -ISB scripts/check_results.py
+          python -ISB scripts/check_frontier.py
+          python -ISB scripts/check_matched.py
+          python -ISB scripts/check_gates.py
+          python -ISB scripts/check_studies.py
+          python -ISB scripts/adaptive_plot.py
       - name: Run outside the source tree
         run: |
           cd "$RUNNER_TEMP"
           blackout demo --out demo
+          python -ISB "$GITHUB_WORKSPACE/scripts/interval.py" demo/summary.json
           blackout verify demo/comparison.json demo/forecast.json demo/torino.json
           blackout verify demo/controllers demo/retasked
           blackout learn --engine refine --out learned
           blackout-verify demo/forecast.json
+          blackout memory --out memory-lab
+          blackout verify --log memory-lab/source.npz --from-study memory-lab memory-lab/balanced memory-lab/skewed
+          python "$GITHUB_WORKSPACE/examples/joint_update.py" --out pair-lab
+          blackout verify --log pair-lab/source.npz --from-study pair-lab pair-lab/selection pair-lab/another-task.json pair-lab/scenario-5.json
+          blackout sample fez-37-45-8dd900 --bases YY --out pilot.json
+          blackout price pilot.json --choose --gain '{"X0 X1":0.5,"Z0 Z1":-0.5}' --detect .01 --budget 250000 --batch 250000 --calibration 16 --overhead 8 --entangler .5 --out quote
+          blackout verify --log pilot.json --from-study quote quote/price.json
+          python "$GITHUB_WORKSPACE/examples/gate_budget.py" --out gate-lab
+          blackout verify --log gate-lab/initial.npz --from-study gate-lab gate-lab/budget.json gate-lab/offer.json gate-lab/selection gate-lab/retasked.json
+          python "$GITHUB_WORKSPACE/examples/process_fit.py" --out channel-lab
+          blackout verify channel-lab/replacement channel-lab/against-linear.json
+          python "$GITHUB_WORKSPACE/examples/validation.py" --out decision-lab
+          blackout verify --log decision-lab/source.npz --from-study decision-lab decision-lab/decision.json
 
   integrations:
     runs-on: ubuntu-latest

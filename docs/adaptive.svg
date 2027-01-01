@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="406" viewBox="0 0 920 406" role="img" aria-labelledby="title detail">
+<title id="title">The cheaper measurement changes with the disagreement rate</title>
+<desc id="detail">Mean attempts per source including 4,096 audit shots. Two-sided joint measurements use fewer copies than the local sequential test on the first three groups. The local test wins at full disagreement.</desc>
+<rect width="920" height="406" fill="#101a27"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#eff6fc">
+<text x="27" y="40" font-size="24" font-weight="700">Mean attempts to test a circuit change</text>
+<text x="892" y="39" text-anchor="end" font-size="16" fill="#aec2d3">256 CPU trials</text>
+<text x="28" y="67" font-size="16" fill="#aec2d3">Each total includes 4,096 held-out shots. Neither test receives the disagreement rate.</text>
+<text x="28" y="104" font-size="15" fill="#aec2d3">Disagreement</text>
+<rect x="166" y="92" width="19" height="11" fill="#67ead4"/>
+<text x="194" y="104" font-size="16">Joint, adaptive</text>
+<rect x="367" y="92" width="19" height="11" fill="#ffb286"/>
+<text x="395" y="104" font-size="16">Local, sequential</text>
+<path d="M166 120 V365" stroke="#314052" stroke-width="1"/>
+<text x="166" y="389" font-size="15" fill="#aec2d3" text-anchor="middle">0</text>
+<path d="M287.2 120 V365" stroke="#314052" stroke-width="1"/>
+<text x="287.2" y="389" font-size="15" fill="#aec2d3" text-anchor="middle">25k</text>
+<path d="M408.4 120 V365" stroke="#314052" stroke-width="1"/>
+<text x="408.4" y="389" font-size="15" fill="#aec2d3" text-anchor="middle">50k</text>
+<path d="M529.6 120 V365" stroke="#314052" stroke-width="1"/>
+<text x="529.6" y="389" font-size="15" fill="#aec2d3" text-anchor="middle">75k</text>
+<path d="M650.8 120 V365" stroke="#314052" stroke-width="1"/>
+<text x="650.8" y="389" font-size="15" fill="#aec2d3" text-anchor="middle">100k</text>
+<path d="M772 120 V365" stroke="#314052" stroke-width="1"/>
+<text x="772" y="389" font-size="15" fill="#aec2d3" text-anchor="middle">125k</text>
+<text x="28" y="157" font-size="20" font-weight="700">1%</text>
+<rect x="166" y="133" width="29.67" height="15" fill="#67ead4"/>
+<text x="204.67" y="146" font-size="16" fill="#67ead4" font-weight="700">6,120</text>
+<rect x="166" y="154" width="356.42" height="15" fill="#ffb286"/>
+<text x="531.42" y="167" font-size="16" fill="#ffb286" font-weight="700">73,520</text>
+<text x="28" y="218" font-size="20" font-weight="700">5%</text>
+<rect x="166" y="194" width="60.43" height="15" fill="#67ead4"/>
+<text x="235.43" y="207" font-size="16" fill="#67ead4" font-weight="700">12,464</text>
+<rect x="166" y="215" width="324.62" height="15" fill="#ffb286"/>
+<text x="499.62" y="228" font-size="16" fill="#ffb286" font-weight="700">66,960</text>
+<text x="28" y="279" font-size="20" font-weight="700">25%</text>
+<rect x="166" y="255" width="217.89" height="15" fill="#67ead4"/>
+<text x="392.89" y="268" font-size="16" fill="#67ead4" font-weight="700">44,944</text>
+<rect x="166" y="276" width="289.48" height="15" fill="#ffb286"/>
+<text x="464.48" y="289" font-size="16" fill="#ffb286" font-weight="700">59,712</text>
+<text x="28" y="340" font-size="20" font-weight="700">100%</text>
+<rect x="166" y="316" width="648.87" height="15" fill="#67ead4"/>
+<text x="823.87" y="329" font-size="16" fill="#67ead4" font-weight="700">133,844</text>
+<rect x="166" y="337" width="309.03" height="15" fill="#ffb286"/>
+<text x="484.03" y="350" font-size="16" fill="#ffb286" font-weight="700">63,744</text>
+</g>
+</svg>

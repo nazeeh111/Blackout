@@ -1,0 +1,1032 @@
+{
+  "0.01": {
+    "affordable": true,
+    "allowed": null,
+    "alpha": 0.025,
+    "bases": [
+      [
+        0,
+        0,
+        2
+      ],
+      [
+        2,
+        2,
+        2
+      ],
+      [
+        1,
+        1,
+        2
+      ]
+    ],
+    "calibration": 0,
+    "cap": 1000000,
+    "comparison": {
+      "costs": {
+        "acquisitions": 0,
+        "additional": 0,
+        "archive": 0,
+        "calibration": 0,
+        "measurements": 0,
+        "remaining": 1000000,
+        "rows_with_loss": 0,
+        "total": 0
+      },
+      "format": "blackout.comparison/2",
+      "inner_width": 2.016629488426121,
+      "ledger": "f926ca3c3397ae75b04b7086b0dae2adcd200c9f471bc9f4d6b174a06ddecd71",
+      "lower": -1.0100000001717178,
+      "missing": [
+        "X0 X1",
+        "Z0 Z1",
+        "Y0 Y1 Z2"
+      ],
+      "proof": {
+        "alpha": 0.1,
+        "center": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "constraints": [],
+        "contract": {
+          "archive_bias": 0.0,
+          "archive_calibration": 0,
+          "archive_lost": 0,
+          "batches": [],
+          "origin": "external-unverified",
+          "tv": 0.0
+        },
+        "wires": 3,
+        "witness": {
+          "bounds": [
+            -1.0100000001717178,
+            1.0100000001717178
+          ],
+          "coefficients": [
+            [],
+            []
+          ],
+          "inner": 2.016629488426121,
+          "iterations": 240,
+          "price": 0.0,
+          "score": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "states": [
+            [
+              0.9999999999,
+              -0.9999999999,
+              0.9999999999,
+              0.8314744313060489,
+              -0.8314744313060489,
+              0.8314744313060489,
+              0.8314744313060489
+            ],
+            [
+              -0.9999999999,
+              0.9999999999,
+              0.9999999999,
+              -0.8314744313060489,
+              -0.8314744313060489,
+              0.8314744313060489,
+              -0.8314744313060489
+            ]
+          ]
+        },
+        "words": [
+          "X0 X1",
+          "Z0 Z1",
+          "Y0 Y1",
+          "Y0 Y1 Z2",
+          "Z0 Z1 Z2",
+          "X0 X1 Z2",
+          "Z2"
+        ]
+      },
+      "question": {
+        "anchors": [],
+        "approximation": 0.0,
+        "margin": 0.0,
+        "offset": 0.0,
+        "terms": [
+          [
+            "X0 X1",
+            0.5
+          ],
+          [
+            "Z0 Z1",
+            -0.5
+          ],
+          [
+            "Y0 Y1 Z2",
+            0.01
+          ]
+        ]
+      },
+      "rank": 3,
+      "source": "three-qubit",
+      "status": "unresolved",
+      "upper": 1.0100000001717178
+    },
+    "cost_ceiling": 428742,
+    "format": "blackout.power/1",
+    "gain": 0.005,
+    "miss": 0.1,
+    "status": "minimum",
+    "terms": [
+      [
+        "X0 X1",
+        0.5
+      ],
+      [
+        "Z0 Z1",
+        -0.5
+      ],
+      [
+        "Y0 Y1 Z2",
+        0.01
+      ]
+    ],
+    "test": {
+      "critical": 215013,
+      "prior": 215012,
+      "shots": 428742,
+      "tie": 15190075992202426055
+    },
+    "witness": {
+      "fixed": [],
+      "vary": [
+        "X0 X1",
+        "Z0 Z1",
+        "Y0 Y1 Z2"
+      ]
+    }
+  },
+  "0.02": {
+    "affordable": true,
+    "allowed": null,
+    "alpha": 0.025,
+    "bases": [
+      [
+        0,
+        0,
+        2
+      ],
+      [
+        2,
+        2,
+        2
+      ],
+      [
+        1,
+        1,
+        2
+      ]
+    ],
+    "calibration": 0,
+    "cap": 1000000,
+    "comparison": {
+      "costs": {
+        "acquisitions": 0,
+        "additional": 0,
+        "archive": 0,
+        "calibration": 0,
+        "measurements": 0,
+        "remaining": 1000000,
+        "rows_with_loss": 0,
+        "total": 0
+      },
+      "format": "blackout.comparison/2",
+      "inner_width": 2.0399999997959997,
+      "ledger": "f926ca3c3397ae75b04b7086b0dae2adcd200c9f471bc9f4d6b174a06ddecd71",
+      "lower": -1.020000000172739,
+      "missing": [
+        "X0 X1",
+        "Z0 Z1",
+        "Y0 Y1 Z2"
+      ],
+      "proof": {
+        "alpha": 0.1,
+        "center": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "constraints": [],
+        "contract": {
+          "archive_bias": 0.0,
+          "archive_calibration": 0,
+          "archive_lost": 0,
+          "batches": [],
+          "origin": "external-unverified",
+          "tv": 0.0
+        },
+        "wires": 3,
+        "witness": {
+          "bounds": [
+            -1.020000000172739,
+            1.020000000172739
+          ],
+          "coefficients": [
+            [],
+            []
+          ],
+          "inner": 2.0399999997959997,
+          "iterations": 152,
+          "price": 0.0,
+          "score": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "states": [
+            [
+              0.9999999999,
+              -0.9999999999,
+              0.9999999999,
+              0.9999999999,
+              -0.9999999999,
+              0.9999999999,
+              0.9999999999
+            ],
+            [
+              -0.9999999999,
+              0.9999999999,
+              0.9999999999,
+              -0.9999999999,
+              -0.9999999999,
+              0.9999999999,
+              -0.9999999999
+            ]
+          ]
+        },
+        "words": [
+          "X0 X1",
+          "Z0 Z1",
+          "Y0 Y1",
+          "Y0 Y1 Z2",
+          "Z0 Z1 Z2",
+          "X0 X1 Z2",
+          "Z2"
+        ]
+      },
+      "question": {
+        "anchors": [],
+        "approximation": 0.0,
+        "margin": 0.0,
+        "offset": 0.0,
+        "terms": [
+          [
+            "X0 X1",
+            0.5
+          ],
+          [
+            "Z0 Z1",
+            -0.5
+          ],
+          [
+            "Y0 Y1 Z2",
+            0.02
+          ]
+        ]
+      },
+      "rank": 3,
+      "source": "three-qubit",
+      "status": "unresolved",
+      "upper": 1.020000000172739
+    },
+    "cost_ceiling": 109317,
+    "format": "blackout.power/1",
+    "gain": 0.01,
+    "miss": 0.1,
+    "status": "minimum",
+    "terms": [
+      [
+        "X0 X1",
+        0.5
+      ],
+      [
+        "Z0 Z1",
+        -0.5
+      ],
+      [
+        "Y0 Y1 Z2",
+        0.02
+      ]
+    ],
+    "test": {
+      "critical": 54983,
+      "prior": 54982,
+      "shots": 109317,
+      "tie": 18225298977595059056
+    },
+    "witness": {
+      "fixed": [],
+      "vary": [
+        "X0 X1",
+        "Z0 Z1",
+        "Y0 Y1 Z2"
+      ]
+    }
+  },
+  "0.04": {
+    "affordable": true,
+    "allowed": null,
+    "alpha": 0.025,
+    "bases": [
+      [
+        0,
+        0,
+        2
+      ],
+      [
+        2,
+        2,
+        2
+      ],
+      [
+        1,
+        1,
+        2
+      ]
+    ],
+    "calibration": 0,
+    "cap": 1000000,
+    "comparison": {
+      "costs": {
+        "acquisitions": 0,
+        "additional": 0,
+        "archive": 0,
+        "calibration": 0,
+        "measurements": 0,
+        "remaining": 1000000,
+        "rows_with_loss": 0,
+        "total": 0
+      },
+      "format": "blackout.comparison/2",
+      "inner_width": 2.079999999792,
+      "ledger": "f926ca3c3397ae75b04b7086b0dae2adcd200c9f471bc9f4d6b174a06ddecd71",
+      "lower": -1.0400000001748237,
+      "missing": [
+        "X0 X1",
+        "Z0 Z1",
+        "Y0 Y1 Z2"
+      ],
+      "proof": {
+        "alpha": 0.1,
+        "center": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "constraints": [],
+        "contract": {
+          "archive_bias": 0.0,
+          "archive_calibration": 0,
+          "archive_lost": 0,
+          "batches": [],
+          "origin": "external-unverified",
+          "tv": 0.0
+        },
+        "wires": 3,
+        "witness": {
+          "bounds": [
+            -1.0400000001748237,
+            1.0400000001748237
+          ],
+          "coefficients": [
+            [],
+            []
+          ],
+          "inner": 2.079999999792,
+          "iterations": 80,
+          "price": 0.0,
+          "score": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "states": [
+            [
+              0.9999999999,
+              -0.9999999999,
+              0.9999999999,
+              0.9999999999,
+              -0.9999999999,
+              0.9999999999,
+              0.9999999999
+            ],
+            [
+              -0.9999999999,
+              0.9999999999,
+              0.9999999999,
+              -0.9999999999,
+              -0.9999999999,
+              0.9999999999,
+              -0.9999999999
+            ]
+          ]
+        },
+        "words": [
+          "X0 X1",
+          "Z0 Z1",
+          "Y0 Y1",
+          "Y0 Y1 Z2",
+          "Z0 Z1 Z2",
+          "X0 X1 Z2",
+          "Z2"
+        ]
+      },
+      "question": {
+        "anchors": [],
+        "approximation": 0.0,
+        "margin": 0.0,
+        "offset": 0.0,
+        "terms": [
+          [
+            "X0 X1",
+            0.5
+          ],
+          [
+            "Z0 Z1",
+            -0.5
+          ],
+          [
+            "Y0 Y1 Z2",
+            0.04
+          ]
+        ]
+      },
+      "rank": 3,
+      "source": "three-qubit",
+      "status": "unresolved",
+      "upper": 1.0400000001748237
+    },
+    "cost_ceiling": 28409,
+    "format": "blackout.power/1",
+    "gain": 0.02,
+    "miss": 0.1,
+    "status": "minimum",
+    "terms": [
+      [
+        "X0 X1",
+        0.5
+      ],
+      [
+        "Z0 Z1",
+        -0.5
+      ],
+      [
+        "Y0 Y1 Z2",
+        0.04
+      ]
+    ],
+    "test": {
+      "critical": 14370,
+      "prior": 14369,
+      "shots": 28409,
+      "tie": 15200670548471423119
+    },
+    "witness": {
+      "fixed": [],
+      "vary": [
+        "X0 X1",
+        "Z0 Z1",
+        "Y0 Y1 Z2"
+      ]
+    }
+  },
+  "ideal": {
+    "affordable": true,
+    "allowed": null,
+    "alpha": 0.0125,
+    "bases": [
+      [
+        0
+      ],
+      [
+        2
+      ]
+    ],
+    "calibration": 0,
+    "cap": 2000,
+    "comparison": {
+      "costs": {
+        "acquisitions": 0,
+        "additional": 0,
+        "archive": 0,
+        "calibration": 0,
+        "measurements": 0,
+        "remaining": 2000,
+        "rows_with_loss": 0,
+        "total": 0
+      },
+      "format": "blackout.comparison/2",
+      "inner_width": 1.4422205100413739,
+      "ledger": "352f6665c814a1e6e844c3741e88d9750852d4af2904586743a8bf5d70055dd3",
+      "lower": -0.7211102552649088,
+      "missing": [
+        "X0",
+        "Z0"
+      ],
+      "proof": {
+        "alpha": 0.05,
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "constraints": [],
+        "contract": {
+          "archive_bias": 0.0,
+          "archive_calibration": 0,
+          "archive_lost": 0,
+          "batches": [],
+          "origin": "external-unverified",
+          "tv": 0.0
+        },
+        "wires": 1,
+        "witness": {
+          "bounds": [
+            -0.7211102552649088,
+            0.7211102552649088
+          ],
+          "coefficients": [
+            [],
+            []
+          ],
+          "inner": 1.4422205100413739,
+          "iterations": 8,
+          "price": 0.0,
+          "score": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "states": [
+            [
+              0.5547001961697592,
+              0.8320502942546387,
+              0.0
+            ],
+            [
+              -0.5547001961697592,
+              -0.8320502942546387,
+              0.0
+            ]
+          ]
+        },
+        "words": [
+          "X0",
+          "Z0",
+          "Y0"
+        ]
+      },
+      "question": {
+        "anchors": [],
+        "approximation": 0.0,
+        "margin": 0.0,
+        "offset": 0.0,
+        "terms": [
+          [
+            "X0",
+            0.4
+          ],
+          [
+            "Z0",
+            0.6
+          ]
+        ]
+      },
+      "rank": 2,
+      "source": "one-qubit",
+      "status": "unresolved",
+      "upper": 0.7211102552649088
+    },
+    "cost_ceiling": 307,
+    "format": "blackout.power/1",
+    "gain": 0.2,
+    "miss": 0.1,
+    "status": "minimum",
+    "terms": [
+      [
+        "X0",
+        0.4
+      ],
+      [
+        "Z0",
+        0.6
+      ]
+    ],
+    "test": {
+      "critical": 173,
+      "prior": 173,
+      "shots": 307,
+      "tie": 6554199331723552577
+    },
+    "witness": {
+      "fixed": [],
+      "vary": [
+        "X0",
+        "Z0"
+      ]
+    }
+  },
+  "noise": {
+    "affordable": false,
+    "allowed": null,
+    "alpha": 0.0125,
+    "bases": [],
+    "calibration": 0,
+    "cap": 2000,
+    "comparison": {
+      "costs": {
+        "acquisitions": 0,
+        "additional": 0,
+        "archive": 0,
+        "calibration": 0,
+        "measurements": 0,
+        "remaining": 2000,
+        "rows_with_loss": 0,
+        "total": 0
+      },
+      "format": "blackout.comparison/2",
+      "inner_width": 1.4422205100413739,
+      "ledger": "c59f0f1fe107d4c0a2d85edcacb9e1aa9ec29b243f77816f2cc701515fcca0f8",
+      "lower": -0.7211102552649088,
+      "missing": [
+        "X0",
+        "Z0"
+      ],
+      "proof": {
+        "alpha": 0.05,
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "constraints": [],
+        "contract": {
+          "archive_bias": 0.0,
+          "archive_calibration": 0,
+          "archive_lost": 0,
+          "batches": [],
+          "origin": "external-unverified",
+          "tv": 0.05
+        },
+        "wires": 1,
+        "witness": {
+          "bounds": [
+            -0.7211102552649088,
+            0.7211102552649088
+          ],
+          "coefficients": [
+            [],
+            []
+          ],
+          "inner": 1.4422205100413739,
+          "iterations": 8,
+          "price": 0.0,
+          "score": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "states": [
+            [
+              0.5547001961697592,
+              0.8320502942546387,
+              0.0
+            ],
+            [
+              -0.5547001961697592,
+              -0.8320502942546387,
+              0.0
+            ]
+          ]
+        },
+        "words": [
+          "X0",
+          "Z0",
+          "Y0"
+        ]
+      },
+      "question": {
+        "anchors": [],
+        "approximation": 0.0,
+        "margin": 0.0,
+        "offset": 0.0,
+        "terms": [
+          [
+            "X0",
+            0.4
+          ],
+          [
+            "Z0",
+            0.6
+          ]
+        ]
+      },
+      "rank": 2,
+      "source": "one-qubit",
+      "status": "unresolved",
+      "upper": 0.7211102552649088
+    },
+    "cost_ceiling": null,
+    "format": "blackout.power/1",
+    "gain": 0.2,
+    "miss": 0.1,
+    "status": "blind",
+    "terms": [],
+    "test": null,
+    "witness": {
+      "fixed": [],
+      "vary": [
+        "X0",
+        "Z0"
+      ]
+    }
+  },
+  "restricted": {
+    "affordable": false,
+    "allowed": [
+      [
+        2
+      ]
+    ],
+    "alpha": 0.0125,
+    "bases": [],
+    "calibration": 0,
+    "cap": 2000,
+    "comparison": {
+      "costs": {
+        "acquisitions": 0,
+        "additional": 0,
+        "archive": 0,
+        "calibration": 0,
+        "measurements": 0,
+        "remaining": 2000,
+        "rows_with_loss": 0,
+        "total": 0
+      },
+      "format": "blackout.comparison/2",
+      "inner_width": 1.4422205100413739,
+      "ledger": "352f6665c814a1e6e844c3741e88d9750852d4af2904586743a8bf5d70055dd3",
+      "lower": -0.7211102552649088,
+      "missing": [
+        "X0",
+        "Z0"
+      ],
+      "proof": {
+        "alpha": 0.05,
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "constraints": [],
+        "contract": {
+          "archive_bias": 0.0,
+          "archive_calibration": 0,
+          "archive_lost": 0,
+          "batches": [],
+          "origin": "external-unverified",
+          "tv": 0.0
+        },
+        "wires": 1,
+        "witness": {
+          "bounds": [
+            -0.7211102552649088,
+            0.7211102552649088
+          ],
+          "coefficients": [
+            [],
+            []
+          ],
+          "inner": 1.4422205100413739,
+          "iterations": 8,
+          "price": 0.0,
+          "score": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "states": [
+            [
+              0.5547001961697592,
+              0.8320502942546387,
+              0.0
+            ],
+            [
+              -0.5547001961697592,
+              -0.8320502942546387,
+              0.0
+            ]
+          ]
+        },
+        "words": [
+          "X0",
+          "Z0",
+          "Y0"
+        ]
+      },
+      "question": {
+        "anchors": [],
+        "approximation": 0.0,
+        "margin": 0.0,
+        "offset": 0.0,
+        "terms": [
+          [
+            "X0",
+            0.4
+          ],
+          [
+            "Z0",
+            0.6
+          ]
+        ]
+      },
+      "rank": 2,
+      "source": "one-qubit",
+      "status": "unresolved",
+      "upper": 0.7211102552649088
+    },
+    "cost_ceiling": null,
+    "format": "blackout.power/1",
+    "gain": 0.2,
+    "miss": 0.1,
+    "status": "blind",
+    "terms": [],
+    "test": null,
+    "witness": {
+      "fixed": [],
+      "vary": [
+        "X0"
+      ]
+    }
+  },
+  "tv": {
+    "affordable": true,
+    "allowed": null,
+    "alpha": 0.0125,
+    "bases": [
+      [
+        0
+      ],
+      [
+        2
+      ]
+    ],
+    "calibration": 0,
+    "cap": 2000,
+    "comparison": {
+      "costs": {
+        "acquisitions": 0,
+        "additional": 0,
+        "archive": 0,
+        "calibration": 0,
+        "measurements": 0,
+        "remaining": 2000,
+        "rows_with_loss": 0,
+        "total": 0
+      },
+      "format": "blackout.comparison/2",
+      "inner_width": 1.4422205100413739,
+      "ledger": "d544a9ae6375c1bf0b56fa4c5c48545faf71d38677d80c84c325745b238357c9",
+      "lower": -0.7211102552649088,
+      "missing": [
+        "X0",
+        "Z0"
+      ],
+      "proof": {
+        "alpha": 0.05,
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "constraints": [],
+        "contract": {
+          "archive_bias": 0.0,
+          "archive_calibration": 0,
+          "archive_lost": 0,
+          "batches": [],
+          "origin": "external-unverified",
+          "tv": 0.02
+        },
+        "wires": 1,
+        "witness": {
+          "bounds": [
+            -0.7211102552649088,
+            0.7211102552649088
+          ],
+          "coefficients": [
+            [],
+            []
+          ],
+          "inner": 1.4422205100413739,
+          "iterations": 8,
+          "price": 0.0,
+          "score": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "states": [
+            [
+              0.5547001961697592,
+              0.8320502942546387,
+              0.0
+            ],
+            [
+              -0.5547001961697592,
+              -0.8320502942546387,
+              0.0
+            ]
+          ]
+        },
+        "words": [
+          "X0",
+          "Z0",
+          "Y0"
+        ]
+      },
+      "question": {
+        "anchors": [],
+        "approximation": 0.0,
+        "margin": 0.0,
+        "offset": 0.0,
+        "terms": [
+          [
+            "X0",
+            0.4
+          ],
+          [
+            "Z0",
+            0.6
+          ]
+        ]
+      },
+      "rank": 2,
+      "source": "one-qubit",
+      "status": "unresolved",
+      "upper": 0.7211102552649088
+    },
+    "cost_ceiling": 853,
+    "format": "blackout.power/1",
+    "gain": 0.2,
+    "miss": 0.1,
+    "status": "minimum",
+    "terms": [
+      [
+        "X0",
+        0.4
+      ],
+      [
+        "Z0",
+        0.6
+      ]
+    ],
+    "test": {
+      "critical": 476,
+      "prior": 476,
+      "shots": 853,
+      "tie": 4786296189138806820
+    },
+    "witness": {
+      "fixed": [],
+      "vary": [
+        "X0",
+        "Z0"
+      ]
+    }
+  }
+}

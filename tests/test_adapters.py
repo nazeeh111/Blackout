@@ -8,7 +8,7 @@ from pathlib import Path
 
 import numpy as np
 
-from blackout import CertificateLoss, Circuit, Lab, Shadows
+from blackout import CertificateLoss, Circuit, Job, Lab, Shadows
 from blackout.integrations import from_pennylane, from_qiskit
 
 
@@ -25,6 +25,140 @@ def template():
 
 @unittest.skipUnless(available("qiskit"), "Qiskit extra")
 class TestQiskit(unittest.TestCase):
+    def test_reconstruct_channel_from_qasm_mixture(self):
+        from qiskit import QuantumCircuit
+        from qiskit.quantum_info import PTM, Operator
+
+        from blackout import ProcessLog
+
+        frames = np.array([[0.0, -0.8, 0.1], [0.6, 0.1, 0.0], [0.0, 0.0, 0.75]])
+        data = {}
+        for col, name in enumerate("XYZ"):
+            data[name + "0"] = {}
+            for row, basis in enumerate("XYZ"):
+                k = round(2000 * (1 + float(frames[row, col])))
+                data[name + "0"][basis] = {"0": k, "1": 4000 - k}
+        fitted = ProcessLog.from_counts(data, source="synthetic-transfer").fit(robust=False)
+        reconstructed = np.zeros((4, 4))
+        for j, probability in enumerate(fitted.weights):
+            circuit = fitted.circuit(j)
+            parsed = QuantumCircuit.from_qasm_str(circuit.qasm(measure=False))
+            self.assertTrue(Operator(parsed).equiv(Operator(circuit.qiskit())))
+            reconstructed += probability * PTM(Operator(parsed)).data.real
+        np.testing.assert_allclose(reconstructed[:, 0], [1, 0, 0, 0], atol=1e-11)
+        np.testing.assert_allclose(reconstructed[1:, 1:], fitted.matrix, atol=1e-11)
+
+    def test_joint_and_product_jobs_on_the_same_bell_state(self):
+        from qiskit import QuantumCircuit
+        from qiskit.primitives import StatevectorSampler
+
+        lab = Lab.empty(
+            2, source="hybrid", provenance="simulation", anytime=True, batch=100, budget=100
+        )
+        c = lab.compare({"X0 X1": 0.5, "Z0 Z1": -0.5})
+        design = lab.joint(c, gain=0.5, disagreement=1.0, matched=True)
+        mix = design.mix(copies=100, gates=50)
+        self.assertIsNotNone(mix)
+        ticket = lab.start(mix, seed=10)
+        self.assertEqual(len(ticket.jobs), 3)
+
+        def acquire(job):
+            prep = QuantumCircuit(2, 2)
+            prep.h(0)
+            prep.cx(0, 1)
+            prep.x(1)
+            prep.compose(QuantumCircuit.from_qasm_str(job.qasm()), inplace=True)
+            result = StatevectorSampler(seed=13 + job.index).run([prep], shots=job.shots).result()[0]
+            return job.reply(result.data.c.get_counts(), job=job.token)
+
+        decision = lab.resume(ticket.collect(acquire))
+        self.assertTrue(lab.verify(mix)["test_passed"])
+        self.assertEqual(lab.verify(decision)["decision"], "better")
+        self.assertEqual(lab.costs["measurements"], 100)
+
+    def test_restarted_pairing_on_six_wires_with_both_signs(self):
+        from qiskit import QuantumCircuit
+        from qiskit.quantum_info import Operator, SparsePauliOp
+
+        # Four incompatible sites, one shared axis and one private site.
+        # Construct both joint eigenspaces independently in Qiskit order.
+        p, q = "Y0 Z1 X2 Z3 X4 Y5", "Z0 Z1 Y3 Y4 X5"
+        x = SparsePauliOp("YXZXZY").to_matrix()
+        y = SparsePauliOp("XYYIZZ").to_matrix()
+        eye = np.eye(64)
+        for direction, expected in ((1, "better"), (-1, "worse")):
+            lab = Lab.empty(
+                6,
+                source="six",
+                provenance="simulation",
+                anytime=True,
+                budget=150,
+                batch=126,
+                calibration_shots=8,
+            )
+            change = lab.compare({p: -0.5, q: 0.5}, anchors=())
+            design = lab.joint(change, gain=0.5, matched=True, pairs=[(4, 0), (3, 5)])
+            mix = design.mix(copies=126, gates=174)
+            ticket = lab.start(mix, seed=938)
+            lab = Lab.from_dict(lab.dump(), lab.initial, expected=ticket.token)
+            rho = (eye - direction * x) @ (eye + direction * y) / 64
+            self.assertAlmostEqual(np.trace(rho).real, 1.0)
+            gates = 0
+            answers = []
+            for job in lab.pending.jobs:
+                qc = QuantumCircuit.from_qasm_str(job.qasm())
+                gates += job.shots * qc.count_ops().get("cx", 0)
+                u = Operator(qc.remove_final_measurements(inplace=False)).data
+                probs = (u @ rho @ u.conj().T).diagonal().real
+                self.assertGreaterEqual(probs.min(), -1e-12)
+                v = np.maximum(probs, 0)
+                counts = np.random.default_rng(801 + job.index).multinomial(job.shots, v / v.sum())
+                hist = {format(i, "06b"): int(k) for i, k in enumerate(counts) if k}
+                answers.append(job.reply(hist, job=job.token))
+            self.assertEqual(gates, 174)
+            result = lab.resume(lab.pending.reply(answers))
+            self.assertEqual(lab.verify(result)["decision"], expected)
+            self.assertEqual(lab.verify(mix)["charged"], 150)
+            for name, weight in ((p, -direction), (q, direction)):
+                self.assertEqual(lab.compare({name: weight}, anchors=()).status, "better")
+            self.assertEqual(lab.costs["total"], 150)
+
+    def test_return_real_sampler_counts(self):
+        from qiskit import QuantumCircuit
+        from qiskit.primitives import StatevectorSampler
+
+        order = Job("1" * 64, "prepared", (0, 2), 32, 0)
+        circuit = QuantumCircuit(2, 2)
+        circuit.h(0)
+        circuit.x(1)
+        circuit.compose(order.circuit().qiskit(), inplace=True)
+        circuit.measure([0, 1], [0, 1])
+        outcome = StatevectorSampler(seed=11).run([circuit], shots=order.shots).result()[0]
+        answer = order.counts(outcome.data.c.get_counts(), job="reference")
+        self.assertEqual(answer["counts"], {"10": 32})
+
+    def test_joint_qasm_decision_on_a_known_bell_eigenstate(self):
+        from qiskit import QuantumCircuit
+        from qiskit.primitives import StatevectorSampler
+
+        lab = Lab.empty(
+            2, source="psi-plus", provenance="simulation", budget=5000, batch=5000, anytime=True
+        )
+        q = lab.compare({"X0 X1": 0.5, "Z0 Z1": -0.5})
+        ticket = lab.start(lab.joint(q, gain=0.2, disagreement=1, sequential=True))
+        # Psi+ has XX=+1 and ZZ=-1. Its full Bell output key is 10.
+        pair = QuantumCircuit(2, 2)
+        pair.h(0)
+        pair.cx(0, 1)
+        pair.x(1)
+        pair.compose(QuantumCircuit.from_qasm_str(ticket.qasm()), inplace=True)
+        counts = (
+            StatevectorSampler(seed=97).run([pair], shots=ticket.shots).result()[0].data.c.get_counts()
+        )
+        self.assertEqual(counts, {"10": ticket.shots})
+        final = lab.resume(ticket.reply(counts, job="sampler"))
+        self.assertEqual(lab.verify(final)["decision"], "better")
+
     def test_round_trip(self):
         from qiskit import QuantumCircuit
         from qiskit.circuit import Parameter
@@ -33,6 +167,9 @@ class TestQiskit(unittest.TestCase):
         a, b = Parameter("a"), Parameter("b")
         qc = QuantumCircuit(3)
         qc.h(1)
+        qc.x(0)
+        qc.y(2)
+        qc.z(1)
         qc.cx(1, 0)
         qc.rzx(a, 1, 0)
         qc.ry(b, 2)
@@ -75,6 +212,35 @@ class TestQiskit(unittest.TestCase):
 
 @unittest.skipUnless(available("pennylane"), "PennyLane extra")
 class TestPennyLane(unittest.TestCase):
+    def test_return_real_sample_matrix(self):
+        import pennylane as qml
+
+        order = Job("2" * 64, "prepared", (0, 2), 32, 0)
+
+        @qml.qnode(qml.device("default.qubit", wires=2, shots=order.shots))
+        def run():
+            qml.Hadamard(0)
+            qml.PauliX(1)
+            order.circuit().pennylane()
+            return qml.sample(wires=[0, 1])
+
+        answer = order.samples(run(), job="reference")
+        self.assertEqual(answer["counts"], {"10": 32})
+
+    def test_exact_pauli_round_trip(self):
+        import pennylane as qml
+
+        tape = qml.tape.QuantumScript([qml.PauliX(0), qml.PauliY(1), qml.PauliZ(2)])
+        c = from_pennylane(tape)
+        self.assertEqual(c.serialize(), Circuit(3).x(0).y(1).z(2).serialize())
+
+        @qml.qnode(qml.device("default.qubit", wires=3))
+        def model():
+            c.pennylane()
+            return qml.probs(wires=[0, 1, 2])
+
+        self.assertAlmostEqual(float(model()[6]), 1.0)
+
     def test_qnode_and_tape(self):
         import pennylane as qml
 

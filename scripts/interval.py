@@ -66,13 +66,16 @@ def chart(data):
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("summary", type=Path)
-    p.add_argument("--out", type=Path, default=Path("docs/demo.svg"))
+    p.add_argument("--out", type=Path, help="Write or compare a separate chart at this path")
     args = p.parse_args()
     image = chart(json.loads(args.summary.read_text()))
-    if args.out.exists():
-        if args.out.read_text() != image:
+    chart_path = (
+        args.out if args.out is not None else Path(__file__).resolve().parents[1] / "docs/demo.svg"
+    )
+    if args.out is None or chart_path.exists():
+        if chart_path.read_text(encoding="utf8") != image:
             raise ValueError("Existing chart differs. Use a new --out.")
         print("Archived intervals match the chart")
     else:
-        with args.out.open("x", encoding="utf8") as f:
+        with chart_path.open("x", encoding="utf8") as f:
             f.write(image)

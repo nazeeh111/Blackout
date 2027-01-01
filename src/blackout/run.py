@@ -9,6 +9,7 @@ from pathlib import Path
 import numpy as np
 
 from ._io import fingerprint, read, real, strict, whole, write
+from ._receipts import bind, home, reconcile
 from .circuits import Circuit
 from .lab import Lab
 from .policy import CHSH, Task
@@ -54,9 +55,25 @@ class Run:
             ),
         )
 
+    @classmethod
+    def receiver(cls, lab, *, reference=0, sensors=None, weights=None, margin=0.0):
+        """Retune one local detector per sensor after every purchased batch."""
+        return cls(
+            lab,
+            dict(kind="receiver", reference=reference, sensors=sensors, weights=weights, margin=margin),
+        )
+
+    @classmethod
+    def random_access(cls, lab, *, labels=(0, 1), sensors=None, weights=None, first=0.5):
+        """Relearn the two readouts and stop on a resolved resource choice."""
+        return cls(
+            lab, dict(kind="access", labels=labels, sensors=sensors, weights=weights, first=first)
+        )
+
     def __init__(self, lab, recipe):
         if not isinstance(lab, Lab):
             raise TypeError("Pass a Lab")
+        self._receipts = None
         self.lab = lab
         self._recipe = _copy(recipe)
         cfg = self._recipe
@@ -71,11 +88,16 @@ class Run:
         elif kind == "policy":
             strict(cfg, "kind task pair anchors margin width".split())
             Task(cfg["task"])
+        elif cfg["kind"] == "access":
+            strict(cfg, "kind labels sensors weights first".split())
+            real(cfg["first"], "query probability", 0.0, 1.0)
+        elif cfg["kind"] == "receiver":
+            strict(cfg, "kind reference sensors weights margin".split())
         else:
             raise ValueError("Unsupported recipe")
-        if cfg["width"] is not None:
+        if cfg.get("width") is not None:
             real(cfg["width"], "width", 0.0)
-        real(cfg["margin"], "margin", 0.0)
+        real(cfg.get("margin", 0.0), "margin", 0.0)
         if lab.pending is not None:
             raise ValueError("Resume the existing pending run first")
         self._current = None
@@ -144,7 +166,7 @@ class Run:
         return decision
 
     def inspect(self):
-        if self._current is None or self._current.comparison.ledger != self.lab.ledger:
+        if self._current is None or self._invoice[-1]["ledger"] != self.lab.ledger:
             cfg = self._recipe
             if self.kind == "policy":
                 decision = self.lab.policies(
@@ -154,6 +176,28 @@ class Run:
                     margin=cfg["margin"],
                 )
                 self._metadata = dict(policy=decision.status, classical=str(decision.classical))
+            elif self.kind == "access":
+                decision = self.lab.random_access(
+                    labels=cfg["labels"], sensors=cfg["sensors"], weights=cfg["weights"]
+                )
+                choice = decision.decide(cfg["first"])
+                self._metadata = dict(
+                    selected=choice.status,
+                    first=choice.first,
+                    trained=list(choice.trained),
+                    classical=list(choice.classical),
+                )
+            elif self.kind == "receiver":
+                decision = self.lab.receiver(
+                    reference=cfg["reference"],
+                    sensors=cfg["sensors"],
+                    weights=cfg["weights"],
+                    margin=cfg["margin"],
+                )
+                self._metadata = dict(
+                    selected="candidate" if decision.accepted else "hold",
+                    training_floor=decision.training_floor,
+                )
             else:
                 decision = self._proposal()
             self._current = decision
@@ -162,7 +206,9 @@ class Run:
                     dict(
                         ledger=self.lab.ledger,
                         information=_copy(self._metadata),
-                        status=decision.comparison.status,
+                        status=self._metadata["selected"]
+                        if self.kind == "access"
+                        else decision.comparison.status,
                     )
                 )
         return self._current
@@ -171,12 +217,23 @@ class Run:
         if self.lab.pending is not None:
             return self.lab.pending
         current = self.inspect()
+        if self.kind == "access":
+            target = current.next_comparison(self.lab, self._recipe["first"])
+            return self.lab.ask(target) if target is not None else None
         c = current.comparison
         if c.status != "unresolved" or getattr(current, "status", None) == "classical":
             return None
-        width = self._recipe["width"]
+        width = self._recipe.get("width")
         if width is None:
-            return self.lab.ask(c)
+            batch = self.lab.ask(c)
+            if batch is not None or self.kind != "receiver":
+                return batch
+            from .access import _probe
+
+            probe = _probe(
+                self.lab, (current.reference,), current.sensors, current.weights, (1.0,), axes="XZ"
+            )
+            return self.lab.ask(probe) if probe is not None else None
         self._pricing = self.lab.minimum(c, width)
         return self.lab.reserve(self._pricing) if self._pricing.forecast else None
 
@@ -184,15 +241,55 @@ class Run:
         """Re-evaluate the exact proposal first. Then optimize on the new counts."""
         if checkpoint is not None and Path(checkpoint).exists() and read(checkpoint) != self.dump():
             raise FileExistsError("Load the checkpoint before returning measurements")
-        self._previous = self.lab.resume(reply)
+        if self.lab.pending is None:
+            raise ValueError("No pending request")
+        self._receipts = bind(self._receipts, checkpoint, self.lab.pending)
+        reconcile(self._receipts, self.lab.pending, reply)
+        self.lab._record(self.lab.pending, reply)
+        self._previous = None
         self._current = None
         self._pricing = None
         if checkpoint is not None:
             self.save(checkpoint, replace=True)
+        self._previous = self.lab.inspect()
         result = self.inspect()
         if checkpoint is not None:
             self.save(checkpoint, replace=True)
         return result
+
+    def collect(self, acquire, *, chunk=128, checkpoint=None):
+        """Refit at complete sequential prefixes until the task is settled.
+
+        The callback receives one Portion, not the full cap. A checkpoint
+        keeps its physical receipts in an adjacent .jobs directory.
+        """
+        if not self.lab.anytime:
+            raise ValueError("Use anytime=True for interruptible training")
+        directory = self._receipts = bind(self._receipts, checkpoint, self.lab.pending)
+
+        def resolved(prefix):
+            staged = Run(self.lab._preview(prefix), self._recipe)
+            try:
+                trial = staged.inspect()
+            except (ValueError, ArithmeticError):
+                # Return every shot and persist it before propagating
+                # any incompatibility detected by the real refit.
+                return True
+            if self.kind == "access":
+                return trial.decide(self._recipe["first"]).status != "unresolved"
+            return (
+                trial.comparison.status != "unresolved" or getattr(trial, "status", None) == "classical"
+            )
+
+        def request(ticket):
+            from .strata import Strata
+            from .trial import Trial
+
+            if isinstance(ticket, (Strata, Trial)):
+                return ticket.collect(acquire, directory=directory)
+            return ticket.collect(acquire, chunk=chunk, directory=directory, width=0.0, stop=resolved)
+
+        return self.run(request, checkpoint=checkpoint)
 
     def run(self, acquire, *, checkpoint=None):
         """Call a user backend with a durable request token and bounded cost."""
@@ -226,6 +323,7 @@ class Run:
         # request without solving again or relying on platform-specific SVDs.
         run = cls(Lab(log), data["recipe"])
         run.lab = lab
+        run._receipts = home(path)
         run._invoice = data["fits"]
         if type(run._invoice) is not list or len(run._invoice) > lab.costs["acquisitions"] + 1:
             raise ValueError("Unexpected training history")
@@ -237,5 +335,7 @@ class Run:
         from .audit import check
 
         current = self.inspect()
+        if self.kind == "access":
+            return current.export(path, first=self._recipe["first"])
         check(current.comparison.dump())
         return current.export(path)

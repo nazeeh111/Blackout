@@ -1,0 +1,7605 @@
+{
+  "alpha": 0.0125,
+  "audit_shots": 4096,
+  "format": "blackout.adaptive-study/1",
+  "miss": 0.1,
+  "plan": {
+    "affordable": true,
+    "batch": {
+      "adaptive": {
+        "guard": 0.00625,
+        "target": 0.01
+      },
+      "alpha": 0.0125,
+      "calibration_shots": 0,
+      "circuit": {
+        "format": "blackout.circuit/2",
+        "ops": [
+          [
+            "cx",
+            0,
+            1
+          ],
+          [
+            "h",
+            0
+          ]
+        ],
+        "wires": 2
+      },
+      "coin": null,
+      "columns": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      "format": "blackout.joint-batch/1",
+      "ledger": "4d869936d0ec03a42f28700213a4e3deb503fe29c2037feab86f3fb5b250e6b4",
+      "pairs": [
+        [
+          0,
+          1
+        ]
+      ],
+      "query": "d2d260a4c818ff9b96227b2b11154c7f117fb534221e2400d290b686c2359de6",
+      "round": 1,
+      "rule": null,
+      "sampling": null,
+      "sha256": "e7ec34ce448110e2910a8c8871cb1cf2ebe02be9856bb08833cebe8a7829ff77",
+      "shots": 310506,
+      "source": "two-axes",
+      "stake": 0.006096735612444242,
+      "terms": [
+        [
+          "X0 X1",
+          0.5
+        ],
+        [
+          "Z0 Z1",
+          -0.5
+        ]
+      ],
+      "threshold": 0.0,
+      "tv": 0.0,
+      "wires": 2
+    },
+    "cap": 1000000,
+    "comparison": {
+      "costs": {
+        "acquisitions": 0,
+        "additional": 0,
+        "archive": 0,
+        "calibration": 0,
+        "measurements": 0,
+        "queries": 0,
+        "remaining": 1000000,
+        "rows_with_loss": 0,
+        "total": 0
+      },
+      "format": "blackout.comparison/2",
+      "inner_width": 1.9999999998,
+      "ledger": "4d869936d0ec03a42f28700213a4e3deb503fe29c2037feab86f3fb5b250e6b4",
+      "lower": -1.0000000001707106,
+      "missing": [
+        "X0 X1",
+        "Z0 Z1"
+      ],
+      "proof": {
+        "alpha": 0.05,
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "constraints": [],
+        "contract": {
+          "anytime": true,
+          "archive_bias": 0.0,
+          "archive_calibration": 0,
+          "archive_lost": 0,
+          "batches": [],
+          "origin": "simulation",
+          "tv": 0.0
+        },
+        "wires": 2,
+        "witness": {
+          "bounds": [
+            -1.0000000001707106,
+            1.0000000001707106
+          ],
+          "coefficients": [
+            [],
+            []
+          ],
+          "inner": 1.9999999998,
+          "iterations": 8,
+          "price": 0.0,
+          "score": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "states": [
+            [
+              0.9999999999,
+              -0.9999999999,
+              0.9999999999
+            ],
+            [
+              -0.9999999999,
+              0.9999999999,
+              0.9999999999
+            ]
+          ]
+        },
+        "words": [
+          "X0 X1",
+          "Z0 Z1",
+          "Y0 Y1"
+        ]
+      },
+      "question": {
+        "anchors": [],
+        "approximation": 0.0,
+        "margin": 0.0,
+        "offset": 0.0,
+        "terms": [
+          [
+            "X0 X1",
+            0.5
+          ],
+          [
+            "Z0 Z1",
+            -0.5
+          ]
+        ]
+      },
+      "rank": 2,
+      "source": "two-axes",
+      "status": "unresolved",
+      "upper": 1.0000000001707106
+    },
+    "condition": "unrestricted",
+    "disagreement": 1.0,
+    "exponent": 0.640256373746036,
+    "format": "blackout.joint/1",
+    "gain": 0.01,
+    "local": {
+      "critical": 62449,
+      "prior": 62449,
+      "shots": 124109,
+      "tie": 3449754436379389828
+    },
+    "miss": 0.1,
+    "predecessor": null
+  },
+  "records": [
+    {
+      "audit": 0.0205078125,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 5,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 1536
+        },
+        "informed": {
+          "calls": 4,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 1024
+        },
+        "local": {
+          "calls": 90,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 45056
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966000
+    },
+    {
+      "audit": 0.00439453125,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 5,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 1536
+        },
+        "informed": {
+          "calls": 3,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 512
+        },
+        "local": {
+          "calls": 92,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 46080
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966001
+    },
+    {
+      "audit": 0.00634765625,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 6,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 2048
+        },
+        "informed": {
+          "calls": 3,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 512
+        },
+        "local": {
+          "calls": 220,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 111616
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966002
+    },
+    {
+      "audit": 0.01123046875,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 4,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 1024
+        },
+        "informed": {
+          "calls": 3,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 512
+        },
+        "local": {
+          "calls": 218,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 110592
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966003
+    },
+    {
+      "audit": 0.00830078125,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 5,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 1536
+        },
+        "informed": {
+          "calls": 3,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 512
+        },
+        "local": {
+          "calls": 156,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 78848
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966004
+    },
+    {
+      "audit": 0.005859375,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 4,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 1024
+        },
+        "informed": {
+          "calls": 3,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 512
+        },
+        "local": {
+          "calls": 50,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 24576
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966005
+    },
+    {
+      "audit": 0.00341796875,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 4,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 1024
+        },
+        "informed": {
+          "calls": 4,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 1024
+        },
+        "local": {
+          "calls": 148,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 74752
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966006
+    },
+    {
+      "audit": 0.01806640625,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 5,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 1536
+        },
+        "informed": {
+          "calls": 4,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 1024
+        },
+        "local": {
+          "calls": 196,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 99328
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966007
+    },
+    {
+      "audit": 0.01953125,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 4,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 1024
+        },
+        "informed": {
+          "calls": 4,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 1024
+        },
+        "local": {
+          "calls": 48,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 23552
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966008
+    },
+    {
+      "audit": -0.00244140625,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 4,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 1024
+        },
+        "informed": {
+          "calls": 3,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 512
+        },
+        "local": {
+          "calls": 50,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 24576
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966009
+    },
+    {
+      "audit": -0.00146484375,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 4,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 1024
+        },
+        "informed": {
+          "calls": 4,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 1024
+        },
+        "local": {
+          "calls": 92,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 46080
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966010
+    },
+    {
+      "audit": 0.017578125,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 5,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 1536
+        },
+        "informed": {
+          "calls": 3,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 512
+        },
+        "local": {
+          "calls": 118,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 59392
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966011
+    },
+    {
+      "audit": 0.01171875,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 5,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 1536
+        },
+        "informed": {
+          "calls": 4,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 1024
+        },
+        "local": {
+          "calls": 188,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 95232
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966012
+    },
+    {
+      "audit": 0.01318359375,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 6,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 2048
+        },
+        "informed": {
+          "calls": 5,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 1536
+        },
+        "local": {
+          "calls": 134,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 67584
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966013
+    },
+    {
+      "audit": 0.015625,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 5,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 1536
+        },
+        "informed": {
+          "calls": 3,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 512
+        },
+        "local": {
+          "calls": 712,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 363520
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966014
+    },
+    {
+      "audit": 0.01220703125,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 5,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 1536
+        },
+        "informed": {
+          "calls": 4,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 1024
+        },
+        "local": {
+          "calls": 108,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 54272
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966015
+    },
+    {
+      "audit": -0.00830078125,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 5,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 1536
+        },
+        "informed": {
+          "calls": 3,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 512
+        },
+        "local": {
+          "calls": 122,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 61440
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966016
+    },
+    {
+      "audit": 0.02587890625,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 6,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 2048
+        },
+        "informed": {
+          "calls": 5,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 1536
+        },
+        "local": {
+          "calls": 72,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 35840
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966017
+    },
+    {
+      "audit": 0.015625,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 5,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 1536
+        },
+        "informed": {
+          "calls": 3,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 512
+        },
+        "local": {
+          "calls": 222,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 112640
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966018
+    },
+    {
+      "audit": 0.00048828125,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 6,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 2048
+        },
+        "informed": {
+          "calls": 5,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 1536
+        },
+        "local": {
+          "calls": 58,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 28672
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966019
+    },
+    {
+      "audit": -0.0087890625,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 5,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 1536
+        },
+        "informed": {
+          "calls": 4,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 1024
+        },
+        "local": {
+          "calls": 116,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 58368
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966020
+    },
+    {
+      "audit": 0.0205078125,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 5,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 1536
+        },
+        "informed": {
+          "calls": 4,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 1024
+        },
+        "local": {
+          "calls": 106,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 53248
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966021
+    },
+    {
+      "audit": 0.0029296875,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 5,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 1536
+        },
+        "informed": {
+          "calls": 4,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 1024
+        },
+        "local": {
+          "calls": 214,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 108544
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966022
+    },
+    {
+      "audit": -0.00537109375,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 4,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 1024
+        },
+        "informed": {
+          "calls": 3,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 512
+        },
+        "local": {
+          "calls": 100,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 50176
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966023
+    },
+    {
+      "audit": -0.03369140625,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 5,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 1536
+        },
+        "informed": {
+          "calls": 4,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 1024
+        },
+        "local": {
+          "calls": 108,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 54272
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966024
+    },
+    {
+      "audit": 0.01416015625,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 4,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 1024
+        },
+        "informed": {
+          "calls": 4,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 1024
+        },
+        "local": {
+          "calls": 142,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 71680
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966025
+    },
+    {
+      "audit": 0.00537109375,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 4,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 1024
+        },
+        "informed": {
+          "calls": 3,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 512
+        },
+        "local": {
+          "calls": 504,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 257024
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966026
+    },
+    {
+      "audit": 0.0244140625,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 5,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 1536
+        },
+        "informed": {
+          "calls": 4,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 1024
+        },
+        "local": {
+          "calls": 60,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 29696
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966027
+    },
+    {
+      "audit": 0.01220703125,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 5,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 1536
+        },
+        "informed": {
+          "calls": 5,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 1536
+        },
+        "local": {
+          "calls": 224,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 113664
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966028
+    },
+    {
+      "audit": -0.0126953125,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 6,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 2048
+        },
+        "informed": {
+          "calls": 4,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 1024
+        },
+        "local": {
+          "calls": 192,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 97280
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966029
+    },
+    {
+      "audit": 0.01416015625,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 5,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 1536
+        },
+        "informed": {
+          "calls": 4,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 1024
+        },
+        "local": {
+          "calls": 226,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 114688
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966030
+    },
+    {
+      "audit": 0.00732421875,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 6,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 2048
+        },
+        "informed": {
+          "calls": 4,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 1024
+        },
+        "local": {
+          "calls": 112,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 56320
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966031
+    },
+    {
+      "audit": -0.01220703125,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 8,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 3072
+        },
+        "informed": {
+          "calls": 3,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 512
+        },
+        "local": {
+          "calls": 140,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 70656
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966032
+    },
+    {
+      "audit": -0.00439453125,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 5,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 1536
+        },
+        "informed": {
+          "calls": 3,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 512
+        },
+        "local": {
+          "calls": 60,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 29696
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966033
+    },
+    {
+      "audit": 0.00634765625,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 7,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 2560
+        },
+        "informed": {
+          "calls": 3,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 512
+        },
+        "local": {
+          "calls": 94,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 47104
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966034
+    },
+    {
+      "audit": -0.0107421875,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 6,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 2048
+        },
+        "informed": {
+          "calls": 3,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 512
+        },
+        "local": {
+          "calls": 54,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 26624
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966035
+    },
+    {
+      "audit": -0.02294921875,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 8,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 3072
+        },
+        "informed": {
+          "calls": 3,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 512
+        },
+        "local": {
+          "calls": 42,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 20480
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966036
+    },
+    {
+      "audit": -0.0087890625,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 7,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 2560
+        },
+        "informed": {
+          "calls": 3,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 512
+        },
+        "local": {
+          "calls": 60,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 29696
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966037
+    },
+    {
+      "audit": 0.00537109375,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 10,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 4096
+        },
+        "informed": {
+          "calls": 3,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 512
+        },
+        "local": {
+          "calls": 70,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 34816
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966038
+    },
+    {
+      "audit": -0.02294921875,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 6,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 2048
+        },
+        "informed": {
+          "calls": 3,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 512
+        },
+        "local": {
+          "calls": 380,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 193536
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966039
+    },
+    {
+      "audit": 0.01611328125,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 8,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 3072
+        },
+        "informed": {
+          "calls": 4,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 1024
+        },
+        "local": {
+          "calls": 20,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 9216
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966040
+    },
+    {
+      "audit": -0.00244140625,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 6,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 2048
+        },
+        "informed": {
+          "calls": 3,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 512
+        },
+        "local": {
+          "calls": 38,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 18432
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966041
+    },
+    {
+      "audit": -0.03564453125,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 8,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 3072
+        },
+        "informed": {
+          "calls": 3,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 512
+        },
+        "local": {
+          "calls": 304,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 154624
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966042
+    },
+    {
+      "audit": 0.0380859375,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 5,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 1536
+        },
+        "informed": {
+          "calls": 3,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 512
+        },
+        "local": {
+          "calls": 110,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 55296
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966043
+    },
+    {
+      "audit": -0.0048828125,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 5,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 1536
+        },
+        "informed": {
+          "calls": 3,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 512
+        },
+        "local": {
+          "calls": 104,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 52224
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966044
+    },
+    {
+      "audit": -0.01123046875,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 5,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 1536
+        },
+        "informed": {
+          "calls": 3,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 512
+        },
+        "local": {
+          "calls": 86,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 43008
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966045
+    },
+    {
+      "audit": -0.00634765625,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 7,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 2560
+        },
+        "informed": {
+          "calls": 4,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 1024
+        },
+        "local": {
+          "calls": 204,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 103424
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966046
+    },
+    {
+      "audit": 0.0234375,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 11,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 4608
+        },
+        "informed": {
+          "calls": 3,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 512
+        },
+        "local": {
+          "calls": 36,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 17408
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966047
+    },
+    {
+      "audit": 0.0185546875,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 8,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 3072
+        },
+        "informed": {
+          "calls": 3,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 512
+        },
+        "local": {
+          "calls": 60,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 29696
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966048
+    },
+    {
+      "audit": 0.00048828125,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 6,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 2048
+        },
+        "informed": {
+          "calls": 3,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 512
+        },
+        "local": {
+          "calls": 504,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 257024
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966049
+    },
+    {
+      "audit": 0.013671875,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 5,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 1536
+        },
+        "informed": {
+          "calls": 3,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 512
+        },
+        "local": {
+          "calls": 88,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 44032
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966050
+    },
+    {
+      "audit": -0.00439453125,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 6,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 2048
+        },
+        "informed": {
+          "calls": 3,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 512
+        },
+        "local": {
+          "calls": 266,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 135168
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966051
+    },
+    {
+      "audit": 0.00439453125,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 6,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 2048
+        },
+        "informed": {
+          "calls": 3,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 512
+        },
+        "local": {
+          "calls": 60,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 29696
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966052
+    },
+    {
+      "audit": -0.0126953125,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 7,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 2560
+        },
+        "informed": {
+          "calls": 3,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 512
+        },
+        "local": {
+          "calls": 152,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 76800
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966053
+    },
+    {
+      "audit": 0.0,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 10,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 4096
+        },
+        "informed": {
+          "calls": 3,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 512
+        },
+        "local": {
+          "calls": 104,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 52224
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966054
+    },
+    {
+      "audit": 0.00341796875,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 5,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 1536
+        },
+        "informed": {
+          "calls": 3,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 512
+        },
+        "local": {
+          "calls": 28,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 13312
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966055
+    },
+    {
+      "audit": -0.001953125,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 8,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 3072
+        },
+        "informed": {
+          "calls": 3,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 512
+        },
+        "local": {
+          "calls": 20,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 9216
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966056
+    },
+    {
+      "audit": -0.001953125,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 7,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 2560
+        },
+        "informed": {
+          "calls": 3,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 512
+        },
+        "local": {
+          "calls": 116,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 58368
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966057
+    },
+    {
+      "audit": 0.017578125,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 6,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 2048
+        },
+        "informed": {
+          "calls": 3,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 512
+        },
+        "local": {
+          "calls": 90,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 45056
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966058
+    },
+    {
+      "audit": 0.025390625,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 8,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 3072
+        },
+        "informed": {
+          "calls": 3,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 512
+        },
+        "local": {
+          "calls": 18,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 8192
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966059
+    },
+    {
+      "audit": -0.0009765625,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 6,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 2048
+        },
+        "informed": {
+          "calls": 3,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 512
+        },
+        "local": {
+          "calls": 76,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 37888
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966060
+    },
+    {
+      "audit": -0.00390625,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 6,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 2048
+        },
+        "informed": {
+          "calls": 3,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 512
+        },
+        "local": {
+          "calls": 118,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 59392
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966061
+    },
+    {
+      "audit": -0.00732421875,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 7,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 2560
+        },
+        "informed": {
+          "calls": 3,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 512
+        },
+        "local": {
+          "calls": 48,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 23552
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966062
+    },
+    {
+      "audit": 0.01123046875,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 11,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 4608
+        },
+        "informed": {
+          "calls": 3,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 512
+        },
+        "local": {
+          "calls": 58,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 28672
+        }
+      },
+      "mismatch": 0.01,
+      "seed": 966063
+    },
+    {
+      "audit": 0.00927734375,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 34,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 16384
+        },
+        "informed": {
+          "calls": 10,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 4096
+        },
+        "local": {
+          "calls": 80,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 39936
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966064
+    },
+    {
+      "audit": 0.02978515625,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 11,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 4608
+        },
+        "informed": {
+          "calls": 10,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 4096
+        },
+        "local": {
+          "calls": 76,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 37888
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966065
+    },
+    {
+      "audit": 0.001953125,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 19,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 8704
+        },
+        "informed": {
+          "calls": 15,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 6656
+        },
+        "local": {
+          "calls": 166,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 83968
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966066
+    },
+    {
+      "audit": 0.02392578125,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 37,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 17920
+        },
+        "informed": {
+          "calls": 20,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 9216
+        },
+        "local": {
+          "calls": 126,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 63488
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966067
+    },
+    {
+      "audit": 0.03466796875,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 12,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 5120
+        },
+        "informed": {
+          "calls": 7,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 2560
+        },
+        "local": {
+          "calls": 56,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 27648
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966068
+    },
+    {
+      "audit": 0.02294921875,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 11,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 4608
+        },
+        "informed": {
+          "calls": 9,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 3584
+        },
+        "local": {
+          "calls": 138,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 69632
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966069
+    },
+    {
+      "audit": 0.01416015625,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 15,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 6656
+        },
+        "informed": {
+          "calls": 8,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 3072
+        },
+        "local": {
+          "calls": 50,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 24576
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966070
+    },
+    {
+      "audit": 0.0087890625,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 20,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 9216
+        },
+        "informed": {
+          "calls": 13,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 5632
+        },
+        "local": {
+          "calls": 146,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 73728
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966071
+    },
+    {
+      "audit": -0.01171875,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 10,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 4096
+        },
+        "informed": {
+          "calls": 6,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 2048
+        },
+        "local": {
+          "calls": 88,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 44032
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966072
+    },
+    {
+      "audit": 0.015625,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 19,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 8704
+        },
+        "informed": {
+          "calls": 8,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 3072
+        },
+        "local": {
+          "calls": 212,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 107520
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966073
+    },
+    {
+      "audit": 0.04150390625,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 15,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 6656
+        },
+        "informed": {
+          "calls": 9,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 3584
+        },
+        "local": {
+          "calls": 308,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 156672
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966074
+    },
+    {
+      "audit": -0.00048828125,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 17,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 7680
+        },
+        "informed": {
+          "calls": 14,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 6144
+        },
+        "local": {
+          "calls": 76,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 37888
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966075
+    },
+    {
+      "audit": 0.01806640625,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 25,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 11776
+        },
+        "informed": {
+          "calls": 12,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 5120
+        },
+        "local": {
+          "calls": 94,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 47104
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966076
+    },
+    {
+      "audit": 0.0,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 13,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 5632
+        },
+        "informed": {
+          "calls": 7,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 2560
+        },
+        "local": {
+          "calls": 186,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 94208
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966077
+    },
+    {
+      "audit": 0.01025390625,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 27,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 12800
+        },
+        "informed": {
+          "calls": 13,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 5632
+        },
+        "local": {
+          "calls": 114,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 57344
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966078
+    },
+    {
+      "audit": 0.0595703125,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 24,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 11264
+        },
+        "informed": {
+          "calls": 11,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 4608
+        },
+        "local": {
+          "calls": 230,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 116736
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966079
+    },
+    {
+      "audit": 0.00048828125,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 27,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 12800
+        },
+        "informed": {
+          "calls": 10,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 4096
+        },
+        "local": {
+          "calls": 176,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 89088
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966080
+    },
+    {
+      "audit": 0.03369140625,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 14,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 6144
+        },
+        "informed": {
+          "calls": 11,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 4608
+        },
+        "local": {
+          "calls": 50,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 24576
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966081
+    },
+    {
+      "audit": 0.00927734375,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 12,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 5120
+        },
+        "informed": {
+          "calls": 9,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 3584
+        },
+        "local": {
+          "calls": 110,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 55296
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966082
+    },
+    {
+      "audit": -0.0302734375,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 19,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 8704
+        },
+        "informed": {
+          "calls": 8,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 3072
+        },
+        "local": {
+          "calls": 68,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 33792
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966083
+    },
+    {
+      "audit": 0.0048828125,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 12,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 5120
+        },
+        "informed": {
+          "calls": 10,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 4096
+        },
+        "local": {
+          "calls": 86,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 43008
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966084
+    },
+    {
+      "audit": 0.0126953125,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 26,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 12288
+        },
+        "informed": {
+          "calls": 9,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 3584
+        },
+        "local": {
+          "calls": 202,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 102400
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966085
+    },
+    {
+      "audit": -0.009765625,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 30,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 14336
+        },
+        "informed": {
+          "calls": 7,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 2560
+        },
+        "local": {
+          "calls": 364,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 185344
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966086
+    },
+    {
+      "audit": 0.017578125,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 17,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 7680
+        },
+        "informed": {
+          "calls": 6,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 2048
+        },
+        "local": {
+          "calls": 190,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 96256
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966087
+    },
+    {
+      "audit": -0.01416015625,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 15,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 6656
+        },
+        "informed": {
+          "calls": 9,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 3584
+        },
+        "local": {
+          "calls": 208,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 105472
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966088
+    },
+    {
+      "audit": 0.01171875,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 12,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 5120
+        },
+        "informed": {
+          "calls": 8,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 3072
+        },
+        "local": {
+          "calls": 190,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 96256
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966089
+    },
+    {
+      "audit": -0.00830078125,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 16,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 7168
+        },
+        "informed": {
+          "calls": 7,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 2560
+        },
+        "local": {
+          "calls": 494,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 251904
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966090
+    },
+    {
+      "audit": 0.02099609375,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 18,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 8192
+        },
+        "informed": {
+          "calls": 12,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 5120
+        },
+        "local": {
+          "calls": 206,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 104448
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966091
+    },
+    {
+      "audit": 0.017578125,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 13,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 5632
+        },
+        "informed": {
+          "calls": 9,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 3584
+        },
+        "local": {
+          "calls": 130,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 65536
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966092
+    },
+    {
+      "audit": -0.0234375,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 12,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 5120
+        },
+        "informed": {
+          "calls": 7,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 2560
+        },
+        "local": {
+          "calls": 134,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 67584
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966093
+    },
+    {
+      "audit": 0.00244140625,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 12,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 5120
+        },
+        "informed": {
+          "calls": 10,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 4096
+        },
+        "local": {
+          "calls": 108,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 54272
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966094
+    },
+    {
+      "audit": 0.00341796875,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 6,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 2048
+        },
+        "informed": {
+          "calls": 5,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 1536
+        },
+        "local": {
+          "calls": 38,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 18432
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966095
+    },
+    {
+      "audit": 0.00390625,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 30,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 14336
+        },
+        "informed": {
+          "calls": 9,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 3584
+        },
+        "local": {
+          "calls": 52,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 25600
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966096
+    },
+    {
+      "audit": -0.01220703125,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 18,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 8192
+        },
+        "informed": {
+          "calls": 4,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 1024
+        },
+        "local": {
+          "calls": 214,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 108544
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966097
+    },
+    {
+      "audit": 0.01904296875,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 24,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 11264
+        },
+        "informed": {
+          "calls": 16,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 7168
+        },
+        "local": {
+          "calls": 42,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 20480
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966098
+    },
+    {
+      "audit": 0.00146484375,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 12,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 5120
+        },
+        "informed": {
+          "calls": 6,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 2048
+        },
+        "local": {
+          "calls": 118,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 59392
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966099
+    },
+    {
+      "audit": 0.0380859375,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 9,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 3584
+        },
+        "informed": {
+          "calls": 6,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 2048
+        },
+        "local": {
+          "calls": 118,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 59392
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966100
+    },
+    {
+      "audit": 0.01513671875,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 24,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 11264
+        },
+        "informed": {
+          "calls": 18,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 8192
+        },
+        "local": {
+          "calls": 118,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 59392
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966101
+    },
+    {
+      "audit": -0.02197265625,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 12,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 5120
+        },
+        "informed": {
+          "calls": 8,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 3072
+        },
+        "local": {
+          "calls": 56,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 27648
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966102
+    },
+    {
+      "audit": 0.005859375,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 18,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 8192
+        },
+        "informed": {
+          "calls": 11,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 4608
+        },
+        "local": {
+          "calls": 48,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 23552
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966103
+    },
+    {
+      "audit": 0.0126953125,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 20,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 9216
+        },
+        "informed": {
+          "calls": 5,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 1536
+        },
+        "local": {
+          "calls": 68,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 33792
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966104
+    },
+    {
+      "audit": -0.03369140625,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 26,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 12288
+        },
+        "informed": {
+          "calls": 5,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 1536
+        },
+        "local": {
+          "calls": 42,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 20480
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966105
+    },
+    {
+      "audit": 0.00146484375,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 9,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 3584
+        },
+        "informed": {
+          "calls": 5,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 1536
+        },
+        "local": {
+          "calls": 108,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 54272
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966106
+    },
+    {
+      "audit": 0.0078125,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 17,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 7680
+        },
+        "informed": {
+          "calls": 5,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 1536
+        },
+        "local": {
+          "calls": 40,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 19456
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966107
+    },
+    {
+      "audit": 0.01171875,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 4,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 1024
+        },
+        "informed": {
+          "calls": 3,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 512
+        },
+        "local": {
+          "calls": 356,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 181248
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966108
+    },
+    {
+      "audit": 0.00732421875,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 22,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 10240
+        },
+        "informed": {
+          "calls": 5,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 1536
+        },
+        "local": {
+          "calls": 22,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 10240
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966109
+    },
+    {
+      "audit": 0.00830078125,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 22,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 10240
+        },
+        "informed": {
+          "calls": 9,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 3584
+        },
+        "local": {
+          "calls": 36,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 17408
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966110
+    },
+    {
+      "audit": 0.01708984375,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 20,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 9216
+        },
+        "informed": {
+          "calls": 8,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 3072
+        },
+        "local": {
+          "calls": 16,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 7168
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966111
+    },
+    {
+      "audit": -0.0244140625,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 26,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 12288
+        },
+        "informed": {
+          "calls": 13,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 5632
+        },
+        "local": {
+          "calls": 14,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 6144
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966112
+    },
+    {
+      "audit": 0.0048828125,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 20,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 9216
+        },
+        "informed": {
+          "calls": 9,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 3584
+        },
+        "local": {
+          "calls": 120,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 60416
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966113
+    },
+    {
+      "audit": 0.0107421875,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 23,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 10752
+        },
+        "informed": {
+          "calls": 6,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 2048
+        },
+        "local": {
+          "calls": 134,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 67584
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966114
+    },
+    {
+      "audit": -0.02294921875,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 26,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 12288
+        },
+        "informed": {
+          "calls": 7,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 2560
+        },
+        "local": {
+          "calls": 54,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 26624
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966115
+    },
+    {
+      "audit": 0.01220703125,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 16,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 7168
+        },
+        "informed": {
+          "calls": 10,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 4096
+        },
+        "local": {
+          "calls": 148,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 74752
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966116
+    },
+    {
+      "audit": 0.01513671875,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 9,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 3584
+        },
+        "informed": {
+          "calls": 4,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 1024
+        },
+        "local": {
+          "calls": 234,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 118784
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966117
+    },
+    {
+      "audit": 0.0458984375,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 24,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 11264
+        },
+        "informed": {
+          "calls": 6,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 2048
+        },
+        "local": {
+          "calls": 62,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 30720
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966118
+    },
+    {
+      "audit": 0.0087890625,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 24,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 11264
+        },
+        "informed": {
+          "calls": 12,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 5120
+        },
+        "local": {
+          "calls": 128,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 64512
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966119
+    },
+    {
+      "audit": -0.017578125,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 20,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 9216
+        },
+        "informed": {
+          "calls": 6,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 2048
+        },
+        "local": {
+          "calls": 38,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 18432
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966120
+    },
+    {
+      "audit": -0.0107421875,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 22,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 10240
+        },
+        "informed": {
+          "calls": 5,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 1536
+        },
+        "local": {
+          "calls": 168,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 84992
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966121
+    },
+    {
+      "audit": 0.02490234375,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 8,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 3072
+        },
+        "informed": {
+          "calls": 3,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 512
+        },
+        "local": {
+          "calls": 98,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 49152
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966122
+    },
+    {
+      "audit": 0.01318359375,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 15,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 6656
+        },
+        "informed": {
+          "calls": 11,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 4608
+        },
+        "local": {
+          "calls": 152,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 76800
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966123
+    },
+    {
+      "audit": 0.01318359375,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 18,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 8192
+        },
+        "informed": {
+          "calls": 11,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 4608
+        },
+        "local": {
+          "calls": 60,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 29696
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966124
+    },
+    {
+      "audit": 0.00439453125,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 15,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 6656
+        },
+        "informed": {
+          "calls": 5,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 1536
+        },
+        "local": {
+          "calls": 118,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 59392
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966125
+    },
+    {
+      "audit": -0.0048828125,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 24,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 11264
+        },
+        "informed": {
+          "calls": 13,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 5632
+        },
+        "local": {
+          "calls": 70,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 34816
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966126
+    },
+    {
+      "audit": 0.0439453125,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 27,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 12800
+        },
+        "informed": {
+          "calls": 7,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 2560
+        },
+        "local": {
+          "calls": 34,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 16384
+        }
+      },
+      "mismatch": 0.05,
+      "seed": 966127
+    },
+    {
+      "audit": 0.02099609375,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 168,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 84992
+        },
+        "informed": {
+          "calls": 65,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 32256
+        },
+        "local": {
+          "calls": 50,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 24576
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966128
+    },
+    {
+      "audit": 0.01416015625,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 100,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 50176
+        },
+        "informed": {
+          "calls": 21,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 9728
+        },
+        "local": {
+          "calls": 98,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 49152
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966129
+    },
+    {
+      "audit": 0.02392578125,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 107,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 53760
+        },
+        "informed": {
+          "calls": 60,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 29696
+        },
+        "local": {
+          "calls": 76,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 37888
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966130
+    },
+    {
+      "audit": 0.01953125,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 52,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 25600
+        },
+        "informed": {
+          "calls": 37,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 17920
+        },
+        "local": {
+          "calls": 142,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 71680
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966131
+    },
+    {
+      "audit": 0.0458984375,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 60,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 29696
+        },
+        "informed": {
+          "calls": 45,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 22016
+        },
+        "local": {
+          "calls": 52,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 25600
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966132
+    },
+    {
+      "audit": 0.0234375,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 50,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 24576
+        },
+        "informed": {
+          "calls": 23,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 10752
+        },
+        "local": {
+          "calls": 160,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 80896
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966133
+    },
+    {
+      "audit": -0.0205078125,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 97,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 48640
+        },
+        "informed": {
+          "calls": 25,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 11776
+        },
+        "local": {
+          "calls": 262,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 133120
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966134
+    },
+    {
+      "audit": 0.0126953125,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 104,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 52224
+        },
+        "informed": {
+          "calls": 28,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 13312
+        },
+        "local": {
+          "calls": 218,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 110592
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966135
+    },
+    {
+      "audit": 0.0107421875,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 150,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 75776
+        },
+        "informed": {
+          "calls": 37,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 17920
+        },
+        "local": {
+          "calls": 190,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 96256
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966136
+    },
+    {
+      "audit": -0.02734375,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 53,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 26112
+        },
+        "informed": {
+          "calls": 32,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 15360
+        },
+        "local": {
+          "calls": 72,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 35840
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966137
+    },
+    {
+      "audit": -0.0107421875,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 87,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 43520
+        },
+        "informed": {
+          "calls": 25,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 11776
+        },
+        "local": {
+          "calls": 118,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 59392
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966138
+    },
+    {
+      "audit": 0.02099609375,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 62,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 30720
+        },
+        "informed": {
+          "calls": 13,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 5632
+        },
+        "local": {
+          "calls": 96,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 48128
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966139
+    },
+    {
+      "audit": 0.01513671875,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 167,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 84480
+        },
+        "informed": {
+          "calls": 18,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 8192
+        },
+        "local": {
+          "calls": 378,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 192512
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966140
+    },
+    {
+      "audit": 0.01025390625,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 33,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 15872
+        },
+        "informed": {
+          "calls": 24,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 11264
+        },
+        "local": {
+          "calls": 32,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 15360
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966141
+    },
+    {
+      "audit": 0.0087890625,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 32,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 15360
+        },
+        "informed": {
+          "calls": 19,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 8704
+        },
+        "local": {
+          "calls": 116,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 58368
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966142
+    },
+    {
+      "audit": 0.01904296875,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 186,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 94208
+        },
+        "informed": {
+          "calls": 158,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 79872
+        },
+        "local": {
+          "calls": 84,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 41984
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966143
+    },
+    {
+      "audit": 0.00390625,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 83,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 41472
+        },
+        "informed": {
+          "calls": 55,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 27136
+        },
+        "local": {
+          "calls": 54,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 26624
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966144
+    },
+    {
+      "audit": 0.01806640625,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 76,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 37888
+        },
+        "informed": {
+          "calls": 54,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 26624
+        },
+        "local": {
+          "calls": 124,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 62464
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966145
+    },
+    {
+      "audit": 0.017578125,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 31,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 14848
+        },
+        "informed": {
+          "calls": 19,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 8704
+        },
+        "local": {
+          "calls": 48,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 23552
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966146
+    },
+    {
+      "audit": 0.01220703125,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 147,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 74240
+        },
+        "informed": {
+          "calls": 49,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 24064
+        },
+        "local": {
+          "calls": 98,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 49152
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966147
+    },
+    {
+      "audit": 0.0263671875,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 42,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 20480
+        },
+        "informed": {
+          "calls": 30,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 14336
+        },
+        "local": {
+          "calls": 190,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 96256
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966148
+    },
+    {
+      "audit": -0.00146484375,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 68,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 33792
+        },
+        "informed": {
+          "calls": 28,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 13312
+        },
+        "local": {
+          "calls": 22,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 10240
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966149
+    },
+    {
+      "audit": -0.01318359375,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 76,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 37888
+        },
+        "informed": {
+          "calls": 14,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 6144
+        },
+        "local": {
+          "calls": 140,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 70656
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966150
+    },
+    {
+      "audit": 0.00146484375,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 37,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 17920
+        },
+        "informed": {
+          "calls": 25,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 11776
+        },
+        "local": {
+          "calls": 126,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 63488
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966151
+    },
+    {
+      "audit": 0.02001953125,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 128,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 64512
+        },
+        "informed": {
+          "calls": 57,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 28160
+        },
+        "local": {
+          "calls": 78,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 38912
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966152
+    },
+    {
+      "audit": -0.01611328125,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 80,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 39936
+        },
+        "informed": {
+          "calls": 51,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 25088
+        },
+        "local": {
+          "calls": 158,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 79872
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966153
+    },
+    {
+      "audit": -0.0185546875,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 54,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 26624
+        },
+        "informed": {
+          "calls": 19,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 8704
+        },
+        "local": {
+          "calls": 102,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 51200
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966154
+    },
+    {
+      "audit": 0.0380859375,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 47,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 23040
+        },
+        "informed": {
+          "calls": 26,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 12288
+        },
+        "local": {
+          "calls": 52,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 25600
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966155
+    },
+    {
+      "audit": 0.01025390625,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 87,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 43520
+        },
+        "informed": {
+          "calls": 46,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 22528
+        },
+        "local": {
+          "calls": 218,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 110592
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966156
+    },
+    {
+      "audit": 0.01904296875,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 76,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 37888
+        },
+        "informed": {
+          "calls": 45,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 22016
+        },
+        "local": {
+          "calls": 100,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 50176
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966157
+    },
+    {
+      "audit": 0.02490234375,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 88,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 44032
+        },
+        "informed": {
+          "calls": 45,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 22016
+        },
+        "local": {
+          "calls": 22,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 10240
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966158
+    },
+    {
+      "audit": 0.005859375,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 96,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 48128
+        },
+        "informed": {
+          "calls": 87,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 43520
+        },
+        "local": {
+          "calls": 178,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 90112
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966159
+    },
+    {
+      "audit": 0.017578125,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 111,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 55808
+        },
+        "informed": {
+          "calls": 58,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 28672
+        },
+        "local": {
+          "calls": 56,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 27648
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966160
+    },
+    {
+      "audit": -0.00146484375,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 46,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 22528
+        },
+        "informed": {
+          "calls": 14,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 6144
+        },
+        "local": {
+          "calls": 292,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 148480
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966161
+    },
+    {
+      "audit": 0.0185546875,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 22,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 10240
+        },
+        "informed": {
+          "calls": 8,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 3072
+        },
+        "local": {
+          "calls": 78,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 38912
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966162
+    },
+    {
+      "audit": 0.009765625,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 93,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 46592
+        },
+        "informed": {
+          "calls": 21,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 9728
+        },
+        "local": {
+          "calls": 48,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 23552
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966163
+    },
+    {
+      "audit": -0.00927734375,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 44,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 21504
+        },
+        "informed": {
+          "calls": 28,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 13312
+        },
+        "local": {
+          "calls": 52,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 25600
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966164
+    },
+    {
+      "audit": 0.01806640625,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 92,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 46080
+        },
+        "informed": {
+          "calls": 46,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 22528
+        },
+        "local": {
+          "calls": 36,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 17408
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966165
+    },
+    {
+      "audit": 0.00439453125,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 93,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 46592
+        },
+        "informed": {
+          "calls": 72,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 35840
+        },
+        "local": {
+          "calls": 178,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 90112
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966166
+    },
+    {
+      "audit": -0.009765625,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 83,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 41472
+        },
+        "informed": {
+          "calls": 27,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 12800
+        },
+        "local": {
+          "calls": 32,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 15360
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966167
+    },
+    {
+      "audit": 0.0107421875,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 81,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 40448
+        },
+        "informed": {
+          "calls": 23,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 10752
+        },
+        "local": {
+          "calls": 24,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 11264
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966168
+    },
+    {
+      "audit": 0.013671875,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 37,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 17920
+        },
+        "informed": {
+          "calls": 13,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 5632
+        },
+        "local": {
+          "calls": 66,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 32768
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966169
+    },
+    {
+      "audit": 0.02001953125,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 104,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 52224
+        },
+        "informed": {
+          "calls": 35,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 16896
+        },
+        "local": {
+          "calls": 38,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 18432
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966170
+    },
+    {
+      "audit": 0.01953125,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 113,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 56832
+        },
+        "informed": {
+          "calls": 71,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 35328
+        },
+        "local": {
+          "calls": 86,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 43008
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966171
+    },
+    {
+      "audit": 0.01025390625,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 91,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 45568
+        },
+        "informed": {
+          "calls": 17,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 7680
+        },
+        "local": {
+          "calls": 172,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 87040
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966172
+    },
+    {
+      "audit": 0.01318359375,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 35,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 16896
+        },
+        "informed": {
+          "calls": 10,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 4096
+        },
+        "local": {
+          "calls": 122,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 61440
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966173
+    },
+    {
+      "audit": -0.00244140625,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 130,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 65536
+        },
+        "informed": {
+          "calls": 16,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 7168
+        },
+        "local": {
+          "calls": 32,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 15360
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966174
+    },
+    {
+      "audit": 0.01123046875,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 93,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 46592
+        },
+        "informed": {
+          "calls": 17,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 7680
+        },
+        "local": {
+          "calls": 50,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 24576
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966175
+    },
+    {
+      "audit": -0.00927734375,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 24,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 11264
+        },
+        "informed": {
+          "calls": 13,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 5632
+        },
+        "local": {
+          "calls": 166,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 83968
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966176
+    },
+    {
+      "audit": 0.01611328125,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 59,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 29184
+        },
+        "informed": {
+          "calls": 16,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 7168
+        },
+        "local": {
+          "calls": 26,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 12288
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966177
+    },
+    {
+      "audit": 0.00341796875,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 147,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 74240
+        },
+        "informed": {
+          "calls": 38,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 18432
+        },
+        "local": {
+          "calls": 34,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 16384
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966178
+    },
+    {
+      "audit": 0.009765625,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 84,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 41984
+        },
+        "informed": {
+          "calls": 35,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 16896
+        },
+        "local": {
+          "calls": 60,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 29696
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966179
+    },
+    {
+      "audit": -0.02734375,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 131,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 66048
+        },
+        "informed": {
+          "calls": 76,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 37888
+        },
+        "local": {
+          "calls": 30,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 14336
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966180
+    },
+    {
+      "audit": 0.021484375,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 105,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 52736
+        },
+        "informed": {
+          "calls": 23,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 10752
+        },
+        "local": {
+          "calls": 146,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 73728
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966181
+    },
+    {
+      "audit": 0.0234375,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 108,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 54272
+        },
+        "informed": {
+          "calls": 60,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 29696
+        },
+        "local": {
+          "calls": 470,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 239616
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966182
+    },
+    {
+      "audit": 0.01611328125,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 100,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 50176
+        },
+        "informed": {
+          "calls": 34,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 16384
+        },
+        "local": {
+          "calls": 284,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 144384
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966183
+    },
+    {
+      "audit": -0.01806640625,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 64,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 31744
+        },
+        "informed": {
+          "calls": 26,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 12288
+        },
+        "local": {
+          "calls": 54,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 26624
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966184
+    },
+    {
+      "audit": -0.00732421875,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 30,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 14336
+        },
+        "informed": {
+          "calls": 11,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 4608
+        },
+        "local": {
+          "calls": 52,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 25600
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966185
+    },
+    {
+      "audit": -0.00244140625,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 75,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 37376
+        },
+        "informed": {
+          "calls": 15,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 6656
+        },
+        "local": {
+          "calls": 70,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 34816
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966186
+    },
+    {
+      "audit": -0.01123046875,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 43,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 20992
+        },
+        "informed": {
+          "calls": 22,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 10240
+        },
+        "local": {
+          "calls": 40,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 19456
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966187
+    },
+    {
+      "audit": 0.02685546875,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 38,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 18432
+        },
+        "informed": {
+          "calls": 10,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 4096
+        },
+        "local": {
+          "calls": 174,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 88064
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966188
+    },
+    {
+      "audit": -0.02783203125,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 98,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 49152
+        },
+        "informed": {
+          "calls": 27,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 12800
+        },
+        "local": {
+          "calls": 56,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 27648
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966189
+    },
+    {
+      "audit": 0.017578125,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 35,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 16896
+        },
+        "informed": {
+          "calls": 14,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 6144
+        },
+        "local": {
+          "calls": 184,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 93184
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966190
+    },
+    {
+      "audit": 0.01025390625,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 101,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 50688
+        },
+        "informed": {
+          "calls": 12,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 5120
+        },
+        "local": {
+          "calls": 18,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 8192
+        }
+      },
+      "mismatch": 0.25,
+      "seed": 966191
+    },
+    {
+      "audit": -0.00830078125,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 361,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 183808
+        },
+        "informed": {
+          "calls": 157,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 79360
+        },
+        "local": {
+          "calls": 230,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 116736
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966192
+    },
+    {
+      "audit": 0.0185546875,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 143,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 72192
+        },
+        "informed": {
+          "calls": 101,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 50688
+        },
+        "local": {
+          "calls": 302,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 153600
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966193
+    },
+    {
+      "audit": 0.03369140625,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 120,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 60416
+        },
+        "informed": {
+          "calls": 80,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 39936
+        },
+        "local": {
+          "calls": 88,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 44032
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966194
+    },
+    {
+      "audit": 0.01220703125,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 87,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 43520
+        },
+        "informed": {
+          "calls": 42,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 20480
+        },
+        "local": {
+          "calls": 164,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 82944
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966195
+    },
+    {
+      "audit": -0.00732421875,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 471,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 240128
+        },
+        "informed": {
+          "calls": 124,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 62464
+        },
+        "local": {
+          "calls": 222,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 112640
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966196
+    },
+    {
+      "audit": 0.0126953125,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 332,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 168960
+        },
+        "informed": {
+          "calls": 179,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 90624
+        },
+        "local": {
+          "calls": 76,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 37888
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966197
+    },
+    {
+      "audit": -0.00830078125,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 206,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 104448
+        },
+        "informed": {
+          "calls": 77,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 38400
+        },
+        "local": {
+          "calls": 276,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 140288
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966198
+    },
+    {
+      "audit": -0.0107421875,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 303,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 154112
+        },
+        "informed": {
+          "calls": 283,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 143872
+        },
+        "local": {
+          "calls": 96,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 48128
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966199
+    },
+    {
+      "audit": 0.02294921875,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 310,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 157696
+        },
+        "informed": {
+          "calls": 258,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 131072
+        },
+        "local": {
+          "calls": 130,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 65536
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966200
+    },
+    {
+      "audit": 0.0048828125,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 146,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 73728
+        },
+        "informed": {
+          "calls": 109,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 54784
+        },
+        "local": {
+          "calls": 216,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 109568
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966201
+    },
+    {
+      "audit": -0.01025390625,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 311,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 158208
+        },
+        "informed": {
+          "calls": 143,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 72192
+        },
+        "local": {
+          "calls": 218,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 110592
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966202
+    },
+    {
+      "audit": 0.01123046875,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 126,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 63488
+        },
+        "informed": {
+          "calls": 51,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 25088
+        },
+        "local": {
+          "calls": 116,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 58368
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966203
+    },
+    {
+      "audit": 0.01025390625,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 235,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 119296
+        },
+        "informed": {
+          "calls": 180,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 91136
+        },
+        "local": {
+          "calls": 198,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 100352
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966204
+    },
+    {
+      "audit": 0.0009765625,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 159,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 80384
+        },
+        "informed": {
+          "calls": 96,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 48128
+        },
+        "local": {
+          "calls": 94,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 47104
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966205
+    },
+    {
+      "audit": 0.03125,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 253,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 128512
+        },
+        "informed": {
+          "calls": 192,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 97280
+        },
+        "local": {
+          "calls": 270,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 137216
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966206
+    },
+    {
+      "audit": 0.0166015625,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 233,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 118272
+        },
+        "informed": {
+          "calls": 176,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 89088
+        },
+        "local": {
+          "calls": 286,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 145408
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966207
+    },
+    {
+      "audit": -0.0048828125,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 371,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 188928
+        },
+        "informed": {
+          "calls": 207,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 104960
+        },
+        "local": {
+          "calls": 84,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 41984
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966208
+    },
+    {
+      "audit": 0.005859375,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 116,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 58368
+        },
+        "informed": {
+          "calls": 45,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 22016
+        },
+        "local": {
+          "calls": 42,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 20480
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966209
+    },
+    {
+      "audit": 0.00634765625,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 315,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 160256
+        },
+        "informed": {
+          "calls": 179,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 90624
+        },
+        "local": {
+          "calls": 70,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 34816
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966210
+    },
+    {
+      "audit": 0.025390625,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 124,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 62464
+        },
+        "informed": {
+          "calls": 89,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 44544
+        },
+        "local": {
+          "calls": 234,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 118784
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966211
+    },
+    {
+      "audit": 0.0126953125,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 170,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 86016
+        },
+        "informed": {
+          "calls": 66,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 32768
+        },
+        "local": {
+          "calls": 116,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 58368
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966212
+    },
+    {
+      "audit": 0.01318359375,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 224,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 113664
+        },
+        "informed": {
+          "calls": 149,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 75264
+        },
+        "local": {
+          "calls": 122,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 61440
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966213
+    },
+    {
+      "audit": -0.02197265625,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 245,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 124416
+        },
+        "informed": {
+          "calls": 55,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 27136
+        },
+        "local": {
+          "calls": 236,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 119808
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966214
+    },
+    {
+      "audit": 0.0361328125,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 326,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 165888
+        },
+        "informed": {
+          "calls": 134,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 67584
+        },
+        "local": {
+          "calls": 64,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 31744
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966215
+    },
+    {
+      "audit": -0.0087890625,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 252,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 128000
+        },
+        "informed": {
+          "calls": 160,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 80896
+        },
+        "local": {
+          "calls": 104,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 52224
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966216
+    },
+    {
+      "audit": 0.01318359375,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 191,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 96768
+        },
+        "informed": {
+          "calls": 86,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 43008
+        },
+        "local": {
+          "calls": 78,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 38912
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966217
+    },
+    {
+      "audit": 0.009765625,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 177,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 89600
+        },
+        "informed": {
+          "calls": 126,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 63488
+        },
+        "local": {
+          "calls": 128,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 64512
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966218
+    },
+    {
+      "audit": -0.013671875,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 355,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 180736
+        },
+        "informed": {
+          "calls": 220,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 111616
+        },
+        "local": {
+          "calls": 196,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 99328
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966219
+    },
+    {
+      "audit": 0.0009765625,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 226,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 114688
+        },
+        "informed": {
+          "calls": 76,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 37888
+        },
+        "local": {
+          "calls": 156,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 78848
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966220
+    },
+    {
+      "audit": 0.0185546875,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 100,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 50176
+        },
+        "informed": {
+          "calls": 61,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 30208
+        },
+        "local": {
+          "calls": 176,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 89088
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966221
+    },
+    {
+      "audit": -0.00927734375,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 113,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 56832
+        },
+        "informed": {
+          "calls": 79,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 39424
+        },
+        "local": {
+          "calls": 148,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 74752
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966222
+    },
+    {
+      "audit": -0.0107421875,
+      "gain": 0.01,
+      "methods": {
+        "adaptive": {
+          "calls": 217,
+          "selected": true,
+          "status": "better",
+          "test": true,
+          "training": 110080
+        },
+        "informed": {
+          "calls": 182,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 92160
+        },
+        "local": {
+          "calls": 234,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 118784
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966223
+    },
+    {
+      "audit": -0.02099609375,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 330,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 167936
+        },
+        "informed": {
+          "calls": 146,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 73728
+        },
+        "local": {
+          "calls": 262,
+          "selected": true,
+          "status": "approve",
+          "test": true,
+          "training": 133120
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966224
+    },
+    {
+      "audit": -0.009765625,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 312,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 158720
+        },
+        "informed": {
+          "calls": 111,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 55808
+        },
+        "local": {
+          "calls": 40,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 19456
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966225
+    },
+    {
+      "audit": 0.01708984375,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 149,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 75264
+        },
+        "informed": {
+          "calls": 87,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 43520
+        },
+        "local": {
+          "calls": 16,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 7168
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966226
+    },
+    {
+      "audit": -0.01806640625,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 240,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 121856
+        },
+        "informed": {
+          "calls": 126,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 63488
+        },
+        "local": {
+          "calls": 62,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 30720
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966227
+    },
+    {
+      "audit": -0.0009765625,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 31,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 14848
+        },
+        "informed": {
+          "calls": 14,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 6144
+        },
+        "local": {
+          "calls": 48,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 23552
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966228
+    },
+    {
+      "audit": -0.00830078125,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 394,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 200704
+        },
+        "informed": {
+          "calls": 70,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 34816
+        },
+        "local": {
+          "calls": 34,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 16384
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966229
+    },
+    {
+      "audit": 0.0087890625,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 218,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 110592
+        },
+        "informed": {
+          "calls": 66,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 32768
+        },
+        "local": {
+          "calls": 34,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 16384
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966230
+    },
+    {
+      "audit": 0.005859375,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 106,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 53248
+        },
+        "informed": {
+          "calls": 34,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 16384
+        },
+        "local": {
+          "calls": 116,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 58368
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966231
+    },
+    {
+      "audit": 0.0009765625,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 287,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 145920
+        },
+        "informed": {
+          "calls": 53,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 26112
+        },
+        "local": {
+          "calls": 58,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 28672
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966232
+    },
+    {
+      "audit": 0.02001953125,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 308,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 156672
+        },
+        "informed": {
+          "calls": 86,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 43008
+        },
+        "local": {
+          "calls": 194,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 98304
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966233
+    },
+    {
+      "audit": 0.0107421875,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 376,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 191488
+        },
+        "informed": {
+          "calls": 46,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 22528
+        },
+        "local": {
+          "calls": 30,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 14336
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966234
+    },
+    {
+      "audit": -0.0205078125,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 442,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 225280
+        },
+        "informed": {
+          "calls": 71,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 35328
+        },
+        "local": {
+          "calls": 42,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 20480
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966235
+    },
+    {
+      "audit": -0.0283203125,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 232,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 117760
+        },
+        "informed": {
+          "calls": 106,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 53248
+        },
+        "local": {
+          "calls": 54,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 26624
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966236
+    },
+    {
+      "audit": 0.01318359375,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 112,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 56320
+        },
+        "informed": {
+          "calls": 59,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 29184
+        },
+        "local": {
+          "calls": 66,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 32768
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966237
+    },
+    {
+      "audit": 0.00341796875,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 142,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 71680
+        },
+        "informed": {
+          "calls": 17,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 7680
+        },
+        "local": {
+          "calls": 98,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 49152
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966238
+    },
+    {
+      "audit": 0.03173828125,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 486,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 247808
+        },
+        "informed": {
+          "calls": 83,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 41472
+        },
+        "local": {
+          "calls": 82,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 40960
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966239
+    },
+    {
+      "audit": -0.01123046875,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 216,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 109568
+        },
+        "informed": {
+          "calls": 45,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 22016
+        },
+        "local": {
+          "calls": 18,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 8192
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966240
+    },
+    {
+      "audit": 0.01318359375,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 139,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 70144
+        },
+        "informed": {
+          "calls": 44,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 21504
+        },
+        "local": {
+          "calls": 66,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 32768
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966241
+    },
+    {
+      "audit": -0.0087890625,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 218,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 110592
+        },
+        "informed": {
+          "calls": 60,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 29696
+        },
+        "local": {
+          "calls": 104,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 52224
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966242
+    },
+    {
+      "audit": -0.00341796875,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 306,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 155648
+        },
+        "informed": {
+          "calls": 156,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 78848
+        },
+        "local": {
+          "calls": 76,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 37888
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966243
+    },
+    {
+      "audit": -0.0224609375,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 609,
+          "selected": false,
+          "status": "unresolved",
+          "test": false,
+          "training": 310506
+        },
+        "informed": {
+          "calls": 50,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 24576
+        },
+        "local": {
+          "calls": 42,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 20480
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966244
+    },
+    {
+      "audit": -0.0029296875,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 74,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 36864
+        },
+        "informed": {
+          "calls": 31,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 14848
+        },
+        "local": {
+          "calls": 10,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 4096
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966245
+    },
+    {
+      "audit": 0.0185546875,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 531,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 270848
+        },
+        "informed": {
+          "calls": 145,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 73216
+        },
+        "local": {
+          "calls": 134,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 67584
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966246
+    },
+    {
+      "audit": 0.00146484375,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 314,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 159744
+        },
+        "informed": {
+          "calls": 127,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 64000
+        },
+        "local": {
+          "calls": 54,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 26624
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966247
+    },
+    {
+      "audit": 0.0185546875,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 228,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 115712
+        },
+        "informed": {
+          "calls": 87,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 43520
+        },
+        "local": {
+          "calls": 184,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 93184
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966248
+    },
+    {
+      "audit": 0.01220703125,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 147,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 74240
+        },
+        "informed": {
+          "calls": 74,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 36864
+        },
+        "local": {
+          "calls": 66,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 32768
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966249
+    },
+    {
+      "audit": -0.00341796875,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 499,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 254464
+        },
+        "informed": {
+          "calls": 105,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 52736
+        },
+        "local": {
+          "calls": 54,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 26624
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966250
+    },
+    {
+      "audit": 0.0029296875,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 213,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 108032
+        },
+        "informed": {
+          "calls": 142,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 71680
+        },
+        "local": {
+          "calls": 38,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 18432
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966251
+    },
+    {
+      "audit": 0.01220703125,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 192,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 97280
+        },
+        "informed": {
+          "calls": 69,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 34304
+        },
+        "local": {
+          "calls": 144,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 72704
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966252
+    },
+    {
+      "audit": 0.0322265625,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 228,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 115712
+        },
+        "informed": {
+          "calls": 44,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 21504
+        },
+        "local": {
+          "calls": 98,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 49152
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966253
+    },
+    {
+      "audit": -0.0224609375,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 566,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 288768
+        },
+        "informed": {
+          "calls": 24,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 11264
+        },
+        "local": {
+          "calls": 30,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 14336
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966254
+    },
+    {
+      "audit": -0.013671875,
+      "gain": 0.0,
+      "methods": {
+        "adaptive": {
+          "calls": 384,
+          "selected": false,
+          "status": "below_target",
+          "test": false,
+          "training": 195584
+        },
+        "informed": {
+          "calls": 85,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 42496
+        },
+        "local": {
+          "calls": 60,
+          "selected": false,
+          "status": "hold",
+          "test": false,
+          "training": 29696
+        }
+      },
+      "mismatch": 1.0,
+      "seed": 966255
+    }
+  ]
+}

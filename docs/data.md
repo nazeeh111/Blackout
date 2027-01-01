@@ -59,3 +59,98 @@ The full archive was unavailable in the development environment. The reported si
 A **separate published-summary check** uses the tutorial's first-probe, first-wire local shadow matrix after 10,000 samples. Converting the matrix to Bloch coordinates gives approximately $(-0.6216,-0.5448,-0.2622)$. The dataset guide gives an all-rows Z shadow estimate of $-0.26416043$. Under the uniform Pauli inverse-channel convention, multiplying by the number of shots and dividing by three recovers the signed Z totals. Display rounding allows a unique integer for each, $-874$ and $-24699$. If the two public summaries refer to the same file revision and order, the remaining 270,500 rows imply a Z estimate of $-0.2642329020$.
 
 [The example](../examples/kolkata_projection.py) trains an executable two-wire purification of the first marginal with a single auxiliary qubit. The fitted Z differs from the implied remainder by about 0.00203. The held-out coordinate is reconstructed from public summaries. This is a consistency calculation, with no independence claim and no information about the remaining fifteen wires. The quoted summaries are transformed for the example, with their source terms retained. The exact sign totals matter because a naive subtraction of the two means would weight the observations incorrectly.
+
+## IonQ Forte
+
+The [upstream data repository](https://github.com/ionq-publications/forte_aq29_data/tree/3713aaa8104c33f288096dc45f12371ee54ccfa5) accompanies [Benchmarking a trapped-ion quantum computer with 30 qubits](https://arxiv.org/abs/2308.05071). Copyright IonQ Inc. The data are licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Use the upstream file only where those terms permit it. The Blackout distribution includes an adapter and derived evaluation statistics. It contains no original Forte dataset.
+
+Take the exact bytes of [results/data_AQcircuits.json](https://github.com/ionq-publications/forte_aq29_data/blob/3713aaa8104c33f288096dc45f12371ee54ccfa5/results/data_AQcircuits.json). The file is 9,754,933 bytes. Its Git blob ID is `cbbbfe37be88c817400025d3230a1d70df032183`. The SHA-256 digest is `ebaa8563ed37a71e17c36bd72dcae6ab25bce65d8af0ff36f3d9f9f17d9c3474`.
+
+~~~python
+from blackout import Lab
+from blackout.datasets import forte
+
+records = forte("/path/to/data_AQcircuits.json")
+record = next(r for r in records if r.wires >= 10)
+log = record.log(0)                  # one measured compilation variant
+lab = Lab(log, max_rank=1)
+energy = {f"Z{i} Z{i+1}": -1 for i in range(log.wires-1)}
+alignment = lab.align(energy)
+print(alignment.mask, alignment.optimum)
+print(lab.verify(alignment))
+~~~
+
+The reader checks the file digest, 258 records, 25 compilations per record and 100 attempts per compilation. It reconstructs the integer histograms from `measured_variant_probabilities` and verifies every total. Simulated probabilities never supply measurements. Use wire zero for the least significant bit of the published outcome key. This is a scoring convention, with no assumption about physical adjacency.
+
+The [readout study](../benchmarks/forte_protocol.md) uses all 159 records with at least ten outcome wires. It randomizes the order within each compilation and works on complete, equally weighted strata. This retrospective reconstruction assumes stability and exchangeability within strata. No chronological or drift evidence can be recovered from these aggregate histograms. The observed detector law already includes hardware imperfections. The only measured basis is computational. A reversible software mask can implement the relevant transformation exactly. These records cannot validate arbitrary rotations or establish a quantum advantage.
+
+The [derived results](../results/forte.json) preserve indices, family, learned mask, signed held-out changes, costs and comparison intervals. They omit shot rows and outcome histograms. The original study and its authors do not endorse this reuse.
+
+## IBM Phoenix
+
+The third-party source is Mahara Taylor (2026), [Quantum Teleportation Benchmark](https://github.com/maharataylor92-source/quantum-teleportation-benchmark/tree/0807002a322c209688cd577f390adc8e39b1a6b9), [DOI 10.5281/zenodo.23809804](https://doi.org/10.5281/zenodo.23809804). The [repository terms](https://github.com/maharataylor92-source/quantum-teleportation-benchmark/blob/0807002a322c209688cd577f390adc8e39b1a6b9/README.md#license) identify [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) for the data. The author reports these jobs on `ibm_phoenix`. See [results sections 9 and 10](https://github.com/maharataylor92-source/quantum-teleportation-benchmark/blob/0807002a322c209688cd577f390adc8e39b1a6b9/RESULTS.md) for the acquisition notes. No hardware identity or execution was independently authenticated.
+
+Use the exact bytes in the [pinned data folder](https://github.com/maharataylor92-source/quantum-teleportation-benchmark/tree/0807002a322c209688cd577f390adc8e39b1a6b9/data). Keep these files local.
+
+| File | Reported job | Attempts | SHA-256 |
+|---|---|---:|---|
+| `postselection_phoenix_results.json` | `dbkcb6gnceqs73aljkfg` | 6,144 | `8ca87069f1faeb755afed55cb9d7e5ef72d3952c30acca9a9eb161e260f85bdb` |
+| `bobfirst_phoenix_results.json` | `dbkcg0t6p51s73cmc3vg` | 24,576 | `68ca224e6e06b88f4536882d77a1581e28f32a0582d4ffc4a100d893b274a802` |
+| `bellpair_phoenix_results.json` | `dbl92nl8mdtc73d5mqmg` | 36,864 | `f11116250df54bfec8dde2e26564b134678c4976b6ee7041447d73fd38535c91` |
+
+~~~sh
+python -m benchmarks.phoenix /path/to/data --out experiments-local/phoenix.json --export frame-study
+blackout verify frame-study/compressed
+blackout verify --log frame-study/pair.json --from-study frame-study frame-study/quote.json
+~~~
+
+### Teleportation feedback
+
+The first two jobs, reported November 2, use six separately prepared eigenstates. The benchmark binds each acquisition to its designated role. Alice's two measured bits record a Bell analysis. Bob's output is read in the eigenstate's matched basis without the usual feed-forward correction. Each record supplies the complete three-bit histogram. The reader recovers the reported baseline using all attempts. For a Z query use Alice's high bit to flip Bob's answer. For X use her low bit. For Y use their XOR. The [feedback learner](phoenix.md) optimizes new communication and decoding tables on these measurements and scores them separately. This uses the recorded outcome law, including any readout errors. It cannot validate arbitrary off-axis coherent control or estimate a processor speedup.
+
+### Independent pair calibration
+
+The third job, reported November 3, is **a different experiment**. It stops after preparing a Bell pair on sites 80 and 81 and measures each of nine product Pauli settings on 4,096 copies. The [original script](https://github.com/maharataylor92-source/quantum-teleportation-benchmark/blob/0807002a322c209688cd577f390adc8e39b1a6b9/notebooks/bellpair_phoenix.py) reports sign averages. For each average $x$, the adapter requires $4096(1+x)/2$ to be an exact integer. It imports just those product counts. No per-site outcomes, chronological prefixes or decisions from the other two jobs enter the log.
+
+For the [joint experiment](joint.md), the relevant difference is $(XX-ZZ)/2$ and the product sign is $-YY$. Use all nine settings and charge all 36,864 copies. The observed gain is unresolved. The following are hypothetical prices for **additional** complete copies to test a 0.01 gain at 1.25% size and 10% miss allowance. Each scenario assumes a common physical source, archive sign bias at most $2v$ and fresh readout error at most $v$ in total variation. No scenario certifies the device actually meets that allowance.
+
+| Assumed error $v$ | Disagreement ceiling | Extra joint copies sufficient |
+|---:|---:|---:|
+| 0 | 1.708% | 4,043 |
+| 0.01% | 1.718% | 4,468 |
+| 0.05% | 1.758% | 6,887 |
+| 0.10% | 1.808% | 13,215 |
+| 0.20% | 1.908% | 135,686 |
+| 0.25% | — | No quote |
+
+These are sufficient caps from the one-sided planner. Other procedures could be cheaper. A missing quote does not prove impossibility. The fresh-start local limit cannot be applied to this informative archive. Hardware calibration charges are unknown. The [released records](../results/phoenix.json) contain policy tables, performance and prices derived from the reported measurements. The originals and private verification bundles remain separate. With `--export frame-study` the script writes each sensitivity case in `scenario-N`, where N is the error allowance in basis points. For example, verify the 0.20% scenario with
+
+~~~sh
+blackout verify --log frame-study/scenario-20/pair.json --from-study frame-study/scenario-20 \
+    frame-study/scenario-20/quote.json frame-study/scenario-20/comparison.json
+~~~
+
+Scenario 25 has no quoted experiment and therefore only a comparison.
+
+### Single-qubit output tomography
+
+These are **two more jobs**, independent of the feedback and pair-calibration files. The same Taylor source and CC BY 4.0 terms apply. The [author's report](https://github.com/maharataylor92-source/quantum-teleportation-benchmark/blob/0807002a322c209688cd577f390adc8e39b1a6b9/RESULTS.md) identifies Kingston in section 3.2 and Phoenix in 9.2. Each file describes 18 output settings with live teleportation corrections. There are no available single-shot pairings across settings. Calibration overhead, temporal correlation and drift logs are unknown.
+
+| Original file in `data/` | IBM job | Attempts | SHA-256 |
+|---|---|---:|---|
+| [hardware_tomography_results.csv](https://github.com/maharataylor92-source/quantum-teleportation-benchmark/blob/0807002a322c209688cd577f390adc8e39b1a6b9/data/hardware_tomography_results.csv) | `dbh7rtpt9uhs73c9m0tg` | 18,432 | `e78d636544cbe0c840b42c18debcf76d3b575fe4be9503d433b1695676635909` |
+| [tomography_phoenix_results.json](https://github.com/maharataylor92-source/quantum-teleportation-benchmark/blob/0807002a322c209688cd577f390adc8e39b1a6b9/data/tomography_phoenix_results.json) | `dbkcbo9kdqps73926160` | 18,432 | `8112521b03fc1c5b0b808d7d169241eb480777f403fbf8810e439dea08a4f557` |
+
+Use the original bytes, including CSV line endings. The adapter validates each source digest, maps the six prepared Pauli eigenstates and reconstructs bit-zero counts by rounding $512(1+x)$ for each reported mean $x$. The possible spacing is $1/512$ so a Kingston value rounded to four decimal places identifies at most one count. The Phoenix values identify counts directly. Each row must also reproduce the corresponding reported fidelity to the printed precision. See the [Phoenix acquisition script](https://github.com/maharataylor92-source/quantum-teleportation-benchmark/blob/0807002a322c209688cd577f390adc8e39b1a6b9/notebooks/tomography_phoenix.py).
+
+From the checkout, point `DATA` at the local directory containing both original files. The export contains reconstructed counts. Keep it private.
+
+~~~sh
+python -m benchmarks.process "$DATA" --out experiments-local/process.json \
+    --export experiments-local/models --profile experiments-local/process.cpu
+python -ISB src/blackout/audit.py experiments-local/models/*/*.json
+blackout verify experiments-local/models/kingston/unital-4-empirical \
+    experiments-local/models/phoenix/unital-2-robust
+~~~
+
+See [the learning procedure and limitations](process.md) and the [protocol](../benchmarks/process_protocol.md). The executable models and both tests reuse the same records. Only aggregate numerical results ship.

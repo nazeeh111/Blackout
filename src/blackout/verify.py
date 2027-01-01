@@ -813,7 +813,24 @@ def _unique(pairs):
 
 
 def check(d):
-    if d["format"] in ("blackout.comparison/2", "blackout.forecast/2", "blackout.budget/2"):
+    if d["format"] in (
+        "blackout.comparison/2",
+        "blackout.forecast/2",
+        "blackout.budget/2",
+        "blackout.alignment/1",
+        "blackout.receiver/1",
+        "blackout.access/1",
+        "blackout.power/1",
+        "blackout.envelope/1",
+        "blackout.allocation/1",
+        "blackout.joint/1",
+        "blackout.schedule/1",
+        "blackout.syndrome/1",
+        "blackout.process/1",
+        "blackout.readout/1",
+        "blackout.gates/1",
+        "blackout.hybrid/1",
+    ):
         if not __package__:
             raise ValueError("Use the standalone audit.py for Pauli comparisons and forecasts")
         from .audit import check as audit

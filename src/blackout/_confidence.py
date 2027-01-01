@@ -6,6 +6,7 @@ from __future__ import annotations
 
 import math
 from fractions import Fraction
+from functools import lru_cache
 
 
 def _lower(mean, budget):
@@ -27,6 +28,7 @@ def _lower(mean, budget):
     return max(0.0, lo - 2e-15)
 
 
+@lru_cache(maxsize=8192)
 def parity_interval(wires, weight, n, signed, lost, bias, alpha):
     """Simultaneously cover every Pauli word and every query time.
 

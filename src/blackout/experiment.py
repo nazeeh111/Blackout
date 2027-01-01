@@ -5,14 +5,16 @@ from __future__ import annotations
 import math
 from dataclasses import asdict, dataclass
 from fractions import Fraction
+from functools import cached_property
 from itertools import product
 
 import numpy as np
 
-from ._algebra import PauliSpace, independent
+from ._algebra import independent
 from ._confidence import parity_interval, score_interval
 from ._io import fingerprint, label, real, strict, whole
 from ._region import Region
+from ._register import components, split
 from .circuits import IDENTITY, locals_of, measurement, parse, word_name
 from .propagation import Change
 from .shadows import Coverage
@@ -32,6 +34,18 @@ def score_bounds(terms, wires):
     All requested terms belong to one product basis. Their products
     have positive phase. Enumerate the character table by binary XOR.
     """
+    coefficients = dict(terms)
+    if len(coefficients) != len(terms):
+        raise ValueError("Repeated score term")
+    low = high = Fraction()
+    for block in split(coefficients, wires, 10):
+        a, b = _score_range(((w, coefficients[w]) for w in block), wires)
+        low += a
+        high += b
+    return outward(low, False), outward(high, True)
+
+
+def _score_range(terms, wires):
     from ._algebra import _xor
 
     ids = {IDENTITY: 0}
@@ -53,7 +67,7 @@ def score_bounds(terms, wires):
                 a, b = values[k], values[k + step]
                 values[k], values[k + step] = a + b, a - b
         step *= 2
-    return outward(min(values), False), outward(max(values), True)
+    return min(values), max(values)
 
 
 def _mask(word):
@@ -93,10 +107,40 @@ class Batch:
     maximum: float
     query: str
     directions: tuple[tuple[float, ...], tuple[float, ...]]
+    stopping: tuple[float, float] | None = None
+    stake: float | None = None
 
     @property
+    def wires(self):
+        return len(self.basis)
+
+    def _fields(self):
+        doc = asdict(self)
+        if self.stake is None:
+            del doc["stake"]
+        if self.stopping is None:
+            del doc["stopping"]  # preserve v2.0 commitments exactly
+        return doc
+
+    @cached_property
     def token(self):
-        return fingerprint(asdict(self))
+        return fingerprint(self._fields())
+
+    @property
+    def fixed_alpha(self):
+        if self.stake is not None:
+            return 0.0
+        return self.alpha if self.stopping is None else self.alpha / 2
+
+    def stream(self, *, chunk=64, width=None):
+        from .stream import Stream
+
+        return Stream(self, chunk=chunk, width=width)
+
+    def collect(self, acquire, *, chunk=64, width=None, directory=None, stop=None):
+        from .stream import collect
+
+        return collect(self, acquire, chunk=chunk, width=width, directory=directory, stop=stop)
 
     @property
     def cost(self):
@@ -111,7 +155,7 @@ class Batch:
     def dump(self):
         import json
 
-        return json.loads(json.dumps({**asdict(self), "token": self.token}, allow_nan=False))
+        return json.loads(json.dumps({**self._fields(), "token": self.token}, allow_nan=False))
 
     def reply(self, counts, *, job, lost=0):
         return dict(
@@ -140,16 +184,31 @@ class Batch:
 
     @classmethod
     def from_dict(cls, doc, wires):
-        strict(doc, {"token", *cls.__dataclass_fields__})
+        fields = {"token", *cls.__dataclass_fields__}
+        stopping = None
+        stake = None
+        if "stake" not in doc:
+            fields.remove("stake")
+        else:
+            stake = real(doc["stake"], "bet fraction", 1e-12, 1.0)
+            if "stopping" not in doc:
+                raise ValueError("One-sided tests require sequential collection")
+        if "stopping" not in doc:
+            fields.remove("stopping")
+        else:
+            x, y = doc["stopping"]
+            stopping = (real(x), real(y))
+            if x > y:
+                raise ValueError("Invalid residual bounds")
+        strict(doc, fields)
         basis = tuple(doc["basis"])
         if len(basis) != wires or any(type(k) is not int or k not in (0, 1, 2) for k in basis):
             raise ValueError("Incorrect measurement basis")
         terms = tuple((name, real(val, "coefficient")) for name, val in doc["terms"])
-        p = PauliSpace([w for w, _ in terms], wires, max_rank=10)
         if (
             not terms
             or len(set(w for w, _ in terms)) != len(terms)
-            or not all(_matched(code, basis) for code in p.codes)
+            or not all(x and _matched(parse(w, wires), basis) for w, x in terms)
         ):
             raise ValueError("Score is not observable in this basis")
         for name, _ in terms:
@@ -170,6 +229,8 @@ class Batch:
             real(doc["maximum"]),
             label(doc["query"]),
             tuple(tuple(real(x, "direction") for x in row) for row in doc["directions"]),
+            stopping,
+            stake,
         )
         if (
             len(obj.directions) != 2
@@ -184,9 +245,21 @@ class Batch:
 
 class Return:
     def __init__(self, batch, answer):
-        strict(answer, "format token source job lost counts".split())
         self.batch = batch
-        if answer["format"] == "blackout.parity-return/2":
+        self._parities = {}
+        self.attempts = batch.shots
+        self.bits = None
+        stream = answer["format"] == "blackout.stream-return/1"
+        if not stream:
+            strict(answer, "format token source job lost counts".split())
+            self.jobs = (answer["job"],)
+        if stream:
+            from .stream import receipt
+
+            self.answer, counts, self.attempts = receipt(batch, answer["parts"])
+            self.jobs = tuple(row["job"] for row in self.answer["parts"])
+            self.bits = tuple((int(k, 2), n) for k, n in counts.items() if n)
+        elif answer["format"] == "blackout.parity-return/2":
             plus, minus = answer["counts"]
             self.answer = batch.reply_parity(plus, minus, job=answer["job"], lost=answer["lost"])
             self.bits = None
@@ -200,12 +273,32 @@ class Return:
         self.score = sum(
             Fraction(x) * self.parity(parse(w, len(batch.basis))).signed for w, x in batch.terms
         )
-        self.interval = score_interval(
-            self.score, batch.shots, answer["lost"], batch.minimum, batch.maximum, batch.alpha, batch.tv
-        )
+        self.sequential = {}
+        if batch.stopping is not None:
+            from ._betting import bounds, patterns
+
+            hist = patterns(batch, self.bits, self.answer.get("counts"))
+            self.interval, bets = bounds(batch, hist, self.score, self.attempts, answer["lost"])
+            self.sequential = dict(attempts=self.attempts, patterns=hist, bets=bets)
+        else:
+            self.interval = score_interval(
+                self.score,
+                batch.shots,
+                answer["lost"],
+                batch.minimum,
+                batch.maximum,
+                batch.alpha,
+                batch.tv,
+            )
 
     def dump(self):
         return dict(batch=self.batch.dump(), reply=self.answer)
+
+    @cached_property
+    def _packed(self):
+        if len(self.batch.basis) <= 64 and len(self.bits) >= 128 and hasattr(np, "bitwise_count"):
+            return np.asarray(self.bits, dtype=np.uint64).T.copy()
+        return None
 
     def parity(self, word):
         if not _matched(word, self.batch.basis):
@@ -214,10 +307,17 @@ class Return:
             if word_name(word) != self.batch.terms[0][0]:
                 return Coverage(0, 0, 0)
             plus, minus = self.answer["counts"]
-            return Coverage(self.batch.shots, self.answer["lost"], plus - minus)
+            return Coverage(self.attempts, self.answer["lost"], plus - minus)
         mask = _mask(word)
-        signed = sum(n * (1 - 2 * ((mask & v).bit_count() & 1)) for v, n in self.bits)
-        return Coverage(self.batch.shots, self.answer["lost"], signed)
+        if mask not in self._parities:
+            if self._packed is not None:
+                outcomes, counts = self._packed
+                odd = np.bitwise_count(outcomes & np.uint64(mask)) & 1
+                signed = self.attempts - self.answer["lost"] - 2 * int(counts @ odd)
+            else:
+                signed = sum(n * (1 - 2 * ((mask & v).bit_count() & 1)) for v, n in self.bits)
+            self._parities[mask] = Coverage(self.attempts, self.answer["lost"], signed)
+        return self._parities[mask]
 
 
 @dataclass(frozen=True)
@@ -255,7 +355,7 @@ class Question:
         return cls(
             out,
             real(float(offset)),
-            real(float(query.approximation) + float(error), "approximation", 0.0),
+            real(outward(Fraction(float(query.approximation)) + error, True), "approximation", 0.0),
             anchors,
             real(margin, "margin"),
         )
@@ -281,7 +381,8 @@ def float_as_fraction(x):
 
 
 class Evidence:
-    def __init__(self, log, returns, alpha, tv):
+    def __init__(self, log, returns, alpha, tv, readings=()):
+        self.readings = readings
         self.tv = tv
         self.log = log
         self.returns = tuple(returns)
@@ -305,7 +406,10 @@ class Evidence:
                 n += v.matches
                 signed += v.signed
                 lost += v.lost
-                yield t, summarize(max(self.log.bias_bound, 2 * self.tv))
+                item = summarize(max(self.log.bias_bound, 2 * self.tv))
+                if hasattr(row, "increments"):
+                    item["parts"] = row.increments(code)
+                yield t, item
 
     def word(self, code):
         return list(self._moments(code))[-1][1]
@@ -316,6 +420,12 @@ class Evidence:
         Search alternate axes on one- and two-site words. On longer strings
         try uniform-axis checks. Rank caps control computational cost only.
         """
+        # Allocate the cap to each disconnected support before deciding
+        # whether the resulting closure fits as a whole. Otherwise only
+        # the first few terms in a wide sum get measured anchors.
+        parts = components([w for w, _ in terms], self.log.wires)
+        if len(parts) > 1:
+            return tuple(w for group in parts for w in self.suggest([(p, 1.0) for p in group], maximum))
         active = [parse(w, self.log.wires) for w, _ in terms]
         core = list(independent(active, self.log.wires))
         maximum = min(maximum, max(len(core) + 2, 4))
@@ -349,7 +459,7 @@ class Evidence:
                     break
         return tuple(extra)
 
-    def region(self, space):
+    def observations(self, space):
         a, intervals, proof = [], [], []
         # Keep every prefix constraint. Append the score before updating
         # individual terms so a pending witness is reusable after a restart.
@@ -370,6 +480,20 @@ class Evidence:
                 proof.append(dict(kind="parity", round=t, **row))
 
         parity_rows(0)
+        for reading in self.readings:
+            if not reading.terms:
+                continue
+            x = np.zeros(space.size)
+            for w, v in reading.terms:
+                code = parse(w, space.wires)
+                if code not in space.position:
+                    break
+                x[space.position[code]] = v
+            else:
+                scale = math.hypot(*x)
+                a.append(x / scale)
+                intervals.append([v / scale for v in reading.interval])
+                proof.append(dict(kind="locked", index=reading.index))
         for t, row in enumerate(self.returns, 1):
             x = np.zeros(space.size)
             for w, coef in row.batch.terms:
@@ -383,16 +507,23 @@ class Evidence:
                     a.append(x / size)
                     intervals.append([v / size for v in row.interval])
                     proof.append(
-                        dict(
+                        dict(kind="trial", round=t)
+                        if hasattr(row, "increments")
+                        else dict(
                             kind="score",
                             batch=row.batch.dump(),
                             signed=[
                                 row.parity(parse(w, space.wires)).signed for w, _ in row.batch.terms
                             ],
                             lost=row.answer["lost"],
+                            **row.sequential,
                         )
                     )
             parity_rows(t)
+        return a, intervals, words, proof
+
+    def region(self, space):
+        a, intervals, words, proof = self.observations(space)
         region = Region(space, a, [v[0] for v in intervals], [v[1] for v in intervals])
         return region, words, proof
 

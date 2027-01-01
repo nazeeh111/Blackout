@@ -66,13 +66,20 @@ def fingerprint(obj):
 
 def write(path, doc, *, replace=False):
     payload = json.dumps(doc, indent=2, sort_keys=True, allow_nan=False) + "\n"
+    return write_text(path, payload, replace=replace)
+
+
+def write_text(path, payload, *, replace=False):
+    """Publish a complete UTF-8 artifact without an observable partial file."""
     path = Path(path)
     if path.is_symlink():
         raise FileExistsError(f"Refusing to replace a symlink: {path}")
     path.parent.mkdir(parents=True, exist_ok=True)
     tmp = None
     try:
-        with tempfile.NamedTemporaryFile("w", dir=path.parent, encoding="utf8", delete=False) as stream:
+        with tempfile.NamedTemporaryFile(
+            "w", dir=path.parent, encoding="utf8", newline="\n", delete=False
+        ) as stream:
             tmp = Path(stream.name)
             stream.write(payload)
             stream.flush()

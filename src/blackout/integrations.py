@@ -29,6 +29,8 @@ def apply_pennylane(circuit, values=None):
             qml.CNOT(wires=g.wires)
         elif g.name == "h":
             qml.Hadamard(wires=g.wires[0])
+        elif g.name in ("x", "y", "z"):
+            getattr(qml, "Pauli" + g.name.upper())(wires=g.wires[0])
         else:
             angle = g.angle if g.index < 0 else values[g.index]
             qml.PauliRot(angle, "".join(k for _, k in locals_of(g.word)), wires=g.wires)
@@ -37,16 +39,16 @@ def apply_pennylane(circuit, values=None):
 def _lower(out, name, wires, params):
     if name in ("barrier", "id"):
         return
-    if name in ("cx", "cz", "h") and not params:
+    if name in ("cx", "cz", "h", "x", "y", "z") and not params:
         getattr(out, name)(*wires)
     elif name in ("rx", "ry", "rz", "rxx", "ryy", "rzz", "rzx") and len(params) == 1:
         letters = name[1:].upper()
         out.rot(" ".join(f"{k}{i}" for k, i in zip(letters, wires, strict=True)), params[0])
-    elif name in ("x", "y", "z", "s", "sdg", "t", "tdg") and not params:
+    elif name in ("s", "sdg", "t", "tdg") and not params:
         from math import pi
 
         k = {"s": 0.5, "sdg": -0.5, "t": 0.25, "tdg": -0.25}
-        out.rot(("Z" if name in k else name.upper()) + str(wires[0]), k.get(name, 1.0) * pi)
+        out.rot("Z" + str(wires[0]), k[name] * pi)
     else:
         raise ValueError(f"Unsupported instruction {name!r}. Decompose to Pauli rotations, CX and H.")
 

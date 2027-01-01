@@ -1,0 +1,4169 @@
+{
+  "block": 2048,
+  "cap": 131072,
+  "format": "blackout.stratified-study/1",
+  "level": 0.025,
+  "pilot": 48,
+  "records": [
+    {
+      "audit": 0.0051171875,
+      "audit_shots": 1536,
+      "defect": 0,
+      "eta": 0.01,
+      "family": "aligned",
+      "gain": 0.005,
+      "methods": {
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              212359,
+              4251,
+              212132
+            ]
+          },
+          "calls": 6,
+          "training": 428742,
+          "verdict": "approve"
+        },
+        "neyman": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 15,
+            "terminal": []
+          },
+          "calls": 20,
+          "training": 1008,
+          "verdict": "approve"
+        },
+        "paired": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 15,
+            "terminal": []
+          },
+          "calls": 20,
+          "training": 1008,
+          "verdict": "approve"
+        },
+        "prior": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 15,
+            "terminal": []
+          },
+          "calls": 20,
+          "training": 1008,
+          "verdict": "approve"
+        },
+        "stratified": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 15,
+            "terminal": []
+          },
+          "calls": 20,
+          "training": 1008,
+          "verdict": "approve"
+        }
+      },
+      "seed": 921400
+    },
+    {
+      "audit": -7.8125e-05,
+      "audit_shots": 1536,
+      "defect": 0,
+      "eta": 0.01,
+      "family": "aligned",
+      "gain": 0.0,
+      "methods": {
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              212488,
+              211957,
+              4297
+            ]
+          },
+          "calls": 6,
+          "training": 428742,
+          "verdict": "hold"
+        },
+        "neyman": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 17,
+            "terminal": []
+          },
+          "calls": 22,
+          "training": 1136,
+          "verdict": "hold"
+        },
+        "paired": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 17,
+            "terminal": []
+          },
+          "calls": 22,
+          "training": 1136,
+          "verdict": "hold"
+        },
+        "prior": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 17,
+            "terminal": []
+          },
+          "calls": 22,
+          "training": 1136,
+          "verdict": "hold"
+        },
+        "stratified": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 17,
+            "terminal": []
+          },
+          "calls": 22,
+          "training": 1136,
+          "verdict": "hold"
+        }
+      },
+      "seed": 921401
+    },
+    {
+      "audit": -0.00484375,
+      "audit_shots": 1536,
+      "defect": 0,
+      "eta": 0.01,
+      "family": "aligned",
+      "gain": -0.005,
+      "methods": {
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              212746,
+              211753,
+              4243
+            ]
+          },
+          "calls": 6,
+          "training": 428742,
+          "verdict": "hold"
+        },
+        "neyman": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 9,
+            "terminal": []
+          },
+          "calls": 14,
+          "training": 624,
+          "verdict": "hold"
+        },
+        "paired": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 9,
+            "terminal": []
+          },
+          "calls": 14,
+          "training": 624,
+          "verdict": "hold"
+        },
+        "prior": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 9,
+            "terminal": []
+          },
+          "calls": 14,
+          "training": 624,
+          "verdict": "hold"
+        },
+        "stratified": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 9,
+            "terminal": []
+          },
+          "calls": 14,
+          "training": 624,
+          "verdict": "hold"
+        }
+      },
+      "seed": 921402
+    },
+    {
+      "audit": 0.0051953125,
+      "audit_shots": 1536,
+      "defect": 0,
+      "eta": 0.01,
+      "family": "aligned",
+      "gain": 0.005,
+      "methods": {
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              4266,
+              212669,
+              211807
+            ]
+          },
+          "calls": 6,
+          "training": 428742,
+          "verdict": "approve"
+        },
+        "neyman": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 16,
+            "terminal": []
+          },
+          "calls": 21,
+          "training": 1072,
+          "verdict": "approve"
+        },
+        "paired": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 16,
+            "terminal": []
+          },
+          "calls": 21,
+          "training": 1072,
+          "verdict": "approve"
+        },
+        "prior": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 16,
+            "terminal": []
+          },
+          "calls": 21,
+          "training": 1072,
+          "verdict": "approve"
+        },
+        "stratified": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 16,
+            "terminal": []
+          },
+          "calls": 21,
+          "training": 1072,
+          "verdict": "approve"
+        }
+      },
+      "seed": 921403
+    },
+    {
+      "audit": 0.0085546875,
+      "audit_shots": 1536,
+      "defect": 0.005,
+      "eta": 0.01,
+      "family": "defects",
+      "gain": 0.005,
+      "methods": {
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              4234,
+              212430,
+              212078
+            ]
+          },
+          "calls": 6,
+          "training": 428742,
+          "verdict": "approve"
+        },
+        "neyman": {
+          "bill": {
+            "allocation": [
+              92,
+              675,
+              1281
+            ],
+            "blocks": 12,
+            "screen_jobs": 64,
+            "terminal": []
+          },
+          "calls": 105,
+          "training": 28720,
+          "verdict": "approve"
+        },
+        "paired": {
+          "bill": {
+            "allocation": [
+              682,
+              682,
+              682
+            ],
+            "blocks": 14,
+            "screen_jobs": 64,
+            "terminal": []
+          },
+          "calls": 111,
+          "training": 32788,
+          "verdict": "approve"
+        },
+        "prior": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 64,
+            "terminal": [
+              7475,
+              374364,
+              374304
+            ]
+          },
+          "calls": 72,
+          "training": 760287,
+          "verdict": "approve"
+        },
+        "stratified": {
+          "bill": {
+            "allocation": [
+              111,
+              815,
+              1122
+            ],
+            "blocks": 13,
+            "screen_jobs": 64,
+            "terminal": []
+          },
+          "calls": 108,
+          "training": 30768,
+          "verdict": "approve"
+        }
+      },
+      "seed": 921404
+    },
+    {
+      "audit": 0.00296875,
+      "audit_shots": 1536,
+      "defect": 0.01,
+      "eta": 0.01,
+      "family": "defects",
+      "gain": 0.005,
+      "methods": {
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              4225,
+              212083,
+              212434
+            ]
+          },
+          "calls": 6,
+          "training": 428742,
+          "verdict": "approve"
+        },
+        "neyman": {
+          "bill": {
+            "allocation": [
+              84,
+              1158,
+              806
+            ],
+            "blocks": 7,
+            "screen_jobs": 64,
+            "terminal": []
+          },
+          "calls": 90,
+          "training": 18480,
+          "verdict": "approve"
+        },
+        "paired": {
+          "bill": {
+            "allocation": [
+              682,
+              682,
+              682
+            ],
+            "blocks": 26,
+            "screen_jobs": 64,
+            "terminal": []
+          },
+          "calls": 147,
+          "training": 57340,
+          "verdict": "approve"
+        },
+        "prior": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 64,
+            "terminal": [
+              7435,
+              374581,
+              374127
+            ]
+          },
+          "calls": 72,
+          "training": 760287,
+          "verdict": "approve"
+        },
+        "stratified": {
+          "bill": {
+            "allocation": [
+              93,
+              1061,
+              894
+            ],
+            "blocks": 9,
+            "screen_jobs": 64,
+            "terminal": []
+          },
+          "calls": 96,
+          "training": 22576,
+          "verdict": "approve"
+        }
+      },
+      "seed": 921405
+    },
+    {
+      "audit": 0.0054296875,
+      "audit_shots": 1536,
+      "defect": 0.02,
+      "eta": 0.01,
+      "family": "defects",
+      "gain": 0.005,
+      "methods": {
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              4241,
+              211878,
+              212623
+            ]
+          },
+          "calls": 6,
+          "training": 428742,
+          "verdict": "approve"
+        },
+        "neyman": {
+          "bill": {
+            "allocation": [
+              56,
+              1305,
+              687
+            ],
+            "blocks": 19,
+            "screen_jobs": 64,
+            "terminal": []
+          },
+          "calls": 126,
+          "training": 43056,
+          "verdict": "approve"
+        },
+        "paired": {
+          "bill": {
+            "allocation": [
+              682,
+              682,
+              682
+            ],
+            "blocks": 35,
+            "screen_jobs": 64,
+            "terminal": []
+          },
+          "calls": 174,
+          "training": 75754,
+          "verdict": "approve"
+        },
+        "prior": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 64,
+            "terminal": [
+              7497,
+              373745,
+              374901
+            ]
+          },
+          "calls": 72,
+          "training": 760287,
+          "verdict": "approve"
+        },
+        "stratified": {
+          "bill": {
+            "allocation": [
+              72,
+              1059,
+              917
+            ],
+            "blocks": 21,
+            "screen_jobs": 64,
+            "terminal": []
+          },
+          "calls": 132,
+          "training": 47152,
+          "verdict": "approve"
+        }
+      },
+      "seed": 921406
+    },
+    {
+      "audit": -0.0048046875,
+      "audit_shots": 1536,
+      "defect": 0.04,
+      "eta": 0.01,
+      "family": "defects",
+      "gain": 0.005,
+      "methods": {
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              212317,
+              4240,
+              212185
+            ]
+          },
+          "calls": 6,
+          "training": 428742,
+          "verdict": "approve"
+        },
+        "neyman": {
+          "bill": {
+            "allocation": [
+              907,
+              47,
+              1094
+            ],
+            "blocks": 34,
+            "screen_jobs": 64,
+            "terminal": []
+          },
+          "calls": 171,
+          "training": 73776,
+          "verdict": "approve"
+        },
+        "paired": {
+          "bill": {
+            "allocation": [
+              682,
+              682,
+              682
+            ],
+            "blocks": 64,
+            "screen_jobs": 64,
+            "terminal": [
+              412159,
+              8260,
+              412339
+            ]
+          },
+          "calls": 264,
+          "training": 967846,
+          "verdict": "approve"
+        },
+        "prior": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 64,
+            "terminal": [
+              374739,
+              7535,
+              373869
+            ]
+          },
+          "calls": 72,
+          "training": 760287,
+          "verdict": "approve"
+        },
+        "stratified": {
+          "bill": {
+            "allocation": [
+              1006,
+              52,
+              990
+            ],
+            "blocks": 21,
+            "screen_jobs": 64,
+            "terminal": []
+          },
+          "calls": 132,
+          "training": 47152,
+          "verdict": "approve"
+        }
+      },
+      "seed": 921407
+    },
+    {
+      "audit": 0.010782164718,
+      "audit_shots": 2560,
+      "defect": 0.005,
+      "eta": 0.01,
+      "family": "incompatible",
+      "gain": 0.005,
+      "methods": {
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              21,
+              2175,
+              1968,
+              212188,
+              212390
+            ]
+          },
+          "calls": 10,
+          "training": 428742,
+          "verdict": "approve"
+        },
+        "neyman": {
+          "bill": {
+            "allocation": [
+              1,
+              38,
+              35,
+              987,
+              987
+            ],
+            "blocks": 18,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 97,
+          "training": 36912,
+          "verdict": "approve"
+        },
+        "paired": {
+          "bill": {
+            "allocation": [
+              409,
+              409,
+              409,
+              409,
+              409
+            ],
+            "blocks": 16,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 87,
+          "training": 32768,
+          "verdict": "approve"
+        },
+        "prior": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              29,
+              3253,
+              2863,
+              313759,
+              312629
+            ]
+          },
+          "calls": 12,
+          "training": 632581,
+          "verdict": "approve"
+        },
+        "stratified": {
+          "bill": {
+            "allocation": [
+              1,
+              38,
+              34,
+              958,
+              1017
+            ],
+            "blocks": 13,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 72,
+          "training": 26672,
+          "verdict": "approve"
+        }
+      },
+      "seed": 921408
+    },
+    {
+      "audit": 0.000527016751,
+      "audit_shots": 2560,
+      "defect": 0.01,
+      "eta": 0.01,
+      "family": "incompatible",
+      "gain": 0.005,
+      "methods": {
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              212283,
+              212136,
+              1880,
+              938,
+              1505
+            ]
+          },
+          "calls": 10,
+          "training": 428742,
+          "verdict": "approve"
+        },
+        "neyman": {
+          "bill": {
+            "allocation": [
+              988,
+              987,
+              31,
+              16,
+              26
+            ],
+            "blocks": 15,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 82,
+          "training": 30768,
+          "verdict": "approve"
+        },
+        "paired": {
+          "bill": {
+            "allocation": [
+              409,
+              409,
+              409,
+              409,
+              409
+            ],
+            "blocks": 39,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 202,
+          "training": 79803,
+          "verdict": "approve"
+        },
+        "prior": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              313637,
+              312695,
+              2624,
+              1402,
+              2175
+            ]
+          },
+          "calls": 12,
+          "training": 632581,
+          "verdict": "approve"
+        },
+        "stratified": {
+          "bill": {
+            "allocation": [
+              1017,
+              958,
+              31,
+              16,
+              26
+            ],
+            "blocks": 17,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 92,
+          "training": 34864,
+          "verdict": "approve"
+        }
+      },
+      "seed": 921409
+    },
+    {
+      "audit": -0.012601039112,
+      "audit_shots": 2560,
+      "defect": 0.02,
+      "eta": 0.01,
+      "family": "incompatible",
+      "gain": 0.005,
+      "methods": {
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              92,
+              1376,
+              2854,
+              211799,
+              212621
+            ]
+          },
+          "calls": 10,
+          "training": 428742,
+          "verdict": "hold"
+        },
+        "neyman": {
+          "bill": {
+            "allocation": [
+              2,
+              19,
+              35,
+              739,
+              1253
+            ],
+            "blocks": 34,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 177,
+          "training": 69680,
+          "verdict": "approve"
+        },
+        "paired": {
+          "bill": {
+            "allocation": [
+              409,
+              409,
+              409,
+              409,
+              409
+            ],
+            "blocks": 29,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 152,
+          "training": 59353,
+          "verdict": "approve"
+        },
+        "prior": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              145,
+              2085,
+              4078,
+              313452,
+              312773
+            ]
+          },
+          "calls": 12,
+          "training": 632581,
+          "verdict": "approve"
+        },
+        "stratified": {
+          "bill": {
+            "allocation": [
+              2,
+              19,
+              36,
+              974,
+              1017
+            ],
+            "blocks": 25,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 132,
+          "training": 51248,
+          "verdict": "approve"
+        }
+      },
+      "seed": 921410
+    },
+    {
+      "audit": 0.009035818301,
+      "audit_shots": 2560,
+      "defect": 0.04,
+      "eta": 0.01,
+      "family": "incompatible",
+      "gain": 0.005,
+      "methods": {
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              212066,
+              212443,
+              1282,
+              1393,
+              1558
+            ]
+          },
+          "calls": 10,
+          "training": 428742,
+          "verdict": "approve"
+        },
+        "neyman": {
+          "bill": {
+            "allocation": [
+              637,
+              1363,
+              15,
+              15,
+              18
+            ],
+            "blocks": 12,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 67,
+          "training": 24624,
+          "verdict": "approve"
+        },
+        "paired": {
+          "bill": {
+            "allocation": [
+              409,
+              409,
+              409,
+              409,
+              409
+            ],
+            "blocks": 64,
+            "screen_jobs": 0,
+            "terminal": [
+              374286,
+              374435,
+              2210,
+              2449,
+              2763
+            ]
+          },
+          "calls": 332,
+          "training": 887071,
+          "verdict": "approve"
+        },
+        "prior": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              312890,
+              313424,
+              1852,
+              2011,
+              2356
+            ]
+          },
+          "calls": 12,
+          "training": 632581,
+          "verdict": "approve"
+        },
+        "stratified": {
+          "bill": {
+            "allocation": [
+              982,
+              1015,
+              16,
+              16,
+              19
+            ],
+            "blocks": 11,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 62,
+          "training": 22576,
+          "verdict": "approve"
+        }
+      },
+      "seed": 921411
+    },
+    {
+      "audit": 0.00523698796,
+      "audit_shots": 2560,
+      "defect": 0.005,
+      "eta": 0.01,
+      "family": "incompatible",
+      "gain": 0.0,
+      "methods": {
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              190,
+              3475,
+              586,
+              212507,
+              211984
+            ]
+          },
+          "calls": 10,
+          "training": 428742,
+          "verdict": "hold"
+        },
+        "neyman": {
+          "bill": {
+            "allocation": [
+              4,
+              58,
+              12,
+              987,
+              987
+            ],
+            "blocks": 9,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 52,
+          "training": 18480,
+          "verdict": "hold"
+        },
+        "paired": {
+          "bill": {
+            "allocation": [
+              409,
+              409,
+              409,
+              409,
+              409
+            ],
+            "blocks": 15,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 82,
+          "training": 30723,
+          "verdict": "hold"
+        },
+        "prior": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              246,
+              5152,
+              944,
+              313159,
+              313032
+            ]
+          },
+          "calls": 12,
+          "training": 632581,
+          "verdict": "hold"
+        },
+        "stratified": {
+          "bill": {
+            "allocation": [
+              4,
+              58,
+              11,
+              1016,
+              959
+            ],
+            "blocks": 9,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 52,
+          "training": 18480,
+          "verdict": "hold"
+        }
+      },
+      "seed": 921412
+    },
+    {
+      "audit": -0.008152427597,
+      "audit_shots": 2560,
+      "defect": 0.01,
+      "eta": 0.01,
+      "family": "incompatible",
+      "gain": 0.0,
+      "methods": {
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              212379,
+              2101,
+              704,
+              1348,
+              212210
+            ]
+          },
+          "calls": 10,
+          "training": 428742,
+          "verdict": "hold"
+        },
+        "neyman": {
+          "bill": {
+            "allocation": [
+              739,
+              27,
+              10,
+              19,
+              1253
+            ],
+            "blocks": 19,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 102,
+          "training": 38960,
+          "verdict": "hold"
+        },
+        "paired": {
+          "bill": {
+            "allocation": [
+              409,
+              409,
+              409,
+              409,
+              409
+            ],
+            "blocks": 24,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 127,
+          "training": 49128,
+          "verdict": "hold"
+        },
+        "prior": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              313202,
+              3148,
+              1096,
+              2101,
+              312986
+            ]
+          },
+          "calls": 12,
+          "training": 632581,
+          "verdict": "hold"
+        },
+        "stratified": {
+          "bill": {
+            "allocation": [
+              975,
+              28,
+              10,
+              19,
+              1016
+            ],
+            "blocks": 23,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 122,
+          "training": 47152,
+          "verdict": "hold"
+        }
+      },
+      "seed": 921413
+    },
+    {
+      "audit": 0.012946031171,
+      "audit_shots": 2560,
+      "defect": 0.02,
+      "eta": 0.01,
+      "family": "incompatible",
+      "gain": 0.0,
+      "methods": {
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              212593,
+              2078,
+              869,
+              1324,
+              211878
+            ]
+          },
+          "calls": 10,
+          "training": 428742,
+          "verdict": "hold"
+        },
+        "neyman": {
+          "bill": {
+            "allocation": [
+              987,
+              36,
+              15,
+              23,
+              987
+            ],
+            "blocks": 7,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 42,
+          "training": 14384,
+          "verdict": "hold"
+        },
+        "paired": {
+          "bill": {
+            "allocation": [
+              409,
+              409,
+              409,
+              409,
+              409
+            ],
+            "blocks": 32,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 167,
+          "training": 65488,
+          "verdict": "hold"
+        },
+        "prior": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              313467,
+              3089,
+              1307,
+              1953,
+              312717
+            ]
+          },
+          "calls": 12,
+          "training": 632581,
+          "verdict": "hold"
+        },
+        "stratified": {
+          "bill": {
+            "allocation": [
+              1017,
+              35,
+              15,
+              23,
+              958
+            ],
+            "blocks": 7,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 42,
+          "training": 14384,
+          "verdict": "hold"
+        }
+      },
+      "seed": 921414
+    },
+    {
+      "audit": -0.015823575418,
+      "audit_shots": 2560,
+      "defect": 0.04,
+      "eta": 0.01,
+      "family": "incompatible",
+      "gain": 0.0,
+      "methods": {
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              238,
+              2251,
+              1857,
+              211699,
+              212697
+            ]
+          },
+          "calls": 10,
+          "training": 428742,
+          "verdict": "hold"
+        },
+        "neyman": {
+          "bill": {
+            "allocation": [
+              4,
+              28,
+              24,
+              1253,
+              739
+            ],
+            "blocks": 12,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 67,
+          "training": 24624,
+          "verdict": "hold"
+        },
+        "paired": {
+          "bill": {
+            "allocation": [
+              409,
+              409,
+              409,
+              409,
+              409
+            ],
+            "blocks": 64,
+            "screen_jobs": 0,
+            "terminal": [
+              418,
+              3838,
+              3202,
+              374631,
+              374054
+            ]
+          },
+          "calls": 332,
+          "training": 887071,
+          "verdict": "hold"
+        },
+        "prior": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              366,
+              3208,
+              2770,
+              313676,
+              312513
+            ]
+          },
+          "calls": 12,
+          "training": 632581,
+          "verdict": "unresolved"
+        },
+        "stratified": {
+          "bill": {
+            "allocation": [
+              4,
+              28,
+              25,
+              983,
+              1008
+            ],
+            "blocks": 27,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 142,
+          "training": 55344,
+          "verdict": "hold"
+        }
+      },
+      "seed": 921415
+    },
+    {
+      "audit": 0.011171875,
+      "audit_shots": 1536,
+      "defect": 0,
+      "eta": 0.02,
+      "family": "aligned",
+      "gain": 0.01,
+      "methods": {
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              2113,
+              53686,
+              53518
+            ]
+          },
+          "calls": 6,
+          "training": 109317,
+          "verdict": "approve"
+        },
+        "neyman": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 9,
+            "terminal": []
+          },
+          "calls": 14,
+          "training": 624,
+          "verdict": "approve"
+        },
+        "paired": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 9,
+            "terminal": []
+          },
+          "calls": 14,
+          "training": 624,
+          "verdict": "approve"
+        },
+        "prior": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 9,
+            "terminal": []
+          },
+          "calls": 14,
+          "training": 624,
+          "verdict": "approve"
+        },
+        "stratified": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 9,
+            "terminal": []
+          },
+          "calls": 14,
+          "training": 624,
+          "verdict": "approve"
+        }
+      },
+      "seed": 921416
+    },
+    {
+      "audit": 0.000234375,
+      "audit_shots": 1536,
+      "defect": 0,
+      "eta": 0.02,
+      "family": "aligned",
+      "gain": 0.0,
+      "methods": {
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              53710,
+              2168,
+              53439
+            ]
+          },
+          "calls": 6,
+          "training": 109317,
+          "verdict": "hold"
+        },
+        "neyman": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 8,
+            "terminal": []
+          },
+          "calls": 13,
+          "training": 560,
+          "verdict": "hold"
+        },
+        "paired": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 8,
+            "terminal": []
+          },
+          "calls": 13,
+          "training": 560,
+          "verdict": "hold"
+        },
+        "prior": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 8,
+            "terminal": []
+          },
+          "calls": 13,
+          "training": 560,
+          "verdict": "hold"
+        },
+        "stratified": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 8,
+            "terminal": []
+          },
+          "calls": 13,
+          "training": 560,
+          "verdict": "hold"
+        }
+      },
+      "seed": 921417
+    },
+    {
+      "audit": -0.00890625,
+      "audit_shots": 1536,
+      "defect": 0,
+      "eta": 0.02,
+      "family": "aligned",
+      "gain": -0.01,
+      "methods": {
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              2158,
+              53807,
+              53352
+            ]
+          },
+          "calls": 6,
+          "training": 109317,
+          "verdict": "hold"
+        },
+        "neyman": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 4,
+            "terminal": []
+          },
+          "calls": 9,
+          "training": 304,
+          "verdict": "hold"
+        },
+        "paired": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 4,
+            "terminal": []
+          },
+          "calls": 9,
+          "training": 304,
+          "verdict": "hold"
+        },
+        "prior": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 4,
+            "terminal": []
+          },
+          "calls": 9,
+          "training": 304,
+          "verdict": "hold"
+        },
+        "stratified": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 4,
+            "terminal": []
+          },
+          "calls": 9,
+          "training": 304,
+          "verdict": "hold"
+        }
+      },
+      "seed": 921418
+    },
+    {
+      "audit": 0.010625,
+      "audit_shots": 1536,
+      "defect": 0,
+      "eta": 0.02,
+      "family": "aligned",
+      "gain": 0.01,
+      "methods": {
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              53719,
+              2065,
+              53533
+            ]
+          },
+          "calls": 6,
+          "training": 109317,
+          "verdict": "approve"
+        },
+        "neyman": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 9,
+            "terminal": []
+          },
+          "calls": 14,
+          "training": 624,
+          "verdict": "approve"
+        },
+        "paired": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 9,
+            "terminal": []
+          },
+          "calls": 14,
+          "training": 624,
+          "verdict": "approve"
+        },
+        "prior": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 9,
+            "terminal": []
+          },
+          "calls": 14,
+          "training": 624,
+          "verdict": "approve"
+        },
+        "stratified": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 9,
+            "terminal": []
+          },
+          "calls": 14,
+          "training": 624,
+          "verdict": "approve"
+        }
+      },
+      "seed": 921419
+    },
+    {
+      "audit": 0.008671875,
+      "audit_shots": 1536,
+      "defect": 0.005,
+      "eta": 0.02,
+      "family": "defects",
+      "gain": 0.01,
+      "methods": {
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              2077,
+              53860,
+              53380
+            ]
+          },
+          "calls": 6,
+          "training": 109317,
+          "verdict": "approve"
+        },
+        "neyman": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 9,
+            "terminal": []
+          },
+          "calls": 14,
+          "training": 624,
+          "verdict": "approve"
+        },
+        "paired": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 9,
+            "terminal": []
+          },
+          "calls": 14,
+          "training": 624,
+          "verdict": "approve"
+        },
+        "prior": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 9,
+            "terminal": []
+          },
+          "calls": 14,
+          "training": 624,
+          "verdict": "approve"
+        },
+        "stratified": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 9,
+            "terminal": []
+          },
+          "calls": 14,
+          "training": 624,
+          "verdict": "approve"
+        }
+      },
+      "seed": 921420
+    },
+    {
+      "audit": 0.00984375,
+      "audit_shots": 1536,
+      "defect": 0.01,
+      "eta": 0.02,
+      "family": "defects",
+      "gain": 0.01,
+      "methods": {
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              53533,
+              2096,
+              53688
+            ]
+          },
+          "calls": 6,
+          "training": 109317,
+          "verdict": "approve"
+        },
+        "neyman": {
+          "bill": {
+            "allocation": [
+              982,
+              84,
+              982
+            ],
+            "blocks": 8,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 29,
+          "training": 16432,
+          "verdict": "approve"
+        },
+        "paired": {
+          "bill": {
+            "allocation": [
+              682,
+              682,
+              682
+            ],
+            "blocks": 3,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 14,
+          "training": 6186,
+          "verdict": "approve"
+        },
+        "prior": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              79065,
+              3210,
+              79001
+            ]
+          },
+          "calls": 8,
+          "training": 161324,
+          "verdict": "approve"
+        },
+        "stratified": {
+          "bill": {
+            "allocation": [
+              1000,
+              83,
+              965
+            ],
+            "blocks": 9,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 32,
+          "training": 18480,
+          "verdict": "approve"
+        }
+      },
+      "seed": 921421
+    },
+    {
+      "audit": -0.00796875,
+      "audit_shots": 1536,
+      "defect": 0.02,
+      "eta": 0.02,
+      "family": "defects",
+      "gain": 0.01,
+      "methods": {
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              2115,
+              53434,
+              53768
+            ]
+          },
+          "calls": 6,
+          "training": 109317,
+          "verdict": "approve"
+        },
+        "neyman": {
+          "bill": {
+            "allocation": [
+              138,
+              952,
+              958
+            ],
+            "blocks": 9,
+            "screen_jobs": 64,
+            "terminal": []
+          },
+          "calls": 96,
+          "training": 22576,
+          "verdict": "approve"
+        },
+        "paired": {
+          "bill": {
+            "allocation": [
+              682,
+              682,
+              682
+            ],
+            "blocks": 12,
+            "screen_jobs": 64,
+            "terminal": []
+          },
+          "calls": 105,
+          "training": 28696,
+          "verdict": "approve"
+        },
+        "prior": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 64,
+            "terminal": [
+              3750,
+              94469,
+              94574
+            ]
+          },
+          "calls": 72,
+          "training": 196937,
+          "verdict": "approve"
+        },
+        "stratified": {
+          "bill": {
+            "allocation": [
+              132,
+              912,
+              1004
+            ],
+            "blocks": 16,
+            "screen_jobs": 64,
+            "terminal": []
+          },
+          "calls": 117,
+          "training": 36912,
+          "verdict": "approve"
+        }
+      },
+      "seed": 921422
+    },
+    {
+      "audit": -0.005,
+      "audit_shots": 1536,
+      "defect": 0.04,
+      "eta": 0.02,
+      "family": "defects",
+      "gain": 0.01,
+      "methods": {
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              53644,
+              2052,
+              53621
+            ]
+          },
+          "calls": 6,
+          "training": 109317,
+          "verdict": "approve"
+        },
+        "neyman": {
+          "bill": {
+            "allocation": [
+              877,
+              92,
+              1079
+            ],
+            "blocks": 14,
+            "screen_jobs": 64,
+            "terminal": []
+          },
+          "calls": 111,
+          "training": 32816,
+          "verdict": "approve"
+        },
+        "paired": {
+          "bill": {
+            "allocation": [
+              682,
+              682,
+              682
+            ],
+            "blocks": 23,
+            "screen_jobs": 64,
+            "terminal": []
+          },
+          "calls": 138,
+          "training": 51202,
+          "verdict": "approve"
+        },
+        "prior": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 64,
+            "terminal": [
+              94438,
+              3800,
+              94555
+            ]
+          },
+          "calls": 72,
+          "training": 196937,
+          "verdict": "approve"
+        },
+        "stratified": {
+          "bill": {
+            "allocation": [
+              931,
+              97,
+              1020
+            ],
+            "blocks": 13,
+            "screen_jobs": 64,
+            "terminal": []
+          },
+          "calls": 108,
+          "training": 30768,
+          "verdict": "approve"
+        }
+      },
+      "seed": 921423
+    },
+    {
+      "audit": 3.7151262e-05,
+      "audit_shots": 2560,
+      "defect": 0.005,
+      "eta": 0.02,
+      "family": "incompatible",
+      "gain": 0.01,
+      "methods": {
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              53621,
+              95,
+              1566,
+              492,
+              53543
+            ]
+          },
+          "calls": 10,
+          "training": 109317,
+          "verdict": "approve"
+        },
+        "neyman": {
+          "bill": {
+            "allocation": [
+              954,
+              9,
+              99,
+              32,
+              954
+            ],
+            "blocks": 5,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 32,
+          "training": 10288,
+          "verdict": "approve"
+        },
+        "paired": {
+          "bill": {
+            "allocation": [
+              409,
+              409,
+              409,
+              409,
+              409
+            ],
+            "blocks": 8,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 47,
+          "training": 16408,
+          "verdict": "approve"
+        },
+        "prior": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              79026,
+              171,
+              2279,
+              693,
+              79107
+            ]
+          },
+          "calls": 12,
+          "training": 161324,
+          "verdict": "approve"
+        },
+        "stratified": {
+          "bill": {
+            "allocation": [
+              1006,
+              8,
+              98,
+              32,
+              904
+            ],
+            "blocks": 3,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 22,
+          "training": 6192,
+          "verdict": "approve"
+        }
+      },
+      "seed": 921424
+    },
+    {
+      "audit": 0.000754057027,
+      "audit_shots": 2560,
+      "defect": 0.01,
+      "eta": 0.02,
+      "family": "incompatible",
+      "gain": 0.01,
+      "methods": {
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              53526,
+              53706,
+              11,
+              713,
+              1361
+            ]
+          },
+          "calls": 10,
+          "training": 109317,
+          "verdict": "approve"
+        },
+        "neyman": {
+          "bill": {
+            "allocation": [
+              955,
+              954,
+              2,
+              44,
+              93
+            ],
+            "blocks": 6,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 37,
+          "training": 12336,
+          "verdict": "approve"
+        },
+        "paired": {
+          "bill": {
+            "allocation": [
+              409,
+              409,
+              409,
+              409,
+              409
+            ],
+            "blocks": 15,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 82,
+          "training": 30723,
+          "verdict": "approve"
+        },
+        "prior": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              78894,
+              79128,
+              20,
+              1035,
+              2199
+            ]
+          },
+          "calls": 12,
+          "training": 161324,
+          "verdict": "approve"
+        },
+        "stratified": {
+          "bill": {
+            "allocation": [
+              1006,
+              904,
+              2,
+              44,
+              92
+            ],
+            "blocks": 5,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 32,
+          "training": 10288,
+          "verdict": "approve"
+        }
+      },
+      "seed": 921425
+    },
+    {
+      "audit": 0.010910096167,
+      "audit_shots": 2560,
+      "defect": 0.02,
+      "eta": 0.02,
+      "family": "incompatible",
+      "gain": 0.01,
+      "methods": {
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              53532,
+              256,
+              414,
+              1472,
+              53643
+            ]
+          },
+          "calls": 10,
+          "training": 109317,
+          "verdict": "approve"
+        },
+        "neyman": {
+          "bill": {
+            "allocation": [
+              954,
+              19,
+              26,
+              95,
+              954
+            ],
+            "blocks": 3,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 22,
+          "training": 6192,
+          "verdict": "approve"
+        },
+        "paired": {
+          "bill": {
+            "allocation": [
+              409,
+              409,
+              409,
+              409,
+              409
+            ],
+            "blocks": 14,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 77,
+          "training": 28678,
+          "verdict": "approve"
+        },
+        "prior": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              78709,
+              392,
+              576,
+              2184,
+              79415
+            ]
+          },
+          "calls": 12,
+          "training": 161324,
+          "verdict": "approve"
+        },
+        "stratified": {
+          "bill": {
+            "allocation": [
+              904,
+              19,
+              25,
+              94,
+              1006
+            ],
+            "blocks": 4,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 27,
+          "training": 8240,
+          "verdict": "approve"
+        }
+      },
+      "seed": 921426
+    },
+    {
+      "audit": 0.001853011969,
+      "audit_shots": 2560,
+      "defect": 0.04,
+      "eta": 0.02,
+      "family": "incompatible",
+      "gain": 0.01,
+      "methods": {
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              53478,
+              53726,
+              879,
+              600,
+              634
+            ]
+          },
+          "calls": 10,
+          "training": 109317,
+          "verdict": "hold"
+        },
+        "neyman": {
+          "bill": {
+            "allocation": [
+              955,
+              954,
+              56,
+              40,
+              43
+            ],
+            "blocks": 13,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 72,
+          "training": 26672,
+          "verdict": "approve"
+        },
+        "paired": {
+          "bill": {
+            "allocation": [
+              409,
+              409,
+              409,
+              409,
+              409
+            ],
+            "blocks": 32,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 167,
+          "training": 65488,
+          "verdict": "approve"
+        },
+        "prior": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              79083,
+              79007,
+              1253,
+              957,
+              976
+            ]
+          },
+          "calls": 12,
+          "training": 161324,
+          "verdict": "approve"
+        },
+        "stratified": {
+          "bill": {
+            "allocation": [
+              901,
+              1008,
+              56,
+              40,
+              43
+            ],
+            "blocks": 23,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 122,
+          "training": 47152,
+          "verdict": "approve"
+        }
+      },
+      "seed": 921427
+    },
+    {
+      "audit": -0.003305559775,
+      "audit_shots": 2560,
+      "defect": 0.005,
+      "eta": 0.02,
+      "family": "incompatible",
+      "gain": 0.0,
+      "methods": {
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              547,
+              900,
+              727,
+              53573,
+              53570
+            ]
+          },
+          "calls": 10,
+          "training": 109317,
+          "verdict": "hold"
+        },
+        "neyman": {
+          "bill": {
+            "allocation": [
+              27,
+              43,
+              36,
+              720,
+              1222
+            ],
+            "blocks": 5,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 32,
+          "training": 10288,
+          "verdict": "hold"
+        },
+        "paired": {
+          "bill": {
+            "allocation": [
+              409,
+              409,
+              409,
+              409,
+              409
+            ],
+            "blocks": 7,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 42,
+          "training": 14363,
+          "verdict": "hold"
+        },
+        "prior": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              773,
+              1313,
+              1115,
+              78665,
+              79410
+            ]
+          },
+          "calls": 12,
+          "training": 161324,
+          "verdict": "hold"
+        },
+        "stratified": {
+          "bill": {
+            "allocation": [
+              27,
+              44,
+              37,
+              989,
+              951
+            ],
+            "blocks": 5,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 32,
+          "training": 10288,
+          "verdict": "hold"
+        }
+      },
+      "seed": 921428
+    },
+    {
+      "audit": -0.000285060732,
+      "audit_shots": 2560,
+      "defect": 0.01,
+      "eta": 0.02,
+      "family": "incompatible",
+      "gain": 0.0,
+      "methods": {
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              53476,
+              53654,
+              708,
+              446,
+              1033
+            ]
+          },
+          "calls": 10,
+          "training": 109317,
+          "verdict": "hold"
+        },
+        "neyman": {
+          "bill": {
+            "allocation": [
+              955,
+              954,
+              48,
+              28,
+              63
+            ],
+            "blocks": 3,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 22,
+          "training": 6192,
+          "verdict": "hold"
+        },
+        "paired": {
+          "bill": {
+            "allocation": [
+              409,
+              409,
+              409,
+              409,
+              409
+            ],
+            "blocks": 10,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 57,
+          "training": 20498,
+          "verdict": "hold"
+        },
+        "prior": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              79234,
+              78980,
+              1053,
+              601,
+              1408
+            ]
+          },
+          "calls": 12,
+          "training": 161324,
+          "verdict": "hold"
+        },
+        "stratified": {
+          "bill": {
+            "allocation": [
+              1008,
+              902,
+              48,
+              27,
+              63
+            ],
+            "blocks": 3,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 22,
+          "training": 6192,
+          "verdict": "hold"
+        }
+      },
+      "seed": 921429
+    },
+    {
+      "audit": 0.009777748762,
+      "audit_shots": 2560,
+      "defect": 0.02,
+      "eta": 0.02,
+      "family": "incompatible",
+      "gain": 0.0,
+      "methods": {
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              126,
+              672,
+              1282,
+              53620,
+              53617
+            ]
+          },
+          "calls": 10,
+          "training": 109317,
+          "verdict": "hold"
+        },
+        "neyman": {
+          "bill": {
+            "allocation": [
+              7,
+              32,
+              66,
+              1222,
+              721
+            ],
+            "blocks": 7,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 42,
+          "training": 14384,
+          "verdict": "hold"
+        },
+        "paired": {
+          "bill": {
+            "allocation": [
+              409,
+              409,
+              409,
+              409,
+              409
+            ],
+            "blocks": 24,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 127,
+          "training": 49128,
+          "verdict": "hold"
+        },
+        "prior": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              164,
+              978,
+              2129,
+              78793,
+              79212
+            ]
+          },
+          "calls": 12,
+          "training": 161324,
+          "verdict": "hold"
+        },
+        "stratified": {
+          "bill": {
+            "allocation": [
+              7,
+              33,
+              67,
+              957,
+              984
+            ],
+            "blocks": 5,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 32,
+          "training": 10288,
+          "verdict": "hold"
+        }
+      },
+      "seed": 921430
+    },
+    {
+      "audit": -0.010148423102,
+      "audit_shots": 2560,
+      "defect": 0.04,
+      "eta": 0.02,
+      "family": "incompatible",
+      "gain": 0.0,
+      "methods": {
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              53647,
+              240,
+              765,
+              1128,
+              53537
+            ]
+          },
+          "calls": 10,
+          "training": 109317,
+          "verdict": "hold"
+        },
+        "neyman": {
+          "bill": {
+            "allocation": [
+              981,
+              11,
+              31,
+              44,
+              981
+            ],
+            "blocks": 17,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 92,
+          "training": 34864,
+          "verdict": "hold"
+        },
+        "paired": {
+          "bill": {
+            "allocation": [
+              409,
+              409,
+              409,
+              409,
+              409
+            ],
+            "blocks": 9,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 52,
+          "training": 18453,
+          "verdict": "hold"
+        },
+        "prior": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              79302,
+              356,
+              1125,
+              1640,
+              78853
+            ]
+          },
+          "calls": 12,
+          "training": 161324,
+          "verdict": "unresolved"
+        },
+        "stratified": {
+          "bill": {
+            "allocation": [
+              963,
+              11,
+              31,
+              44,
+              999
+            ],
+            "blocks": 16,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 87,
+          "training": 32816,
+          "verdict": "hold"
+        }
+      },
+      "seed": 921431
+    },
+    {
+      "audit": 0.01859375,
+      "audit_shots": 1536,
+      "defect": 0,
+      "eta": 0.04,
+      "family": "aligned",
+      "gain": 0.02,
+      "methods": {
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              1053,
+              13638,
+              13718
+            ]
+          },
+          "calls": 6,
+          "training": 28409,
+          "verdict": "approve"
+        },
+        "neyman": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 5,
+            "terminal": []
+          },
+          "calls": 10,
+          "training": 368,
+          "verdict": "approve"
+        },
+        "paired": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 5,
+            "terminal": []
+          },
+          "calls": 10,
+          "training": 368,
+          "verdict": "approve"
+        },
+        "prior": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 5,
+            "terminal": []
+          },
+          "calls": 10,
+          "training": 368,
+          "verdict": "approve"
+        },
+        "stratified": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 5,
+            "terminal": []
+          },
+          "calls": 10,
+          "training": 368,
+          "verdict": "approve"
+        }
+      },
+      "seed": 921432
+    },
+    {
+      "audit": 0.00203125,
+      "audit_shots": 1536,
+      "defect": 0,
+      "eta": 0.04,
+      "family": "aligned",
+      "gain": 0.0,
+      "methods": {
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              13624,
+              1111,
+              13674
+            ]
+          },
+          "calls": 6,
+          "training": 28409,
+          "verdict": "hold"
+        },
+        "neyman": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 5,
+            "terminal": []
+          },
+          "calls": 10,
+          "training": 368,
+          "verdict": "hold"
+        },
+        "paired": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 5,
+            "terminal": []
+          },
+          "calls": 10,
+          "training": 368,
+          "verdict": "hold"
+        },
+        "prior": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 5,
+            "terminal": []
+          },
+          "calls": 10,
+          "training": 368,
+          "verdict": "hold"
+        },
+        "stratified": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 5,
+            "terminal": []
+          },
+          "calls": 10,
+          "training": 368,
+          "verdict": "hold"
+        }
+      },
+      "seed": 921433
+    },
+    {
+      "audit": -0.02109375,
+      "audit_shots": 1536,
+      "defect": 0,
+      "eta": 0.04,
+      "family": "aligned",
+      "gain": -0.02,
+      "methods": {
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              13722,
+              1087,
+              13600
+            ]
+          },
+          "calls": 6,
+          "training": 28409,
+          "verdict": "hold"
+        },
+        "neyman": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 3,
+            "terminal": []
+          },
+          "calls": 8,
+          "training": 240,
+          "verdict": "hold"
+        },
+        "paired": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 3,
+            "terminal": []
+          },
+          "calls": 8,
+          "training": 240,
+          "verdict": "hold"
+        },
+        "prior": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 3,
+            "terminal": []
+          },
+          "calls": 8,
+          "training": 240,
+          "verdict": "hold"
+        },
+        "stratified": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 3,
+            "terminal": []
+          },
+          "calls": 8,
+          "training": 240,
+          "verdict": "hold"
+        }
+      },
+      "seed": 921434
+    },
+    {
+      "audit": 0.02,
+      "audit_shots": 1536,
+      "defect": 0,
+      "eta": 0.04,
+      "family": "aligned",
+      "gain": 0.02,
+      "methods": {
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              13628,
+              13648,
+              1133
+            ]
+          },
+          "calls": 6,
+          "training": 28409,
+          "verdict": "approve"
+        },
+        "neyman": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 5,
+            "terminal": []
+          },
+          "calls": 10,
+          "training": 368,
+          "verdict": "approve"
+        },
+        "paired": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 5,
+            "terminal": []
+          },
+          "calls": 10,
+          "training": 368,
+          "verdict": "approve"
+        },
+        "prior": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 5,
+            "terminal": []
+          },
+          "calls": 10,
+          "training": 368,
+          "verdict": "approve"
+        },
+        "stratified": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 5,
+            "terminal": []
+          },
+          "calls": 10,
+          "training": 368,
+          "verdict": "approve"
+        }
+      },
+      "seed": 921435
+    },
+    {
+      "audit": 0.02359375,
+      "audit_shots": 1536,
+      "defect": 0.005,
+      "eta": 0.04,
+      "family": "defects",
+      "gain": 0.02,
+      "methods": {
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              1103,
+              13730,
+              13576
+            ]
+          },
+          "calls": 6,
+          "training": 28409,
+          "verdict": "approve"
+        },
+        "neyman": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 13,
+            "terminal": []
+          },
+          "calls": 18,
+          "training": 880,
+          "verdict": "approve"
+        },
+        "paired": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 13,
+            "terminal": []
+          },
+          "calls": 18,
+          "training": 880,
+          "verdict": "approve"
+        },
+        "prior": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 13,
+            "terminal": []
+          },
+          "calls": 18,
+          "training": 880,
+          "verdict": "approve"
+        },
+        "stratified": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 13,
+            "terminal": []
+          },
+          "calls": 18,
+          "training": 880,
+          "verdict": "approve"
+        }
+      },
+      "seed": 921436
+    },
+    {
+      "audit": 0.017578125,
+      "audit_shots": 1536,
+      "defect": 0.01,
+      "eta": 0.04,
+      "family": "defects",
+      "gain": 0.02,
+      "methods": {
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              13821,
+              1110,
+              13478
+            ]
+          },
+          "calls": 6,
+          "training": 28409,
+          "verdict": "hold"
+        },
+        "neyman": {
+          "bill": {
+            "allocation": [
+              1265,
+              214,
+              569
+            ],
+            "blocks": 2,
+            "screen_jobs": 64,
+            "terminal": []
+          },
+          "calls": 75,
+          "training": 8240,
+          "verdict": "approve"
+        },
+        "paired": {
+          "bill": {
+            "allocation": [
+              682,
+              682,
+              682
+            ],
+            "blocks": 5,
+            "screen_jobs": 64,
+            "terminal": []
+          },
+          "calls": 84,
+          "training": 14374,
+          "verdict": "approve"
+        },
+        "prior": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 64,
+            "terminal": [
+              23951,
+              1909,
+              24243
+            ]
+          },
+          "calls": 72,
+          "training": 54247,
+          "verdict": "approve"
+        },
+        "stratified": {
+          "bill": {
+            "allocation": [
+              1188,
+              219,
+              641
+            ],
+            "blocks": 2,
+            "screen_jobs": 64,
+            "terminal": []
+          },
+          "calls": 75,
+          "training": 8240,
+          "verdict": "approve"
+        }
+      },
+      "seed": 921437
+    },
+    {
+      "audit": 0.013828125,
+      "audit_shots": 1536,
+      "defect": 0.02,
+      "eta": 0.04,
+      "family": "defects",
+      "gain": 0.02,
+      "methods": {
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              1072,
+              13822,
+              13515
+            ]
+          },
+          "calls": 6,
+          "training": 28409,
+          "verdict": "approve"
+        },
+        "neyman": {
+          "bill": {
+            "allocation": [
+              171,
+              1279,
+              598
+            ],
+            "blocks": 4,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 17,
+          "training": 8240,
+          "verdict": "approve"
+        },
+        "paired": {
+          "bill": {
+            "allocation": [
+              682,
+              682,
+              682
+            ],
+            "blocks": 4,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 17,
+          "training": 8232,
+          "verdict": "approve"
+        },
+        "prior": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              1631,
+              20134,
+              20147
+            ]
+          },
+          "calls": 8,
+          "training": 41960,
+          "verdict": "approve"
+        },
+        "stratified": {
+          "bill": {
+            "allocation": [
+              147,
+              1019,
+              882
+            ],
+            "blocks": 5,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 20,
+          "training": 10288,
+          "verdict": "approve"
+        }
+      },
+      "seed": 921438
+    },
+    {
+      "audit": 0.0021875,
+      "audit_shots": 1536,
+      "defect": 0.04,
+      "eta": 0.04,
+      "family": "defects",
+      "gain": 0.02,
+      "methods": {
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              13662,
+              1012,
+              13735
+            ]
+          },
+          "calls": 6,
+          "training": 28409,
+          "verdict": "approve"
+        },
+        "neyman": {
+          "bill": {
+            "allocation": [
+              1024,
+              173,
+              851
+            ],
+            "blocks": 7,
+            "screen_jobs": 64,
+            "terminal": []
+          },
+          "calls": 90,
+          "training": 18480,
+          "verdict": "approve"
+        },
+        "paired": {
+          "bill": {
+            "allocation": [
+              682,
+              682,
+              682
+            ],
+            "blocks": 7,
+            "screen_jobs": 64,
+            "terminal": []
+          },
+          "calls": 90,
+          "training": 18466,
+          "verdict": "approve"
+        },
+        "prior": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 64,
+            "terminal": [
+              24165,
+              1860,
+              24078
+            ]
+          },
+          "calls": 72,
+          "training": 54247,
+          "verdict": "approve"
+        },
+        "stratified": {
+          "bill": {
+            "allocation": [
+              958,
+              176,
+              914
+            ],
+            "blocks": 6,
+            "screen_jobs": 64,
+            "terminal": []
+          },
+          "calls": 87,
+          "training": 16432,
+          "verdict": "approve"
+        }
+      },
+      "seed": 921439
+    },
+    {
+      "audit": 0.019360263225,
+      "audit_shots": 2560,
+      "defect": 0.005,
+      "eta": 0.04,
+      "family": "incompatible",
+      "gain": 0.02,
+      "methods": {
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              313,
+              654,
+              163,
+              13663,
+              13616
+            ]
+          },
+          "calls": 10,
+          "training": 28409,
+          "verdict": "approve"
+        },
+        "neyman": {
+          "bill": {
+            "allocation": [
+              82,
+              141,
+              35,
+              895,
+              895
+            ],
+            "blocks": 2,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 17,
+          "training": 4144,
+          "verdict": "approve"
+        },
+        "paired": {
+          "bill": {
+            "allocation": [
+              409,
+              409,
+              409,
+              409,
+              409
+            ],
+            "blocks": 3,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 22,
+          "training": 6183,
+          "verdict": "approve"
+        },
+        "prior": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              521,
+              863,
+              203,
+              20011,
+              20314
+            ]
+          },
+          "calls": 12,
+          "training": 41960,
+          "verdict": "approve"
+        },
+        "stratified": {
+          "bill": {
+            "allocation": [
+              81,
+              138,
+              34,
+              821,
+              974
+            ],
+            "blocks": 2,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 17,
+          "training": 4144,
+          "verdict": "approve"
+        }
+      },
+      "seed": 921440
+    },
+    {
+      "audit": 0.017223180512,
+      "audit_shots": 2560,
+      "defect": 0.01,
+      "eta": 0.04,
+      "family": "incompatible",
+      "gain": 0.02,
+      "methods": {
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              549,
+              266,
+              230,
+              13636,
+              13728
+            ]
+          },
+          "calls": 10,
+          "training": 28409,
+          "verdict": "approve"
+        },
+        "neyman": {
+          "bill": {
+            "allocation": [
+              137,
+              64,
+              57,
+              895,
+              895
+            ],
+            "blocks": 2,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 17,
+          "training": 4144,
+          "verdict": "approve"
+        },
+        "paired": {
+          "bill": {
+            "allocation": [
+              409,
+              409,
+              409,
+              409,
+              409
+            ],
+            "blocks": 3,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 22,
+          "training": 6183,
+          "verdict": "approve"
+        },
+        "prior": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              833,
+              403,
+              354,
+              20047,
+              20275
+            ]
+          },
+          "calls": 12,
+          "training": 41960,
+          "verdict": "approve"
+        },
+        "stratified": {
+          "bill": {
+            "allocation": [
+              134,
+              63,
+              56,
+              820,
+              975
+            ],
+            "blocks": 2,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 17,
+          "training": 4144,
+          "verdict": "approve"
+        }
+      },
+      "seed": 921441
+    },
+    {
+      "audit": 0.009692320842,
+      "audit_shots": 2560,
+      "defect": 0.02,
+      "eta": 0.04,
+      "family": "incompatible",
+      "gain": 0.02,
+      "methods": {
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              505,
+              425,
+              173,
+              13603,
+              13703
+            ]
+          },
+          "calls": 10,
+          "training": 28409,
+          "verdict": "approve"
+        },
+        "neyman": {
+          "bill": {
+            "allocation": [
+              87,
+              81,
+              31,
+              686,
+              1163
+            ],
+            "blocks": 2,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 17,
+          "training": 4144,
+          "verdict": "approve"
+        },
+        "paired": {
+          "bill": {
+            "allocation": [
+              409,
+              409,
+              409,
+              409,
+              409
+            ],
+            "blocks": 4,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 27,
+          "training": 8228,
+          "verdict": "approve"
+        },
+        "prior": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              695,
+              621,
+              252,
+              20252,
+              20092
+            ]
+          },
+          "calls": 12,
+          "training": 41960,
+          "verdict": "approve"
+        },
+        "stratified": {
+          "bill": {
+            "allocation": [
+              87,
+              81,
+              32,
+              828,
+              1020
+            ],
+            "blocks": 2,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 17,
+          "training": 4144,
+          "verdict": "approve"
+        }
+      },
+      "seed": 921442
+    },
+    {
+      "audit": -0.010756857859,
+      "audit_shots": 2560,
+      "defect": 0.04,
+      "eta": 0.04,
+      "family": "incompatible",
+      "gain": 0.02,
+      "methods": {
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              510,
+              252,
+              295,
+              13764,
+              13588
+            ]
+          },
+          "calls": 10,
+          "training": 28409,
+          "verdict": "approve"
+        },
+        "neyman": {
+          "bill": {
+            "allocation": [
+              96,
+              50,
+              53,
+              1163,
+              686
+            ],
+            "blocks": 1,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 12,
+          "training": 2096,
+          "verdict": "approve"
+        },
+        "paired": {
+          "bill": {
+            "allocation": [
+              409,
+              409,
+              409,
+              409,
+              409
+            ],
+            "blocks": 20,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 107,
+          "training": 40948,
+          "verdict": "approve"
+        },
+        "prior": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              801,
+              410,
+              454,
+              20177,
+              20070
+            ]
+          },
+          "calls": 12,
+          "training": 41960,
+          "verdict": "approve"
+        },
+        "stratified": {
+          "bill": {
+            "allocation": [
+              96,
+              50,
+              54,
+              1019,
+              829
+            ],
+            "blocks": 1,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 12,
+          "training": 2096,
+          "verdict": "approve"
+        }
+      },
+      "seed": 921443
+    },
+    {
+      "audit": -0.00060219724,
+      "audit_shots": 2560,
+      "defect": 0.005,
+      "eta": 0.04,
+      "family": "incompatible",
+      "gain": 0.0,
+      "methods": {
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              13626,
+              9,
+              247,
+              863,
+              13664
+            ]
+          },
+          "calls": 10,
+          "training": 28409,
+          "verdict": "hold"
+        },
+        "neyman": {
+          "bill": {
+            "allocation": [
+              943,
+              2,
+              36,
+              124,
+              943
+            ],
+            "blocks": 3,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 22,
+          "training": 6192,
+          "verdict": "hold"
+        },
+        "paired": {
+          "bill": {
+            "allocation": [
+              409,
+              409,
+              409,
+              409,
+              409
+            ],
+            "blocks": 3,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 22,
+          "training": 6183,
+          "verdict": "hold"
+        },
+        "prior": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              20175,
+              13,
+              377,
+              1295,
+              20052
+            ]
+          },
+          "calls": 12,
+          "training": 41960,
+          "verdict": "hold"
+        },
+        "stratified": {
+          "bill": {
+            "allocation": [
+              973,
+              2,
+              36,
+              124,
+              913
+            ],
+            "blocks": 3,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 22,
+          "training": 6192,
+          "verdict": "hold"
+        }
+      },
+      "seed": 921444
+    },
+    {
+      "audit": 0.003687378436,
+      "audit_shots": 2560,
+      "defect": 0.01,
+      "eta": 0.04,
+      "family": "incompatible",
+      "gain": 0.0,
+      "methods": {
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              13698,
+              13636,
+              57,
+              141,
+              877
+            ]
+          },
+          "calls": 10,
+          "training": 28409,
+          "verdict": "hold"
+        },
+        "neyman": {
+          "bill": {
+            "allocation": [
+              895,
+              895,
+              12,
+              34,
+              212
+            ],
+            "blocks": 1,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 12,
+          "training": 2096,
+          "verdict": "hold"
+        },
+        "paired": {
+          "bill": {
+            "allocation": [
+              409,
+              409,
+              409,
+              409,
+              409
+            ],
+            "blocks": 7,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 42,
+          "training": 14363,
+          "verdict": "hold"
+        },
+        "prior": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              20283,
+              19984,
+              72,
+              206,
+              1367
+            ]
+          },
+          "calls": 12,
+          "training": 41960,
+          "verdict": "hold"
+        },
+        "stratified": {
+          "bill": {
+            "allocation": [
+              961,
+              834,
+              12,
+              34,
+              207
+            ],
+            "blocks": 1,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 12,
+          "training": 2096,
+          "verdict": "hold"
+        }
+      },
+      "seed": 921445
+    },
+    {
+      "audit": -0.001802372503,
+      "audit_shots": 2560,
+      "defect": 0.02,
+      "eta": 0.04,
+      "family": "incompatible",
+      "gain": 0.0,
+      "methods": {
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              117,
+              634,
+              317,
+              13657,
+              13684
+            ]
+          },
+          "calls": 10,
+          "training": 28409,
+          "verdict": "hold"
+        },
+        "neyman": {
+          "bill": {
+            "allocation": [
+              18,
+              102,
+              53,
+              1278,
+              597
+            ],
+            "blocks": 3,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 22,
+          "training": 6192,
+          "verdict": "hold"
+        },
+        "paired": {
+          "bill": {
+            "allocation": [
+              409,
+              409,
+              409,
+              409,
+              409
+            ],
+            "blocks": 6,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 37,
+          "training": 12318,
+          "verdict": "hold"
+        },
+        "prior": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              164,
+              964,
+              480,
+              20134,
+              20170
+            ]
+          },
+          "calls": 12,
+          "training": 41960,
+          "verdict": "unresolved"
+        },
+        "stratified": {
+          "bill": {
+            "allocation": [
+              18,
+              97,
+              55,
+              958,
+              920
+            ],
+            "blocks": 3,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 22,
+          "training": 6192,
+          "verdict": "hold"
+        }
+      },
+      "seed": 921446
+    },
+    {
+      "audit": -0.007026159774,
+      "audit_shots": 2560,
+      "defect": 0.04,
+      "eta": 0.04,
+      "family": "incompatible",
+      "gain": 0.0,
+      "methods": {
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              13691,
+              362,
+              238,
+              463,
+              13655
+            ]
+          },
+          "calls": 10,
+          "training": 28409,
+          "verdict": "hold"
+        },
+        "neyman": {
+          "bill": {
+            "allocation": [
+              895,
+              83,
+              59,
+              116,
+              895
+            ],
+            "blocks": 4,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 27,
+          "training": 8240,
+          "verdict": "hold"
+        },
+        "paired": {
+          "bill": {
+            "allocation": [
+              409,
+              409,
+              409,
+              409,
+              409
+            ],
+            "blocks": 4,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 27,
+          "training": 8228,
+          "verdict": "hold"
+        },
+        "prior": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              20182,
+              520,
+              370,
+              713,
+              20127
+            ]
+          },
+          "calls": 12,
+          "training": 41960,
+          "verdict": "unresolved"
+        },
+        "stratified": {
+          "bill": {
+            "allocation": [
+              977,
+              81,
+              58,
+              114,
+              818
+            ],
+            "blocks": 4,
+            "screen_jobs": 0,
+            "terminal": []
+          },
+          "calls": 27,
+          "training": 8240,
+          "verdict": "hold"
+        }
+      },
+      "seed": 921447
+    }
+  ]
+}

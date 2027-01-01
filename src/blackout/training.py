@@ -12,8 +12,8 @@ from pathlib import Path
 
 import numpy as np
 
-from ._algebra import PauliSpace
 from ._io import fingerprint, label, read, real, strict, whole, write
+from ._register import Register, Spin, moment_space
 from .circuits import Circuit, parse, word_name
 from .optimize import Optimizer
 from .propagation import Change
@@ -109,7 +109,10 @@ class Update:
 
     @classmethod
     def load(cls, path):
-        data = read(path)
+        return cls.from_dict(read(path))
+
+    @classmethod
+    def from_dict(cls, data):
         strict(data, "format source reference candidate observables sha256".split())
         obj = cls.between(
             data["source"],
@@ -191,7 +194,7 @@ class CertificateLoss:
         if isinstance(anchors, str):
             anchors = (anchors,)
         self.anchors = tuple(dict.fromkeys([*needed, *anchors]))
-        space = PauliSpace(self.anchors, circuit.wires, max_rank=lab.max_rank)
+        space = moment_space(self.anchors, circuit.wires, max_rank=lab.max_rank)
         self.region = lab.evidence.region(space)[0]
         if self.region.center is None:
             raise ValueError(
@@ -231,23 +234,41 @@ class CertificateLoss:
         space = self.region.space
         if not h.size:
             return 0.0, h
-        tau = self.temperature
+        if not isinstance(space, Register):
+            value, z = self._local_gibbs(space, h, self.temperature)
+            return float(value), z
+        # Bound the total smoothing penalty even on a wide register.
+        tau = self.temperature / len(space.blocks)
+        z = np.empty_like(h)
+        values = []
+        for block, _, idx in space.groups:
+            level, z[idx] = self._local_gibbs(block, h[idx], tau)
+            values.extend(level)
+        return math.fsum(values), z
+
+    @staticmethod
+    def _local_gibbs(space, h, tau):
+        if isinstance(space, Spin):
+            norm = space.maximum(h)
+            y = norm / tau
+            slope = np.divide(np.tanh(y), norm, out=np.full_like(norm, 1 / tau), where=norm != 0)
+            return tau * np.logaddexp(y, -y), h * slope[..., None]
         a = space.matrices(h)
         if space.pairs:
             eig, unitary = np.linalg.eigh(a)
         else:
             eig = a[..., 0]
-        maximum = eig.max()
+        maximum = eig.max(axis=(-1, -2), keepdims=True)
         ex = np.exp((eig - maximum) / tau)
-        total = ex.sum()
+        total = ex.sum(axis=(-1, -2), keepdims=True)
         prob = ex / total
         state = (
-            (unitary * prob[:, None, :]) @ unitary.swapaxes(-1, -2).conj()
+            (unitary * prob[..., None, :]) @ unitary.swapaxes(-1, -2).conj()
             if space.pairs
             else prob[..., None]
         )
         z = space.coefficients(state * space.degree)
-        return float(maximum + tau * math.log(total)), z
+        return (maximum + tau * np.log(total))[..., 0, 0], z
 
     def value_and_grad(self, vector):
         v = self._vector(vector)

@@ -108,17 +108,75 @@ def _policy(root, proof, files):
     return dict(selected="candidate" if accept else "reference", wires=[a, b])
 
 
-def verify_deployment(folder):
-    """Verify a Run, LocalFit or CircuitDecision deployment, including QASM.
+def verify_deployment(folder, *, lab=None):
+    """Verify a Run, LocalFit or channel deployment, including QASM.
 
     This does not attest lab provenance or repeat the optimizer's search.
     It checks the proposed reference, the measured question, the decision
     and all emitted local decoding tables and gates against one another.
     """
+    validate = check if lab is None else lab.verify
     root = Path(folder)
     files = set()
+    if (root / "process.json").exists():
+        doc = read(_expected(root, "process.json", files))
+        report = validate(doc)
+        if report.get("checked") != "process" or report["decision"] != "better":
+            raise ValueError("Channel improvement is unresolved")
+        _same(
+            read(_expected(root, "channel.json", files)),
+            doc["model"],
+            "Channel probabilities or gates changed",
+        )
+        for j, circuit in enumerate(doc["model"]["circuits"]):
+            _gates(root, f"branch-{j}.qasm", Circuit.from_dict(circuit), files, measure=False)
+        if {p.name for p in root.iterdir() if not p.name.startswith(".")} != files:
+            raise ValueError("Unexpected channel files")
+        return dict(**report, selected=doc["family"], wires=1, checked_files=len(files))
+    if (root / "syndrome.json").exists():
+        from .circuits import measurement
+
+        doc = read(_expected(root, "syndrome.json", files))
+        report = validate(doc)
+        if report.get("checked") != "syndrome" or report["decision"] != "better":
+            raise ValueError("Syndrome decision is unresolved")
+        _same(
+            read(_expected(root, "decoder.json", files)), doc["decoder"], "Changed sender or receiver"
+        )
+        for j, a in enumerate("XYZ"):
+            if doc["mix"][j]:
+                _gates(root, f"read-{a}.qasm", measurement((j,)), files)
+        if {p.name for p in root.iterdir() if not p.name.startswith(".")} != files:
+            raise ValueError("Unexpected syndrome files")
+        return dict(**report, selected=doc["decoder"]["mode"], checked_files=len(files))
+    if (root / "access.json").exists():
+        doc = read(_expected(root, "access.json", files))
+        report = validate(doc)
+        if report.get("checked") != "random access" or report["decision"] == "unresolved":
+            raise ValueError("Resource choice is not resolved")
+        if report["decision"] == "qubit":
+            for j, circuit in enumerate(doc["circuits"]):
+                _gates(root, f"query-{j}.qasm", Circuit.from_dict(circuit), files)
+        else:
+            _same(
+                read(_expected(root, "classical.json", files)),
+                doc["decision"]["code"],
+                "Classical decoder differs",
+            )
+        if {item.name for item in root.iterdir() if not item.name.startswith(".")} != files:
+            raise ValueError("Unexpected access files")
+        return dict(**report, selected=report["decision"], checked_files=len(files))
+    if (root / "receiver.json").exists():
+        doc = read(_expected(root, "receiver.json", files))
+        report = validate(doc)
+        if report.get("checked") != "receiver" or report["decision"] != "better":
+            raise ValueError("Receiver is not certified")
+        _gates(root, "readout.qasm", Circuit.from_dict(doc["circuit"]), files)
+        if {item.name for item in root.iterdir() if not item.name.startswith(".")} != files:
+            raise ValueError("Unexpected receiver files")
+        return dict(**report, selected="candidate", checked_files=len(files))
     proof = read(_expected(root, "comparison.json", files))
-    report = check(proof)
+    report = validate(proof)
     if proof["format"] != "blackout.comparison/2":
         raise ValueError("Expected a Pauli comparison")
     answer = (_circuit if (root / "selection.json").exists() else _policy)(root, proof, files)

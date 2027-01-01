@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use Blackout, cite the software version and the authors of the measurement data you analyze."
 title: "Blackout"
-version: "2.0.0"
+version: "2.1.0"
 type: software
 authors:
   - name: "Blackout contributors"

@@ -60,6 +60,10 @@ if ticket is not None:
 
 A request is a **measurement suffix**. Prepare the matching state first. Respect physical wire order. The exported OpenQASM declares its own register. Compose the corresponding circuit object or insert its operations on your prepared register. Running a suffix on freshly reset qubits measures a different source.
 
+For an exact restart, record the original `ticket.token` in your submission journal. Use `Lab.load(path, history, expected=token)` to reject a different pending assignment, even for the same source. For a product, paired or mixed test you can instead use `expected=offer` with the price you approved. That checks the experiment but allows a different random draw for the same price. Use the token to distinguish those draws. The study retains the selected price privately while waiting for measurements and checks the assignment against it on load. Retain the source, journal and price separately.
+
+Product, mixed and stratified collectors run jobs in order. On restart they first replay the saved assignment and every recorded job. A gap before a later receipt, a missing assignment or a receipt past a stopping point stops collection. Reconcile the original provider IDs before continuing. A process can still stop between submission and receipt, so the callback must deduplicate by job token. Use one writer per study.
+
 A histogram has one binary key per observed bit string with the highest wire first. The requested basis vector lists wire 0 first. In a two-wire example, key `10` means wire 1 returned one and wire 0 returned zero.
 
 ~~~python
@@ -179,3 +183,34 @@ data = Shadows.from_qiskit(
 Use `circuit.qiskit(values, measure=True)` to obtain a circuit for local composition. Inside a PennyLane QNode call `circuit.pennylane(values)` to queue gates while preserving tensor-valued angles. `objective.torch()` returns a differentiable first-order scalar loss callable. It runs the gradient on CPU in float64 and converts it back to the tensor's device and precision. No remote circuit execution occurs in backward. Higher-order PyTorch gradients are unsupported.
 
 See [the training example](../examples/classifier.py) and [optional integration tests](../tests/test_adapters.py) for end-to-end usage.
+
+## Choose the right purchase
+
+Start with `current = lab.compare(update)`. Check `current.status`. A positive certificate favors the candidate. If it is unresolved, the next question determines the API.
+
+| Laboratory question | Call | What it provides |
+|---|---|---|
+| Is this task possible from an untouched block? | [`Lab.replay`](replay.md) | Freeze one or more directions on a pilot, then transfer their joint evidence to other models |
+| Which single basis could most shrink the interval? | `lab.plan(current)` | A precommitted score and a prospective worst-case width bound |
+| Is a smaller batch insufficient for this width? | `lab.minimum(current, width=.2)` | An upper price and an exclusion proof when available |
+| Which fixed instrument is worth its price? | [`lab.readout(current, gain=.01, entangler=.5)`](matched.md) | Compare product and joint bills, use old measurements and decline when the target is unreachable |
+| What sample cap gives power to detect a specific improvement? | [`lab.power(current, gain=.1)`](power.md) | A fixed test, sometimes an exact minimum or a pair of indistinguishable states |
+| Can I stop when the gain is clear? | [`lab.validation(current, gain=.1, balanced=65536)`](envelope.md) | A short test when supported, optional [stratification](strata.md), then a priced fallback |
+| Can two measurements expose the disagreement directly? | [`lab.joint(current, gain=.01, adaptive=True)`](joint.md) | An explicitly entangling readout and its conditional power limit |
+| How many entangling gates are necessary? | [`plan.gate_budget(copies=10_000).refine()`](gates.md) | A lower limit, and a fixed mixed design when verified |
+| How big should each submission be? | [`plan.schedule(overhead=8, entangler=1)`](scheduling.md) | A job size, conditional mean cost bounds and the full reservation |
+| How do I decide when to use a classical bit? | [`lab.random_access()`](memory.md) | Two local readouts and a verified resource comparison |
+| Can I hand off just the experiments? | [`blackout validate`](exchange.md) | A resumable folder of portable readout jobs |
+| Can I reproduce a decision from private measurements? | `lab.verify(document)` | The arithmetic checks plus reconciliation against the archive and job receipts |
+
+Enable `anytime=True` before starting a study for interruptible jobs. `Run.collect(acquire, chunk=128, checkpoint="training.json")` refits at complete prefixes. `acquire` receives one physical job and must be idempotent by token. For a validation of one frozen proposal, `test.run(acquire, checkpoint="validation.json")` accepts the same style of callback. Both interfaces keep adjacent job receipts. Keep the original checkpoint together with its `.jobs` directory across interruptions. After calling `load`, pass the same checkpoint path again when continuing automatically.
+
+### A quote from the command line
+
+~~~sh
+blackout price probe.npz --gain '{"X0":0.4,"Z0":0.6}' \
+   --detect .20 --miss .10 --budget 2000 --batch 2000 --out quote
+blackout verify quote/price.json --log probe.npz --from-study quote
+~~~
+
+The two-wire probe in the import example provides only a few observations. On a different source the decision may already be resolved. `price` expects an unresolved comparison. Add `--reserve` with a **new** output path to commit the randomized allocation and write one QASM file per nonempty term. A returned list in `jobs.json` order must have one object per job with its token, source, job ID, count dictionary and optional lost count. Use `blackout resume probe.npz quote returns.json --out after-quote` on the actual reserved directory. For exchanges spanning several stops and files, use [the portable workflow](exchange.md).

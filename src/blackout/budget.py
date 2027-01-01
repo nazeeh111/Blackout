@@ -68,7 +68,7 @@ def _cheaper(offer, target):
     left, right = 1, batch.shots
     while left < right:
         mid = (left + right) // 2
-        price = oscillation_price(batch.alpha, mid, batch.tv)
+        price = oscillation_price(batch.fixed_alpha, mid, batch.tv)
         if base + span * price <= target:
             right = mid
         else:
@@ -77,7 +77,7 @@ def _cheaper(offer, target):
         return offer
     # Reducing n only relaxes each inner TV constraint, leaving every
     # old lower witness valid. The signal is unchanged.
-    risk = oscillation_price(batch.alpha, left, batch.tv)
+    risk = oscillation_price(batch.fixed_alpha, left, batch.tv)
     proof = {**offer.proof, "price": risk, "witness": {**offer.proof["witness"], "price": span * risk}}
     return replace(
         offer, batch=replace(batch, shots=left), proof=proof, guaranteed_width=base + span * risk
@@ -121,7 +121,9 @@ def minimum(lab, result, width, *, searches=12):
         # The stored pair also rules out every n for which kappa saturates.
         excluded = 0
         if limit:
-            p = payment(lab.alpha, lab.costs["acquisitions"] + 1)
+            p = payment(lab._fresh_alpha, lab.costs["acquisitions"] + 1)
+            if lab.anytime:
+                p /= 2
             while excluded < limit and oscillation_price(p, excluded + 1, lab.tv) >= 1.0:
                 if 2 * lab.tv >= 1.0:
                     excluded = limit
@@ -152,4 +154,14 @@ def minimum(lab, result, width, *, searches=12):
                     excluded = n
                     witness = _floor(offer)
             left = n + 1
-    return Budget(result, target, limit, best, excluded, witness, count)
+    plan = Budget(result, target, limit, best, excluded, witness, count)
+    if excluded is not None:
+        from .audit import UnverifiedExclusion, check
+
+        try:
+            check(plan.dump())
+        except UnverifiedExclusion:
+            # Preserve a feasible upper cost without certifying a lower
+            # bound on the strength of a nearly feasible numerical pair.
+            plan = replace(plan, excluded=None, predecessor=None)
+    return plan

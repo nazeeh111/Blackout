@@ -1,0 +1,973 @@
+{
+  "format": "blackout.process-study/1",
+  "jobs": {
+    "kingston": {
+      "additional": 0,
+      "additional_calibration": 0,
+      "alpha": 0.05,
+      "audit_shots": 9216,
+      "bias": 0.0,
+      "historical_calibration": null,
+      "identity": {
+        "adjusted_mse": 0.003356820897,
+        "test_mse": 0.004060533312,
+        "training_mse": 0.002651638455,
+        "worst": 0.107421875
+      },
+      "linear": {
+        "adjusted_mse": -0.000159482271,
+        "test_mse": 0.000544230143,
+        "training_mse": 0.0,
+        "worst": 0.041015625
+      },
+      "models": {
+        "axial-4-empirical": {
+          "adjusted_mse": -0.000153124442,
+          "branches": 4,
+          "test_mse": 0.000550587972,
+          "training_gap": 1e-10,
+          "training_mse": 0.00015174018,
+          "vs_identity": {
+            "box": [
+              -0.001530724222,
+              0.009334765069
+            ],
+            "gain": 0.00350994534,
+            "interval": [
+              0.000729429431,
+              0.006427988344
+            ],
+            "verdict": "better"
+          },
+          "vs_linear": {
+            "box": [
+              -0.001733623919,
+              0.00172370334
+            ],
+            "gain": -6.357829e-06,
+            "interval": [
+              -0.000802134099,
+              0.000784382306
+            ],
+            "verdict": "unresolved"
+          },
+          "worst": 0.037109375
+        },
+        "axial-4-robust": {
+          "adjusted_mse": 0.001731555044,
+          "branches": 4,
+          "test_mse": 0.002435267458,
+          "training_gap": 1e-10,
+          "training_mse": 0.001362683071,
+          "vs_identity": {
+            "box": [
+              0.000676430406,
+              0.002986709294
+            ],
+            "gain": 0.001625265853,
+            "interval": [
+              0.000976851703,
+              0.002437396295
+            ],
+            "verdict": "better"
+          },
+          "vs_linear": {
+            "box": [
+              -0.007489875713,
+              0.003339053987
+            ],
+            "gain": -0.001891037315,
+            "interval": [
+              -0.00453883788,
+              0.000719577795
+            ],
+            "verdict": "unresolved"
+          },
+          "worst": 0.095703125
+        },
+        "isotropic-4-empirical": {
+          "adjusted_mse": 0.000963451576,
+          "branches": 4,
+          "test_mse": 0.00166716399,
+          "training_gap": 1e-10,
+          "training_mse": 0.00094208894,
+          "vs_identity": {
+            "box": [
+              0.000503758491,
+              0.005103100709
+            ],
+            "gain": 0.002393369321,
+            "interval": [
+              0.001099899131,
+              0.004014345412
+            ],
+            "verdict": "better"
+          },
+          "vs_linear": {
+            "box": [
+              -0.005750986403,
+              0.003543884177
+            ],
+            "gain": -0.001122933847,
+            "interval": [
+              -0.003514688589,
+              0.001282521535
+            ],
+            "verdict": "unresolved"
+          },
+          "worst": 0.095703125
+        },
+        "isotropic-4-robust": {
+          "adjusted_mse": 0.001725578101,
+          "branches": 4,
+          "test_mse": 0.002429290516,
+          "training_gap": 1e-10,
+          "training_mse": 0.001364358753,
+          "vs_identity": {
+            "box": [
+              0.000680763714,
+              0.002994244595
+            ],
+            "gain": 0.001631242796,
+            "interval": [
+              0.000980623965,
+              0.002446597924
+            ],
+            "verdict": "better"
+          },
+          "vs_linear": {
+            "box": [
+              -0.007482340412,
+              0.003343387295
+            ],
+            "gain": -0.001885060372,
+            "interval": [
+              -0.004528451479,
+              0.000722165465
+            ],
+            "verdict": "unresolved"
+          },
+          "worst": 0.095703125
+        },
+        "pauli-4-empirical": {
+          "adjusted_mse": 0.000846750096,
+          "branches": 4,
+          "test_mse": 0.001550462511,
+          "training_gap": 1e-10,
+          "training_mse": 0.000863817003,
+          "vs_identity": {
+            "box": [
+              0.00056581419,
+              0.005270947794
+            ],
+            "gain": 0.002510070801,
+            "interval": [
+              0.001149830617,
+              0.004216845355
+            ],
+            "verdict": "better"
+          },
+          "vs_linear": {
+            "box": [
+              -0.005205637213,
+              0.003228437771
+            ],
+            "gain": -0.001006232368,
+            "interval": [
+              -0.003357222829,
+              0.001361465349
+            ],
+            "verdict": "unresolved"
+          },
+          "worst": 0.095703125
+        },
+        "pauli-4-robust": {
+          "adjusted_mse": 0.001628159398,
+          "branches": 4,
+          "test_mse": 0.002331871813,
+          "training_gap": 1e-10,
+          "training_mse": 0.001293086291,
+          "vs_identity": {
+            "box": [
+              0.000740116204,
+              0.003127289371
+            ],
+            "gain": 0.001728661499,
+            "interval": [
+              0.001027958166,
+              0.002610921411
+            ],
+            "verdict": "better"
+          },
+          "vs_linear": {
+            "box": [
+              -0.007349295636,
+              0.003402739785
+            ],
+            "gain": -0.001787641669,
+            "interval": [
+              -0.004391736403,
+              0.000789199299
+            ],
+            "verdict": "unresolved"
+          },
+          "worst": 0.095703125
+        },
+        "unital-1-empirical": {
+          "adjusted_mse": 0.002243372032,
+          "branches": 1,
+          "test_mse": 0.002947084446,
+          "training_gap": 1e-10,
+          "training_mse": 0.001770735678,
+          "vs_identity": {
+            "box": [
+              -0.003221245367,
+              0.005427085336
+            ],
+            "gain": 0.001113448865,
+            "interval": [
+              -0.001332769479,
+              0.003542168837
+            ],
+            "verdict": "unresolved"
+          },
+          "vs_linear": {
+            "box": [
+              -0.006276501593,
+              0.000668380136
+            ],
+            "gain": -0.002402854303,
+            "interval": [
+              -0.00424515829,
+              -0.000844569047
+            ],
+            "verdict": "worse"
+          },
+          "worst": 0.105335293958
+        },
+        "unital-1-robust": {
+          "adjusted_mse": 0.0033568209,
+          "branches": 1,
+          "test_mse": 0.004060533314,
+          "training_gap": 1.09e-10,
+          "training_mse": 0.002651638457,
+          "vs_identity": {
+            "box": [
+              -1.09e-10,
+              1.04e-10
+            ],
+            "gain": -3e-12,
+            "interval": [
+              -1.06e-10,
+              1.01e-10
+            ],
+            "verdict": "unresolved"
+          },
+          "vs_linear": {
+            "box": [
+              -0.010476584915,
+              0.002662623484
+            ],
+            "gain": -0.003516303171,
+            "interval": [
+              -0.006642603711,
+              -0.000531768056
+            ],
+            "verdict": "worse"
+          },
+          "worst": 0.107421875
+        },
+        "unital-2-empirical": {
+          "adjusted_mse": 0.000407217746,
+          "branches": 2,
+          "test_mse": 0.00111093016,
+          "training_gap": 1e-10,
+          "training_mse": 0.000247627903,
+          "vs_identity": {
+            "box": [
+              -0.004148765647,
+              0.010655597186
+            ],
+            "gain": 0.002949603151,
+            "interval": [
+              -0.000326816993,
+              0.006326585485
+            ],
+            "verdict": "unresolved"
+          },
+          "vs_linear": {
+            "box": [
+              -0.002653514917,
+              0.00134638503
+            ],
+            "gain": -0.000566700017,
+            "interval": [
+              -0.001540011086,
+              0.000385311449
+            ],
+            "verdict": "unresolved"
+          },
+          "worst": 0.04930460691
+        },
+        "unital-2-robust": {
+          "adjusted_mse": 0.001892470355,
+          "branches": 2,
+          "test_mse": 0.00259618277,
+          "training_gap": 1.1e-10,
+          "training_mse": 0.001550846917,
+          "vs_identity": {
+            "box": [
+              0.000654441657,
+              0.002589463392
+            ],
+            "gain": 0.001464350542,
+            "interval": [
+              0.000826499404,
+              0.00228135018
+            ],
+            "verdict": "better"
+          },
+          "vs_linear": {
+            "box": [
+              -0.007887121629,
+              0.003317065252
+            ],
+            "gain": -0.002051952627,
+            "interval": [
+              -0.004712423477,
+              0.000569209973
+            ],
+            "verdict": "unresolved"
+          },
+          "worst": 0.09570312508
+        },
+        "unital-3-empirical": {
+          "adjusted_mse": -0.000148831881,
+          "branches": 3,
+          "test_mse": 0.000554880534,
+          "training_gap": 1e-10,
+          "training_mse": 2.6049785e-05,
+          "vs_identity": {
+            "box": [
+              -0.002708841231,
+              0.010465325353
+            ],
+            "gain": 0.003505652778,
+            "interval": [
+              0.000491716871,
+              0.006655239769
+            ],
+            "verdict": "better"
+          },
+          "vs_linear": {
+            "box": [
+              -0.000742383477,
+              0.000684906173
+            ],
+            "gain": -1.0650391e-05,
+            "interval": [
+              -0.000319321047,
+              0.000290800397
+            ],
+            "verdict": "unresolved"
+          },
+          "worst": 0.036478736241
+        },
+        "unital-3-robust": {
+          "adjusted_mse": 0.001650068321,
+          "branches": 3,
+          "test_mse": 0.002353780735,
+          "training_gap": 1.1e-10,
+          "training_mse": 0.001308444884,
+          "vs_identity": {
+            "box": [
+              0.00073372862,
+              0.00307982472
+            ],
+            "gain": 0.001706752576,
+            "interval": [
+              0.001008770327,
+              0.002588940389
+            ],
+            "verdict": "better"
+          },
+          "vs_linear": {
+            "box": [
+              -0.007396760304,
+              0.003396352218
+            ],
+            "gain": -0.001809550592,
+            "interval": [
+              -0.004420209351,
+              0.000772308364
+            ],
+            "verdict": "unresolved"
+          },
+          "worst": 0.095703125019
+        },
+        "unital-4-empirical": {
+          "adjusted_mse": -0.000159482271,
+          "branches": 4,
+          "test_mse": 0.000544230143,
+          "training_gap": 1e-10,
+          "training_mse": 0.0,
+          "vs_identity": {
+            "box": [
+              -0.002662623481,
+              0.010476584907
+            ],
+            "gain": 0.003516303168,
+            "interval": [
+              0.000531768057,
+              0.006642603706
+            ],
+            "verdict": "better"
+          },
+          "vs_linear": {
+            "box": [
+              -1e-10,
+              1e-10
+            ],
+            "gain": 0.0,
+            "interval": [
+              -1e-10,
+              1e-10
+            ],
+            "verdict": "unresolved"
+          },
+          "worst": 0.041015625
+        },
+        "unital-4-robust": {
+          "adjusted_mse": 0.001628159398,
+          "branches": 4,
+          "test_mse": 0.002331871813,
+          "training_gap": 1e-10,
+          "training_mse": 0.001293086291,
+          "vs_identity": {
+            "box": [
+              0.000740116204,
+              0.003127289371
+            ],
+            "gain": 0.001728661499,
+            "interval": [
+              0.001027958166,
+              0.002610921411
+            ],
+            "verdict": "better"
+          },
+          "vs_linear": {
+            "box": [
+              -0.007349295636,
+              0.003402739785
+            ],
+            "gain": -0.001787641669,
+            "interval": [
+              -0.004391736403,
+              0.000789199299
+            ],
+            "verdict": "unresolved"
+          },
+          "worst": 0.095703125
+        }
+      },
+      "settings": 18,
+      "source": "ibm-kingston-dbh7rtpt9uhs73c9m0tg",
+      "train": [
+        "X0",
+        "Y0",
+        "Z0"
+      ],
+      "training_shots": 9216,
+      "validation": [
+        "X1",
+        "Y1",
+        "Z1"
+      ],
+      "variance": 0.000703712414
+    },
+    "phoenix": {
+      "additional": 0,
+      "additional_calibration": 0,
+      "alpha": 0.05,
+      "audit_shots": 9216,
+      "bias": 0.0,
+      "historical_calibration": null,
+      "identity": {
+        "adjusted_mse": 0.006229974476,
+        "test_mse": 0.006950802273,
+        "training_mse": 0.005474514431,
+        "worst": 0.130859375
+      },
+      "linear": {
+        "adjusted_mse": 0.002693326255,
+        "test_mse": 0.003414154053,
+        "training_mse": 0.0,
+        "worst": 0.1171875
+      },
+      "models": {
+        "axial-4-empirical": {
+          "adjusted_mse": 0.001048132096,
+          "branches": 4,
+          "test_mse": 0.001768959893,
+          "training_gap": 1e-10,
+          "training_mse": 0.000626246134,
+          "vs_identity": {
+            "box": [
+              -0.002392178357,
+              0.01377570904
+            ],
+            "gain": 0.00518184238,
+            "interval": [
+              -0.000342532965,
+              0.011197626818
+            ],
+            "verdict": "unresolved"
+          },
+          "vs_linear": {
+            "box": [
+              -0.002408326369,
+              0.005679531993
+            ],
+            "gain": 0.00164519416,
+            "interval": [
+              -0.001632770278,
+              0.004922949202
+            ],
+            "verdict": "unresolved"
+          },
+          "worst": 0.0712890625
+        },
+        "axial-4-robust": {
+          "adjusted_mse": 0.002998810345,
+          "branches": 4,
+          "test_mse": 0.003719638142,
+          "training_gap": 1e-10,
+          "training_mse": 0.002833734391,
+          "vs_identity": {
+            "box": [
+              0.001493875286,
+              0.005567350318
+            ],
+            "gain": 0.003231164131,
+            "interval": [
+              0.001645137652,
+              0.005298908167
+            ],
+            "verdict": "better"
+          },
+          "vs_linear": {
+            "box": [
+              -0.009486184149,
+              0.008435084694
+            ],
+            "gain": -0.000305484089,
+            "interval": [
+              -0.006692751149,
+              0.005956596131
+            ],
+            "verdict": "unresolved"
+          },
+          "worst": 0.115234375
+        },
+        "isotropic-4-empirical": {
+          "adjusted_mse": 0.001838834068,
+          "branches": 4,
+          "test_mse": 0.002559661865,
+          "training_gap": 1e-10,
+          "training_mse": 0.002379805953,
+          "vs_identity": {
+            "box": [
+              0.001334966459,
+              0.008515091757
+            ],
+            "gain": 0.004391140408,
+            "interval": [
+              0.001609911975,
+              0.008030479488
+            ],
+            "verdict": "better"
+          },
+          "vs_linear": {
+            "box": [
+              -0.007420278911,
+              0.009158012067
+            ],
+            "gain": 0.000854492187,
+            "interval": [
+              -0.005137131699,
+              0.006901368184
+            ],
+            "verdict": "unresolved"
+          },
+          "worst": 0.115234375
+        },
+        "isotropic-4-robust": {
+          "adjusted_mse": 0.002999235104,
+          "branches": 4,
+          "test_mse": 0.003720062901,
+          "training_gap": 1e-10,
+          "training_mse": 0.002972737845,
+          "vs_identity": {
+            "box": [
+              0.001512301958,
+              0.005549570815
+            ],
+            "gain": 0.003230739372,
+            "interval": [
+              0.001666899392,
+              0.005277081145
+            ],
+            "verdict": "better"
+          },
+          "vs_linear": {
+            "box": [
+              -0.009503963652,
+              0.008453511366
+            ],
+            "gain": -0.000305908848,
+            "interval": [
+              -0.006670422968,
+              0.005941889965
+            ],
+            "verdict": "unresolved"
+          },
+          "worst": 0.115234375
+        },
+        "pauli-4-empirical": {
+          "adjusted_mse": 0.002064325062,
+          "branches": 4,
+          "test_mse": 0.002785152859,
+          "training_gap": 1e-10,
+          "training_mse": 0.002127753364,
+          "vs_identity": {
+            "box": [
+              0.001102744204,
+              0.008295846431
+            ],
+            "gain": 0.004165649414,
+            "interval": [
+              0.001380378225,
+              0.0078068618
+            ],
+            "verdict": "better"
+          },
+          "vs_linear": {
+            "box": [
+              -0.006757688036,
+              0.008043953612
+            ],
+            "gain": 0.000629001194,
+            "interval": [
+              -0.005069417098,
+              0.006342069578
+            ],
+            "verdict": "unresolved"
+          },
+          "worst": 0.115234375
+        },
+        "pauli-4-robust": {
+          "adjusted_mse": 0.003117051454,
+          "branches": 3,
+          "test_mse": 0.003837879251,
+          "training_gap": 1e-10,
+          "training_mse": 0.002735998167,
+          "vs_identity": {
+            "box": [
+              0.001387982417,
+              0.005438632747
+            ],
+            "gain": 0.003112923022,
+            "interval": [
+              0.001537919612,
+              0.005177115232
+            ],
+            "verdict": "better"
+          },
+          "vs_linear": {
+            "box": [
+              -0.009614901721,
+              0.008329191825
+            ],
+            "gain": -0.000423725199,
+            "interval": [
+              -0.006870212882,
+              0.005885182904
+            ],
+            "verdict": "unresolved"
+          },
+          "worst": 0.115234375
+        },
+        "unital-1-empirical": {
+          "adjusted_mse": 0.005303953137,
+          "branches": 1,
+          "test_mse": 0.006024780934,
+          "training_gap": 1e-10,
+          "training_mse": 0.003638366876,
+          "vs_identity": {
+            "box": [
+              -0.005171883304,
+              0.00700639098
+            ],
+            "gain": 0.000926021339,
+            "interval": [
+              -0.003669966879,
+              0.005491827559
+            ],
+            "verdict": "unresolved"
+          },
+          "vs_linear": {
+            "box": [
+              -0.01011687518,
+              0.003839057797
+            ],
+            "gain": -0.002610626881,
+            "interval": [
+              -0.008275698496,
+              0.002391009345
+            ],
+            "verdict": "unresolved"
+          },
+          "worst": 0.126283880006
+        },
+        "unital-1-robust": {
+          "adjusted_mse": 0.006229974478,
+          "branches": 1,
+          "test_mse": 0.006950802275,
+          "training_gap": 1.09e-10,
+          "training_mse": 0.005474514434,
+          "vs_identity": {
+            "box": [
+              -1.08e-10,
+              1.04e-10
+            ],
+            "gain": -2e-12,
+            "interval": [
+              -1.06e-10,
+              1.02e-10
+            ],
+            "verdict": "unresolved"
+          },
+          "vs_linear": {
+            "box": [
+              -0.015053534373,
+              0.00694120931
+            ],
+            "gain": -0.003536648223,
+            "interval": [
+              -0.011345569879,
+              0.003813282539
+            ],
+            "verdict": "unresolved"
+          },
+          "worst": 0.130859375
+        },
+        "unital-2-empirical": {
+          "adjusted_mse": 0.00370970904,
+          "branches": 2,
+          "test_mse": 0.004430536837,
+          "training_gap": 1e-10,
+          "training_mse": 9.4069371e-05,
+          "vs_identity": {
+            "box": [
+              -0.008722342794,
+              0.01470483086
+            ],
+            "gain": 0.002520265436,
+            "interval": [
+              -0.00540981293,
+              0.010838770339
+            ],
+            "verdict": "unresolved"
+          },
+          "vs_linear": {
+            "box": [
+              -0.002501657264,
+              0.000371820272
+            ],
+            "gain": -0.001016382784,
+            "interval": [
+              -0.00224690633,
+              0.000169925258
+            ],
+            "verdict": "unresolved"
+          },
+          "worst": 0.133054831902
+        },
+        "unital-2-robust": {
+          "adjusted_mse": 0.003637621071,
+          "branches": 2,
+          "test_mse": 0.004358448869,
+          "training_gap": 1.1e-10,
+          "training_mse": 0.003193389575,
+          "vs_identity": {
+            "box": [
+              0.001176714915,
+              0.004486639869
+            ],
+            "gain": 0.002592353405,
+            "interval": [
+              0.001246797954,
+              0.004361523034
+            ],
+            "verdict": "better"
+          },
+          "vs_linear": {
+            "box": [
+              -0.01056689461,
+              0.008117924334
+            ],
+            "gain": -0.000944294816,
+            "interval": [
+              -0.007648324186,
+              0.005553697947
+            ],
+            "verdict": "unresolved"
+          },
+          "worst": 0.115234375071
+        },
+        "unital-3-empirical": {
+          "adjusted_mse": 0.002788095938,
+          "branches": 3,
+          "test_mse": 0.003508923735,
+          "training_gap": 1e-10,
+          "training_mse": 1.2246838e-05,
+          "vs_identity": {
+            "box": [
+              -0.006988391157,
+              0.014887842374
+            ],
+            "gain": 0.003441878538,
+            "interval": [
+              -0.003852337478,
+              0.011174679883
+            ],
+            "verdict": "unresolved"
+          },
+          "vs_linear": {
+            "box": [
+              -0.000470067022,
+              0.000257193179
+            ],
+            "gain": -9.4769682e-05,
+            "interval": [
+              -0.000357944997,
+              0.000144678296
+            ],
+            "verdict": "unresolved"
+          },
+          "worst": 0.117150196401
+        },
+        "unital-3-robust": {
+          "adjusted_mse": 0.003117051457,
+          "branches": 3,
+          "test_mse": 0.003837879255,
+          "training_gap": 1.09e-10,
+          "training_mse": 0.002735998168,
+          "vs_identity": {
+            "box": [
+              0.001387982405,
+              0.005438632752
+            ],
+            "gain": 0.003112923018,
+            "interval": [
+              0.001537919608,
+              0.005177115228
+            ],
+            "verdict": "better"
+          },
+          "vs_linear": {
+            "box": [
+              -0.009614901725,
+              0.008329191823
+            ],
+            "gain": -0.000423725202,
+            "interval": [
+              -0.006870212886,
+              0.005885182901
+            ],
+            "verdict": "unresolved"
+          },
+          "worst": 0.115234375139
+        },
+        "unital-4-empirical": {
+          "adjusted_mse": 0.002693326255,
+          "branches": 4,
+          "test_mse": 0.003414154053,
+          "training_gap": 1e-10,
+          "training_mse": 0.0,
+          "vs_identity": {
+            "box": [
+              -0.006941209308,
+              0.015053534367
+            ],
+            "gain": 0.00353664822,
+            "interval": [
+              -0.003813282538,
+              0.011345569874
+            ],
+            "verdict": "unresolved"
+          },
+          "vs_linear": {
+            "box": [
+              -1e-10,
+              1e-10
+            ],
+            "gain": 0.0,
+            "interval": [
+              -1e-10,
+              1e-10
+            ],
+            "verdict": "unresolved"
+          },
+          "worst": 0.1171875
+        },
+        "unital-4-robust": {
+          "adjusted_mse": 0.003117051454,
+          "branches": 3,
+          "test_mse": 0.003837879251,
+          "training_gap": 1e-10,
+          "training_mse": 0.002735998167,
+          "vs_identity": {
+            "box": [
+              0.001387982417,
+              0.005438632747
+            ],
+            "gain": 0.003112923022,
+            "interval": [
+              0.001537919612,
+              0.005177115232
+            ],
+            "verdict": "better"
+          },
+          "vs_linear": {
+            "box": [
+              -0.009614901721,
+              0.008329191825
+            ],
+            "gain": -0.000423725199,
+            "interval": [
+              -0.006870212882,
+              0.005885182904
+            ],
+            "verdict": "unresolved"
+          },
+          "worst": 0.115234375
+        }
+      },
+      "settings": 18,
+      "source": "ibm-phoenix-dbkcbo9kdqps73926160",
+      "train": [
+        "X0",
+        "Y0",
+        "Z0"
+      ],
+      "training_shots": 9216,
+      "validation": [
+        "X1",
+        "Y1",
+        "Z1"
+      ],
+      "variance": 0.000720827797
+    }
+  }
+}

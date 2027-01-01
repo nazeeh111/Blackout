@@ -1,0 +1,2386 @@
+{
+  "audit": 1536,
+  "chunk": 64,
+  "early": 4096,
+  "format": "blackout.decision/1",
+  "level": 0.025,
+  "pilot": 48,
+  "records": [
+    {
+      "audit": 0.0046875,
+      "eta": 0.01,
+      "family": "aligned",
+      "gain": 0.005,
+      "methods": {
+        "envelope": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 17,
+            "terminal": []
+          },
+          "calls": 22,
+          "test_without_approval_interval": false,
+          "training": 1136,
+          "verdict": "approve"
+        },
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              4118,
+              212136,
+              212488
+            ]
+          },
+          "calls": 6,
+          "test_without_approval_interval": false,
+          "training": 428742,
+          "verdict": "approve"
+        },
+        "specialist": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 17,
+            "terminal": []
+          },
+          "calls": 22,
+          "test_without_approval_interval": false,
+          "training": 1136,
+          "verdict": "approve"
+        },
+        "width": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 23,
+            "terminal": []
+          },
+          "calls": 28,
+          "test_without_approval_interval": false,
+          "training": 1520,
+          "verdict": "approve"
+        }
+      },
+      "seed": 845300
+    },
+    {
+      "audit": 0.0056640625,
+      "eta": 0.01,
+      "family": "aligned",
+      "gain": 0.005,
+      "methods": {
+        "envelope": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 15,
+            "terminal": []
+          },
+          "calls": 20,
+          "test_without_approval_interval": false,
+          "training": 1008,
+          "verdict": "approve"
+        },
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              4217,
+              212296,
+              212229
+            ]
+          },
+          "calls": 6,
+          "test_without_approval_interval": false,
+          "training": 428742,
+          "verdict": "approve"
+        },
+        "specialist": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 16,
+            "terminal": []
+          },
+          "calls": 21,
+          "test_without_approval_interval": false,
+          "training": 1072,
+          "verdict": "approve"
+        },
+        "width": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 23,
+            "terminal": []
+          },
+          "calls": 28,
+          "test_without_approval_interval": false,
+          "training": 1520,
+          "verdict": "approve"
+        }
+      },
+      "seed": 845301
+    },
+    {
+      "audit": 0.0048828125,
+      "eta": 0.01,
+      "family": "aligned",
+      "gain": 0.005,
+      "methods": {
+        "envelope": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 17,
+            "terminal": []
+          },
+          "calls": 22,
+          "test_without_approval_interval": false,
+          "training": 1136,
+          "verdict": "approve"
+        },
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              4212,
+              212567,
+              211963
+            ]
+          },
+          "calls": 6,
+          "test_without_approval_interval": false,
+          "training": 428742,
+          "verdict": "approve"
+        },
+        "specialist": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 18,
+            "terminal": []
+          },
+          "calls": 23,
+          "test_without_approval_interval": false,
+          "training": 1200,
+          "verdict": "approve"
+        },
+        "width": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 64,
+            "terminal": [
+              2302,
+              121975
+            ]
+          },
+          "calls": 71,
+          "test_without_approval_interval": false,
+          "training": 128421,
+          "verdict": "approve"
+        }
+      },
+      "seed": 845302
+    },
+    {
+      "audit": 0.0047265625,
+      "eta": 0.01,
+      "family": "aligned",
+      "gain": 0.005,
+      "methods": {
+        "envelope": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 17,
+            "terminal": []
+          },
+          "calls": 22,
+          "test_without_approval_interval": false,
+          "training": 1136,
+          "verdict": "approve"
+        },
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              4255,
+              212642,
+              211845
+            ]
+          },
+          "calls": 6,
+          "test_without_approval_interval": false,
+          "training": 428742,
+          "verdict": "approve"
+        },
+        "specialist": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 18,
+            "terminal": []
+          },
+          "calls": 23,
+          "test_without_approval_interval": false,
+          "training": 1200,
+          "verdict": "approve"
+        },
+        "width": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 24,
+            "terminal": []
+          },
+          "calls": 29,
+          "test_without_approval_interval": false,
+          "training": 1584,
+          "verdict": "approve"
+        }
+      },
+      "seed": 845303
+    },
+    {
+      "audit": 0.00015625,
+      "eta": 0.01,
+      "family": "boundary",
+      "gain": 0.0,
+      "methods": {
+        "envelope": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 15,
+            "terminal": []
+          },
+          "calls": 20,
+          "test_without_approval_interval": false,
+          "training": 1008,
+          "verdict": "hold"
+        },
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              212713,
+              211790,
+              4239
+            ]
+          },
+          "calls": 6,
+          "test_without_approval_interval": false,
+          "training": 428742,
+          "verdict": "hold"
+        },
+        "specialist": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 17,
+            "terminal": []
+          },
+          "calls": 22,
+          "test_without_approval_interval": false,
+          "training": 1136,
+          "verdict": "hold"
+        },
+        "width": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 64,
+            "terminal": [
+              183638,
+              3715
+            ]
+          },
+          "calls": 71,
+          "test_without_approval_interval": false,
+          "training": 191497,
+          "verdict": "hold"
+        }
+      },
+      "seed": 845304
+    },
+    {
+      "audit": 0.000390625,
+      "eta": 0.01,
+      "family": "boundary",
+      "gain": 0.0,
+      "methods": {
+        "envelope": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 16,
+            "terminal": []
+          },
+          "calls": 21,
+          "test_without_approval_interval": false,
+          "training": 1072,
+          "verdict": "hold"
+        },
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              212343,
+              212116,
+              4283
+            ]
+          },
+          "calls": 6,
+          "test_without_approval_interval": false,
+          "training": 428742,
+          "verdict": "hold"
+        },
+        "specialist": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 16,
+            "terminal": []
+          },
+          "calls": 21,
+          "test_without_approval_interval": false,
+          "training": 1072,
+          "verdict": "hold"
+        },
+        "width": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 64,
+            "terminal": [
+              183651,
+              3702
+            ]
+          },
+          "calls": 71,
+          "test_without_approval_interval": false,
+          "training": 191497,
+          "verdict": "hold"
+        }
+      },
+      "seed": 845305
+    },
+    {
+      "audit": -0.0047265625,
+      "eta": 0.01,
+      "family": "reverse",
+      "gain": -0.005,
+      "methods": {
+        "envelope": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 8,
+            "terminal": []
+          },
+          "calls": 13,
+          "test_without_approval_interval": false,
+          "training": 560,
+          "verdict": "hold"
+        },
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              212423,
+              4208,
+              212111
+            ]
+          },
+          "calls": 6,
+          "test_without_approval_interval": false,
+          "training": 428742,
+          "verdict": "hold"
+        },
+        "specialist": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 8,
+            "terminal": []
+          },
+          "calls": 13,
+          "test_without_approval_interval": false,
+          "training": 560,
+          "verdict": "hold"
+        },
+        "width": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 64,
+            "terminal": [
+              183701,
+              3652
+            ]
+          },
+          "calls": 71,
+          "test_without_approval_interval": false,
+          "training": 191497,
+          "verdict": "hold"
+        }
+      },
+      "seed": 845306
+    },
+    {
+      "audit": -0.00515625,
+      "eta": 0.01,
+      "family": "reverse",
+      "gain": -0.005,
+      "methods": {
+        "envelope": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 9,
+            "terminal": []
+          },
+          "calls": 14,
+          "test_without_approval_interval": false,
+          "training": 624,
+          "verdict": "hold"
+        },
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              212200,
+              212339,
+              4203
+            ]
+          },
+          "calls": 6,
+          "test_without_approval_interval": false,
+          "training": 428742,
+          "verdict": "hold"
+        },
+        "specialist": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 9,
+            "terminal": []
+          },
+          "calls": 14,
+          "test_without_approval_interval": false,
+          "training": 624,
+          "verdict": "hold"
+        },
+        "width": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 64,
+            "terminal": [
+              183687,
+              3666
+            ]
+          },
+          "calls": 71,
+          "test_without_approval_interval": false,
+          "training": 191497,
+          "verdict": "hold"
+        }
+      },
+      "seed": 845307
+    },
+    {
+      "audit": 0.0070703125,
+      "eta": 0.01,
+      "family": "defects",
+      "gain": 0.005,
+      "methods": {
+        "envelope": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 64,
+            "terminal": [
+              7495,
+              374617,
+              374031
+            ]
+          },
+          "calls": 72,
+          "test_without_approval_interval": false,
+          "training": 760287,
+          "verdict": "approve"
+        },
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              4291,
+              212026,
+              212425
+            ]
+          },
+          "calls": 6,
+          "test_without_approval_interval": false,
+          "training": 428742,
+          "verdict": "approve"
+        },
+        "specialist": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 1,
+            "terminal": [
+              7378,
+              373890,
+              374875
+            ]
+          },
+          "calls": 9,
+          "test_without_approval_interval": false,
+          "training": 756255,
+          "verdict": "approve"
+        },
+        "width": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 64,
+            "terminal": [
+              7483,
+              374600,
+              374060
+            ]
+          },
+          "calls": 72,
+          "test_without_approval_interval": false,
+          "training": 760287,
+          "verdict": "approve"
+        }
+      },
+      "seed": 845308
+    },
+    {
+      "audit": -0.003203125,
+      "eta": 0.01,
+      "family": "defects",
+      "gain": 0.005,
+      "methods": {
+        "envelope": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 64,
+            "terminal": [
+              373768,
+              7621,
+              374754
+            ]
+          },
+          "calls": 72,
+          "test_without_approval_interval": false,
+          "training": 760287,
+          "verdict": "approve"
+        },
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              211996,
+              4303,
+              212443
+            ]
+          },
+          "calls": 6,
+          "test_without_approval_interval": false,
+          "training": 428742,
+          "verdict": "approve"
+        },
+        "specialist": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 4,
+            "terminal": [
+              373865,
+              7566,
+              374712
+            ]
+          },
+          "calls": 12,
+          "test_without_approval_interval": false,
+          "training": 756447,
+          "verdict": "approve"
+        },
+        "width": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 64,
+            "terminal": [
+              374788,
+              7414,
+              373941
+            ]
+          },
+          "calls": 72,
+          "test_without_approval_interval": false,
+          "training": 760287,
+          "verdict": "approve"
+        }
+      },
+      "seed": 845309
+    },
+    {
+      "audit": -0.0058203125,
+      "eta": 0.01,
+      "family": "defects",
+      "gain": 0.005,
+      "methods": {
+        "envelope": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 64,
+            "terminal": [
+              374039,
+              7493,
+              374611
+            ]
+          },
+          "calls": 72,
+          "test_without_approval_interval": false,
+          "training": 760287,
+          "verdict": "approve"
+        },
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              211614,
+              4279,
+              212849
+            ]
+          },
+          "calls": 6,
+          "test_without_approval_interval": false,
+          "training": 428742,
+          "verdict": "approve"
+        },
+        "specialist": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 12,
+            "terminal": [
+              374105,
+              7437,
+              374601
+            ]
+          },
+          "calls": 20,
+          "test_without_approval_interval": false,
+          "training": 756959,
+          "verdict": "approve"
+        },
+        "width": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 64,
+            "terminal": [
+              374272,
+              7460,
+              374411
+            ]
+          },
+          "calls": 72,
+          "test_without_approval_interval": false,
+          "training": 760287,
+          "verdict": "approve"
+        }
+      },
+      "seed": 845310
+    },
+    {
+      "audit": 0.0178515625,
+      "eta": 0.01,
+      "family": "defects",
+      "gain": 0.005,
+      "methods": {
+        "envelope": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 64,
+            "terminal": [
+              374742,
+              373898,
+              7503
+            ]
+          },
+          "calls": 72,
+          "test_without_approval_interval": false,
+          "training": 760287,
+          "verdict": "approve"
+        },
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              212427,
+              212053,
+              4262
+            ]
+          },
+          "calls": 6,
+          "test_without_approval_interval": false,
+          "training": 428742,
+          "verdict": "approve"
+        },
+        "specialist": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 9,
+            "terminal": [
+              374190,
+              374421,
+              7532
+            ]
+          },
+          "calls": 17,
+          "test_without_approval_interval": false,
+          "training": 756767,
+          "verdict": "approve"
+        },
+        "width": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 64,
+            "terminal": [
+              374160,
+              374457,
+              7526
+            ]
+          },
+          "calls": 72,
+          "test_without_approval_interval": false,
+          "training": 760287,
+          "verdict": "approve"
+        }
+      },
+      "seed": 845311
+    },
+    {
+      "audit": 0.00953125,
+      "eta": 0.02,
+      "family": "aligned",
+      "gain": 0.01,
+      "methods": {
+        "envelope": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 9,
+            "terminal": []
+          },
+          "calls": 14,
+          "test_without_approval_interval": false,
+          "training": 624,
+          "verdict": "approve"
+        },
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              54040,
+              53070,
+              2207
+            ]
+          },
+          "calls": 6,
+          "test_without_approval_interval": true,
+          "training": 109317,
+          "verdict": "approve"
+        },
+        "specialist": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 9,
+            "terminal": []
+          },
+          "calls": 14,
+          "test_without_approval_interval": false,
+          "training": 624,
+          "verdict": "approve"
+        },
+        "width": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 14,
+            "terminal": []
+          },
+          "calls": 19,
+          "test_without_approval_interval": false,
+          "training": 944,
+          "verdict": "approve"
+        }
+      },
+      "seed": 845312
+    },
+    {
+      "audit": 0.00921875,
+      "eta": 0.02,
+      "family": "aligned",
+      "gain": 0.01,
+      "methods": {
+        "envelope": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 8,
+            "terminal": []
+          },
+          "calls": 13,
+          "test_without_approval_interval": false,
+          "training": 560,
+          "verdict": "approve"
+        },
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              53684,
+              53522,
+              2111
+            ]
+          },
+          "calls": 6,
+          "test_without_approval_interval": false,
+          "training": 109317,
+          "verdict": "approve"
+        },
+        "specialist": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 9,
+            "terminal": []
+          },
+          "calls": 14,
+          "test_without_approval_interval": false,
+          "training": 624,
+          "verdict": "approve"
+        },
+        "width": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 13,
+            "terminal": []
+          },
+          "calls": 18,
+          "test_without_approval_interval": false,
+          "training": 880,
+          "verdict": "approve"
+        }
+      },
+      "seed": 845313
+    },
+    {
+      "audit": 0.010078125,
+      "eta": 0.02,
+      "family": "aligned",
+      "gain": 0.01,
+      "methods": {
+        "envelope": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 9,
+            "terminal": []
+          },
+          "calls": 14,
+          "test_without_approval_interval": false,
+          "training": 624,
+          "verdict": "approve"
+        },
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              53485,
+              53749,
+              2083
+            ]
+          },
+          "calls": 6,
+          "test_without_approval_interval": false,
+          "training": 109317,
+          "verdict": "approve"
+        },
+        "specialist": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 9,
+            "terminal": []
+          },
+          "calls": 14,
+          "test_without_approval_interval": false,
+          "training": 624,
+          "verdict": "approve"
+        },
+        "width": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 64,
+            "terminal": [
+              8123,
+              322
+            ]
+          },
+          "calls": 71,
+          "test_without_approval_interval": false,
+          "training": 12589,
+          "verdict": "approve"
+        }
+      },
+      "seed": 845314
+    },
+    {
+      "audit": 0.010078125,
+      "eta": 0.02,
+      "family": "aligned",
+      "gain": 0.01,
+      "methods": {
+        "envelope": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 9,
+            "terminal": []
+          },
+          "calls": 14,
+          "test_without_approval_interval": false,
+          "training": 624,
+          "verdict": "approve"
+        },
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              53420,
+              53759,
+              2138
+            ]
+          },
+          "calls": 6,
+          "test_without_approval_interval": false,
+          "training": 109317,
+          "verdict": "approve"
+        },
+        "specialist": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 9,
+            "terminal": []
+          },
+          "calls": 14,
+          "test_without_approval_interval": false,
+          "training": 624,
+          "verdict": "approve"
+        },
+        "width": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 13,
+            "terminal": []
+          },
+          "calls": 18,
+          "test_without_approval_interval": false,
+          "training": 880,
+          "verdict": "approve"
+        }
+      },
+      "seed": 845315
+    },
+    {
+      "audit": -0.000234375,
+      "eta": 0.02,
+      "family": "boundary",
+      "gain": 0.0,
+      "methods": {
+        "envelope": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 8,
+            "terminal": []
+          },
+          "calls": 13,
+          "test_without_approval_interval": false,
+          "training": 560,
+          "verdict": "hold"
+        },
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              2108,
+              53350,
+              53859
+            ]
+          },
+          "calls": 6,
+          "test_without_approval_interval": false,
+          "training": 109317,
+          "verdict": "hold"
+        },
+        "specialist": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 9,
+            "terminal": []
+          },
+          "calls": 14,
+          "test_without_approval_interval": false,
+          "training": 624,
+          "verdict": "hold"
+        },
+        "width": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 12,
+            "terminal": []
+          },
+          "calls": 17,
+          "test_without_approval_interval": false,
+          "training": 816,
+          "verdict": "hold"
+        }
+      },
+      "seed": 845316
+    },
+    {
+      "audit": -0.00125,
+      "eta": 0.02,
+      "family": "boundary",
+      "gain": 0.0,
+      "methods": {
+        "envelope": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 9,
+            "terminal": []
+          },
+          "calls": 14,
+          "test_without_approval_interval": false,
+          "training": 624,
+          "verdict": "hold"
+        },
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              53579,
+              53588,
+              2150
+            ]
+          },
+          "calls": 6,
+          "test_without_approval_interval": false,
+          "training": 109317,
+          "verdict": "hold"
+        },
+        "specialist": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 8,
+            "terminal": []
+          },
+          "calls": 13,
+          "test_without_approval_interval": false,
+          "training": 560,
+          "verdict": "hold"
+        },
+        "width": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 13,
+            "terminal": []
+          },
+          "calls": 18,
+          "test_without_approval_interval": false,
+          "training": 880,
+          "verdict": "hold"
+        }
+      },
+      "seed": 845317
+    },
+    {
+      "audit": -0.011796875,
+      "eta": 0.02,
+      "family": "reverse",
+      "gain": -0.01,
+      "methods": {
+        "envelope": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 4,
+            "terminal": []
+          },
+          "calls": 9,
+          "test_without_approval_interval": false,
+          "training": 304,
+          "verdict": "hold"
+        },
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              53662,
+              2107,
+              53548
+            ]
+          },
+          "calls": 6,
+          "test_without_approval_interval": false,
+          "training": 109317,
+          "verdict": "hold"
+        },
+        "specialist": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 5,
+            "terminal": []
+          },
+          "calls": 10,
+          "test_without_approval_interval": false,
+          "training": 368,
+          "verdict": "hold"
+        },
+        "width": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 6,
+            "terminal": []
+          },
+          "calls": 11,
+          "test_without_approval_interval": false,
+          "training": 432,
+          "verdict": "hold"
+        }
+      },
+      "seed": 845318
+    },
+    {
+      "audit": -0.008359375,
+      "eta": 0.02,
+      "family": "reverse",
+      "gain": -0.01,
+      "methods": {
+        "envelope": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 5,
+            "terminal": []
+          },
+          "calls": 10,
+          "test_without_approval_interval": false,
+          "training": 368,
+          "verdict": "hold"
+        },
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              53640,
+              53618,
+              2059
+            ]
+          },
+          "calls": 6,
+          "test_without_approval_interval": false,
+          "training": 109317,
+          "verdict": "hold"
+        },
+        "specialist": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 4,
+            "terminal": []
+          },
+          "calls": 9,
+          "test_without_approval_interval": false,
+          "training": 304,
+          "verdict": "hold"
+        },
+        "width": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 64,
+            "terminal": [
+              12472,
+              483
+            ]
+          },
+          "calls": 71,
+          "test_without_approval_interval": false,
+          "training": 17099,
+          "verdict": "hold"
+        }
+      },
+      "seed": 845319
+    },
+    {
+      "audit": 0.028515625,
+      "eta": 0.02,
+      "family": "defects",
+      "gain": 0.01,
+      "methods": {
+        "envelope": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 64,
+            "terminal": [
+              94479,
+              94563,
+              3751
+            ]
+          },
+          "calls": 72,
+          "test_without_approval_interval": false,
+          "training": 196937,
+          "verdict": "approve"
+        },
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              53514,
+              53743,
+              2060
+            ]
+          },
+          "calls": 6,
+          "test_without_approval_interval": false,
+          "training": 109317,
+          "verdict": "approve"
+        },
+        "specialist": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 6,
+            "terminal": [
+              94658,
+              94430,
+              3705
+            ]
+          },
+          "calls": 14,
+          "test_without_approval_interval": false,
+          "training": 193225,
+          "verdict": "approve"
+        },
+        "width": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 64,
+            "terminal": [
+              94570,
+              94432,
+              3791
+            ]
+          },
+          "calls": 72,
+          "test_without_approval_interval": false,
+          "training": 196937,
+          "verdict": "approve"
+        }
+      },
+      "seed": 845320
+    },
+    {
+      "audit": 0.020234375,
+      "eta": 0.02,
+      "family": "defects",
+      "gain": 0.01,
+      "methods": {
+        "envelope": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              78985,
+              79158,
+              3133
+            ]
+          },
+          "calls": 8,
+          "test_without_approval_interval": false,
+          "training": 161324,
+          "verdict": "approve"
+        },
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              53954,
+              53254,
+              2109
+            ]
+          },
+          "calls": 6,
+          "test_without_approval_interval": false,
+          "training": 109317,
+          "verdict": "hold"
+        },
+        "specialist": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              94648,
+              94450,
+              3695
+            ]
+          },
+          "calls": 8,
+          "test_without_approval_interval": false,
+          "training": 192841,
+          "verdict": "approve"
+        },
+        "width": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              78978,
+              79056,
+              3242
+            ]
+          },
+          "calls": 8,
+          "test_without_approval_interval": false,
+          "training": 161324,
+          "verdict": "approve"
+        }
+      },
+      "seed": 845321
+    },
+    {
+      "audit": 0.019140625,
+      "eta": 0.02,
+      "family": "defects",
+      "gain": 0.01,
+      "methods": {
+        "envelope": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 64,
+            "terminal": [
+              94589,
+              3729,
+              94475
+            ]
+          },
+          "calls": 72,
+          "test_without_approval_interval": false,
+          "training": 196937,
+          "verdict": "approve"
+        },
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              53332,
+              2162,
+              53823
+            ]
+          },
+          "calls": 6,
+          "test_without_approval_interval": false,
+          "training": 109317,
+          "verdict": "hold"
+        },
+        "specialist": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 3,
+            "terminal": [
+              94166,
+              3870,
+              94757
+            ]
+          },
+          "calls": 11,
+          "test_without_approval_interval": false,
+          "training": 193033,
+          "verdict": "approve"
+        },
+        "width": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 64,
+            "terminal": [
+              94551,
+              3772,
+              94470
+            ]
+          },
+          "calls": 72,
+          "test_without_approval_interval": false,
+          "training": 196937,
+          "verdict": "approve"
+        }
+      },
+      "seed": 845322
+    },
+    {
+      "audit": 0.01359375,
+      "eta": 0.02,
+      "family": "defects",
+      "gain": 0.01,
+      "methods": {
+        "envelope": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              79411,
+              3240,
+              78625
+            ]
+          },
+          "calls": 8,
+          "test_without_approval_interval": false,
+          "training": 161324,
+          "verdict": "approve"
+        },
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              53415,
+              2131,
+              53771
+            ]
+          },
+          "calls": 6,
+          "test_without_approval_interval": false,
+          "training": 109317,
+          "verdict": "approve"
+        },
+        "specialist": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              94608,
+              3714,
+              94471
+            ]
+          },
+          "calls": 8,
+          "test_without_approval_interval": false,
+          "training": 192841,
+          "verdict": "approve"
+        },
+        "width": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              78866,
+              3103,
+              79307
+            ]
+          },
+          "calls": 8,
+          "test_without_approval_interval": false,
+          "training": 161324,
+          "verdict": "approve"
+        }
+      },
+      "seed": 845323
+    },
+    {
+      "audit": 0.0178125,
+      "eta": 0.04,
+      "family": "aligned",
+      "gain": 0.02,
+      "methods": {
+        "envelope": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 4,
+            "terminal": []
+          },
+          "calls": 9,
+          "test_without_approval_interval": false,
+          "training": 304,
+          "verdict": "approve"
+        },
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              13610,
+              1158,
+              13641
+            ]
+          },
+          "calls": 6,
+          "test_without_approval_interval": false,
+          "training": 28409,
+          "verdict": "approve"
+        },
+        "specialist": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 4,
+            "terminal": []
+          },
+          "calls": 9,
+          "test_without_approval_interval": false,
+          "training": 304,
+          "verdict": "approve"
+        },
+        "width": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 7,
+            "terminal": []
+          },
+          "calls": 12,
+          "test_without_approval_interval": false,
+          "training": 496,
+          "verdict": "approve"
+        }
+      },
+      "seed": 845324
+    },
+    {
+      "audit": 0.02046875,
+      "eta": 0.04,
+      "family": "aligned",
+      "gain": 0.02,
+      "methods": {
+        "envelope": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 5,
+            "terminal": []
+          },
+          "calls": 10,
+          "test_without_approval_interval": false,
+          "training": 368,
+          "verdict": "approve"
+        },
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              1054,
+              13785,
+              13570
+            ]
+          },
+          "calls": 6,
+          "test_without_approval_interval": false,
+          "training": 28409,
+          "verdict": "hold"
+        },
+        "specialist": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 5,
+            "terminal": []
+          },
+          "calls": 10,
+          "test_without_approval_interval": false,
+          "training": 368,
+          "verdict": "approve"
+        },
+        "width": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 64,
+            "terminal": [
+              173,
+              2218
+            ]
+          },
+          "calls": 71,
+          "test_without_approval_interval": false,
+          "training": 6535,
+          "verdict": "approve"
+        }
+      },
+      "seed": 845325
+    },
+    {
+      "audit": 0.01953125,
+      "eta": 0.04,
+      "family": "aligned",
+      "gain": 0.02,
+      "methods": {
+        "envelope": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 4,
+            "terminal": []
+          },
+          "calls": 9,
+          "test_without_approval_interval": false,
+          "training": 304,
+          "verdict": "approve"
+        },
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              13665,
+              1082,
+              13662
+            ]
+          },
+          "calls": 6,
+          "test_without_approval_interval": false,
+          "training": 28409,
+          "verdict": "approve"
+        },
+        "specialist": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 4,
+            "terminal": []
+          },
+          "calls": 9,
+          "test_without_approval_interval": false,
+          "training": 304,
+          "verdict": "approve"
+        },
+        "width": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 64,
+            "terminal": [
+              178,
+              2213
+            ]
+          },
+          "calls": 71,
+          "test_without_approval_interval": false,
+          "training": 6535,
+          "verdict": "approve"
+        }
+      },
+      "seed": 845326
+    },
+    {
+      "audit": 0.02015625,
+      "eta": 0.04,
+      "family": "aligned",
+      "gain": 0.02,
+      "methods": {
+        "envelope": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 5,
+            "terminal": []
+          },
+          "calls": 10,
+          "test_without_approval_interval": false,
+          "training": 368,
+          "verdict": "approve"
+        },
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              1072,
+              13632,
+              13705
+            ]
+          },
+          "calls": 6,
+          "test_without_approval_interval": false,
+          "training": 28409,
+          "verdict": "approve"
+        },
+        "specialist": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 5,
+            "terminal": []
+          },
+          "calls": 10,
+          "test_without_approval_interval": false,
+          "training": 368,
+          "verdict": "approve"
+        },
+        "width": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 64,
+            "terminal": [
+              197,
+              2194
+            ]
+          },
+          "calls": 71,
+          "test_without_approval_interval": false,
+          "training": 6535,
+          "verdict": "approve"
+        }
+      },
+      "seed": 845327
+    },
+    {
+      "audit": 0.00046875,
+      "eta": 0.04,
+      "family": "boundary",
+      "gain": 0.0,
+      "methods": {
+        "envelope": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 5,
+            "terminal": []
+          },
+          "calls": 10,
+          "test_without_approval_interval": false,
+          "training": 368,
+          "verdict": "hold"
+        },
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              13674,
+              1121,
+              13614
+            ]
+          },
+          "calls": 6,
+          "test_without_approval_interval": false,
+          "training": 28409,
+          "verdict": "hold"
+        },
+        "specialist": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 5,
+            "terminal": []
+          },
+          "calls": 10,
+          "test_without_approval_interval": false,
+          "training": 368,
+          "verdict": "hold"
+        },
+        "width": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 64,
+            "terminal": [
+              267,
+              3422
+            ]
+          },
+          "calls": 71,
+          "test_without_approval_interval": false,
+          "training": 7833,
+          "verdict": "hold"
+        }
+      },
+      "seed": 845328
+    },
+    {
+      "audit": -0.00234375,
+      "eta": 0.04,
+      "family": "boundary",
+      "gain": 0.0,
+      "methods": {
+        "envelope": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 5,
+            "terminal": []
+          },
+          "calls": 10,
+          "test_without_approval_interval": false,
+          "training": 368,
+          "verdict": "hold"
+        },
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              13552,
+              1125,
+              13732
+            ]
+          },
+          "calls": 6,
+          "test_without_approval_interval": false,
+          "training": 28409,
+          "verdict": "hold"
+        },
+        "specialist": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 5,
+            "terminal": []
+          },
+          "calls": 10,
+          "test_without_approval_interval": false,
+          "training": 368,
+          "verdict": "hold"
+        },
+        "width": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 7,
+            "terminal": []
+          },
+          "calls": 12,
+          "test_without_approval_interval": false,
+          "training": 496,
+          "verdict": "hold"
+        }
+      },
+      "seed": 845329
+    },
+    {
+      "audit": -0.01921875,
+      "eta": 0.04,
+      "family": "reverse",
+      "gain": -0.02,
+      "methods": {
+        "envelope": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 3,
+            "terminal": []
+          },
+          "calls": 8,
+          "test_without_approval_interval": false,
+          "training": 240,
+          "verdict": "hold"
+        },
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              13841,
+              1066,
+              13502
+            ]
+          },
+          "calls": 6,
+          "test_without_approval_interval": false,
+          "training": 28409,
+          "verdict": "hold"
+        },
+        "specialist": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 3,
+            "terminal": []
+          },
+          "calls": 8,
+          "test_without_approval_interval": false,
+          "training": 240,
+          "verdict": "hold"
+        },
+        "width": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 4,
+            "terminal": []
+          },
+          "calls": 9,
+          "test_without_approval_interval": false,
+          "training": 304,
+          "verdict": "hold"
+        }
+      },
+      "seed": 845330
+    },
+    {
+      "audit": -0.02140625,
+      "eta": 0.04,
+      "family": "reverse",
+      "gain": -0.02,
+      "methods": {
+        "envelope": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 3,
+            "terminal": []
+          },
+          "calls": 8,
+          "test_without_approval_interval": false,
+          "training": 240,
+          "verdict": "hold"
+        },
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              1139,
+              13626,
+              13644
+            ]
+          },
+          "calls": 6,
+          "test_without_approval_interval": false,
+          "training": 28409,
+          "verdict": "hold"
+        },
+        "specialist": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 3,
+            "terminal": []
+          },
+          "calls": 8,
+          "test_without_approval_interval": false,
+          "training": 240,
+          "verdict": "hold"
+        },
+        "width": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 64,
+            "terminal": [
+              283,
+              3406
+            ]
+          },
+          "calls": 71,
+          "test_without_approval_interval": false,
+          "training": 7833,
+          "verdict": "hold"
+        }
+      },
+      "seed": 845331
+    },
+    {
+      "audit": 0.035,
+      "eta": 0.04,
+      "family": "defects",
+      "gain": 0.02,
+      "methods": {
+        "envelope": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 64,
+            "terminal": [
+              24090,
+              2013,
+              24000
+            ]
+          },
+          "calls": 72,
+          "test_without_approval_interval": false,
+          "training": 54247,
+          "verdict": "approve"
+        },
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              13535,
+              1078,
+              13796
+            ]
+          },
+          "calls": 6,
+          "test_without_approval_interval": false,
+          "training": 28409,
+          "verdict": "approve"
+        },
+        "specialist": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 2,
+            "terminal": [
+              23963,
+              1968,
+              24172
+            ]
+          },
+          "calls": 10,
+          "test_without_approval_interval": false,
+          "training": 50279,
+          "verdict": "approve"
+        },
+        "width": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 64,
+            "terminal": [
+              23897,
+              1901,
+              24305
+            ]
+          },
+          "calls": 72,
+          "test_without_approval_interval": false,
+          "training": 54247,
+          "verdict": "approve"
+        }
+      },
+      "seed": 845332
+    },
+    {
+      "audit": 0.022578125,
+      "eta": 0.04,
+      "family": "defects",
+      "gain": 0.02,
+      "methods": {
+        "envelope": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 64,
+            "terminal": [
+              1872,
+              24037,
+              24194
+            ]
+          },
+          "calls": 72,
+          "test_without_approval_interval": false,
+          "training": 54247,
+          "verdict": "approve"
+        },
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              1066,
+              13663,
+              13680
+            ]
+          },
+          "calls": 6,
+          "test_without_approval_interval": false,
+          "training": 28409,
+          "verdict": "approve"
+        },
+        "specialist": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 4,
+            "terminal": [
+              2018,
+              23981,
+              24104
+            ]
+          },
+          "calls": 12,
+          "test_without_approval_interval": false,
+          "training": 50407,
+          "verdict": "approve"
+        },
+        "width": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 64,
+            "terminal": [
+              1875,
+              24089,
+              24139
+            ]
+          },
+          "calls": 72,
+          "test_without_approval_interval": false,
+          "training": 54247,
+          "verdict": "approve"
+        }
+      },
+      "seed": 845333
+    },
+    {
+      "audit": 0.023046875,
+      "eta": 0.04,
+      "family": "defects",
+      "gain": 0.02,
+      "methods": {
+        "envelope": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              20170,
+              20101,
+              1641
+            ]
+          },
+          "calls": 8,
+          "test_without_approval_interval": false,
+          "training": 41960,
+          "verdict": "approve"
+        },
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              13641,
+              13644,
+              1124
+            ]
+          },
+          "calls": 6,
+          "test_without_approval_interval": false,
+          "training": 28409,
+          "verdict": "approve"
+        },
+        "specialist": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              24177,
+              23998,
+              1928
+            ]
+          },
+          "calls": 8,
+          "test_without_approval_interval": false,
+          "training": 50151,
+          "verdict": "approve"
+        },
+        "width": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              19940,
+              20387,
+              1585
+            ]
+          },
+          "calls": 8,
+          "test_without_approval_interval": false,
+          "training": 41960,
+          "verdict": "approve"
+        }
+      },
+      "seed": 845334
+    },
+    {
+      "audit": 0.0134375,
+      "eta": 0.04,
+      "family": "defects",
+      "gain": 0.02,
+      "methods": {
+        "envelope": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 64,
+            "terminal": [
+              24195,
+              23969,
+              1939
+            ]
+          },
+          "calls": 72,
+          "test_without_approval_interval": false,
+          "training": 54247,
+          "verdict": "approve"
+        },
+        "fixed": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 0,
+            "terminal": [
+              13635,
+              13727,
+              1047
+            ]
+          },
+          "calls": 6,
+          "test_without_approval_interval": false,
+          "training": 28409,
+          "verdict": "approve"
+        },
+        "specialist": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 1,
+            "terminal": [
+              24145,
+              24007,
+              1951
+            ]
+          },
+          "calls": 9,
+          "test_without_approval_interval": false,
+          "training": 50215,
+          "verdict": "approve"
+        },
+        "width": {
+          "bill": {
+            "allocation": [],
+            "blocks": 0,
+            "screen_jobs": 64,
+            "terminal": [
+              24119,
+              24096,
+              1888
+            ]
+          },
+          "calls": 72,
+          "test_without_approval_interval": false,
+          "training": 54247,
+          "verdict": "approve"
+        }
+      },
+      "seed": 845335
+    }
+  ]
+}

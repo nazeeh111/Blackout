@@ -10,6 +10,7 @@ from __future__ import annotations
 import math
 import re
 from dataclasses import dataclass
+from functools import lru_cache
 from pathlib import Path
 
 import numpy as np
@@ -25,6 +26,18 @@ AXIS = {"X": (1, 0), "Y": (1, 1), "Z": (0, 1)}
 def parse(word, n):
     if not isinstance(word, str):
         raise ValueError("Use a sparse word such as X0 Z2")
+    # Don't retain arbitrarily long inputs in a process-wide cache.
+    if n <= 4096 and len(word) <= 256:
+        return _short_word(word, n)
+    return _parse(word, n)
+
+
+@lru_cache(maxsize=4096)
+def _short_word(word, n):
+    return _parse(word, n)
+
+
+def _parse(word, n):
     if word == "I":
         return IDENTITY
     if not word.strip():
@@ -79,6 +92,11 @@ class Gate:
 
 def clifford(g, p):
     x, z = p
+    if g.name in ("x", "y", "z"):
+        wire = g.wires[0]
+        a, b = AXIS[g.name.upper()]
+        odd = ((x >> wire) & b) ^ ((z >> wire) & a)
+        return (-1.0 if odd else 1.0), (x, z)
     if g.name == "h":
         bit = 1 << g.wires[0]
         flip = (x ^ z) & bit
@@ -148,6 +166,18 @@ class Circuit:
     def zz(self, i, j, angle):
         return self.rot(f"Z{self._wire(i)} Z{self._wire(j)}", angle)
 
+    def x(self, i):
+        self._gates.append(Gate("x", (self._wire(i),)))
+        return self
+
+    def y(self, i):
+        self._gates.append(Gate("y", (self._wire(i),)))
+        return self
+
+    def z(self, i):
+        self._gates.append(Gate("z", (self._wire(i),)))
+        return self
+
     def h(self, i):
         self._gates.append(Gate("h", (self._wire(i),)))
         return self
@@ -211,8 +241,8 @@ class Circuit:
             if (
                 not isinstance(op, list)
                 or not op
-                or op[0] not in ("rot", "cx", "h")
-                or len(op) != (2 if op[0] == "h" else 3)
+                or op[0] not in ("rot", "cx", "h", "x", "y", "z")
+                or len(op) != (3 if op[0] in ("rot", "cx") else 2)
             ):
                 raise ValueError("Invalid instruction")
             getattr(result, op[0])(*op[1:])
@@ -220,7 +250,7 @@ class Circuit:
 
     def _qasm_ops(self):
         for g in self._gates:
-            if g.name in ("h", "cx"):
+            if g.name in ("h", "cx", "x", "y", "z"):
                 yield g.name + " " + ",".join(f"q[{i}]" for i in g.wires) + ";"
                 continue
             angle = _number(g.angle)
